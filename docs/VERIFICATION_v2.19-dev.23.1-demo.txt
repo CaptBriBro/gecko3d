@@ -1,0 +1,34 @@
+Flangia superiore e coperchio con 6 fori passanti allineati; usare viti e dadi separati. Nessuna filettatura o tenuta modellata; svasature opzionali.
+Svasature coniche coordinate con i fori vite del coperchio.
+Gola e guarnizione separata a filo; tenuta e compressione non validate.
+Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta.
+box-01-body verified
+box-02-lid verified
+box-03-port_plug_upper_0 verified
+box-04-port_plug_lower_1 verified
+box-05-gasket verified
+Guarnizione nominale a filo, tenuta non validata.
+Innesti rettangolari opzionali su quattro lati, maschio +X/+Y, femmina -X/-Y; viti di arresto opzionali.
+Porticine estraibili: 5 pose campionate; nessuna verifica di tenuta o fuga delle formiche.
+Coperchio con piloti, ferramenta non inclusa. Camere rettilinee, labirinto sfalsato o griglia XY con pareti e aperture configurabili. Pareti libere rettilinee, archi esatti e Bézier discretizzate; cartuccia idratazione e guide meccaniche opzionali; nessuna prova fisica o anti-fuga.
+nest-01-body verified
+nest-02-lid verified
+nest-03-gate_left verified
+nest-04-gate_right verified
+nest-05-gasket verified
+Sezione nominale feritoie: 192.00 mm². Rete e ferramenta non incluse; portata e anti-fuga non validati.
+Cornice sovrapposta con fori allineati; rete e viti reali escluse.
+grille-01-vent_grille verified
+grille-02-retaining_frame verified
+U1 · ESP32: specifiche da confermare.
+U2 · I²C: specifiche da confermare.
+5 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.
+Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.
+Fori pilota indicativi per viti autofilettanti: verificare diametro e profondità con il fissaggio reale; nessuna filettatura modellata.
+U1 · ESP32 USB-C: distanza dal bordo 8.0 mm, verificare accesso del cavo.
+U1 · ESP32 USB-C: misura porta da verificare.
+Guarnizione a filo in posa nominale, non simulazione di tenuta.
+Controllare antenna, cavi, tolleranze e accessibilità prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano.
+ecad-01-body verified
+ecad-02-lid verified
+ecad-03-gasket verified

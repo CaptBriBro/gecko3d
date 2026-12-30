@@ -1,0 +1,96 @@
+{
+  "tube": {
+    "inner_diameter_mm": 4,
+    "wall_mm": 2,
+    "separation_mm": 2,
+    "nodes": [
+      {
+        "id": "in",
+        "point_mm": [
+          0.0,
+          20.0,
+          20.0
+        ]
+      },
+      {
+        "id": "junction",
+        "point_mm": [
+          20.0,
+          20.0,
+          20.0
+        ]
+      },
+      {
+        "id": "out1",
+        "point_mm": [
+          40.0,
+          20.0,
+          20.0
+        ]
+      },
+      {
+        "id": "out2",
+        "point_mm": [
+          20.0,
+          40.0,
+          20.0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "first": "junction",
+        "second": "in"
+      },
+      {
+        "first": "junction",
+        "second": "out1"
+      },
+      {
+        "first": "junction",
+        "second": "out2"
+      }
+    ]
+  },
+  "block": {
+    "min_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_mm": [
+      40.0,
+      40.0,
+      40.0
+    ]
+  },
+  "organic": {
+    "inner_diameter_mm": 2.0,
+    "wall_mm": 1.0,
+    "separation_mm": 1.0,
+    "nodes": [
+      {
+        "id": "a",
+        "point_mm": [
+          -6.0,
+          0.0,
+          -20.0
+        ]
+      },
+      {
+        "id": "b",
+        "point_mm": [
+          6.0,
+          0.0,
+          -20.0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "first": "a",
+        "second": "b"
+      }
+    ]
+  }
+}

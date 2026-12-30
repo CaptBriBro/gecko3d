@@ -1,0 +1,1 @@
+Inserto separato in mm locali. Se presenti, piloti e fori passanti sono predisposizioni geometriche, non un fissaggio collaudato. REFERENCE-only.glb solo visualizzazione. Verificare appoggio, fissaggio, carico e montaggio reali.

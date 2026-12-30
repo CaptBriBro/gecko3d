@@ -1,0 +1,338 @@
+{
+  "tube": {
+    "recipe": {
+      "inner_diameter_mm": 4.0,
+      "wall_mm": 2.0,
+      "separation_mm": 2.0,
+      "nodes": [
+        {
+          "id": "in",
+          "point_mm": [
+            0.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "junction",
+          "point_mm": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "out1",
+          "point_mm": [
+            40.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "out2",
+          "point_mm": [
+            20.0,
+            40.0,
+            20.0
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "first": "junction",
+          "second": "in"
+        },
+        {
+          "first": "junction",
+          "second": "out1"
+        },
+        {
+          "first": "junction",
+          "second": "out2"
+        }
+      ]
+    },
+    "ports": [
+      {
+        "id": "in",
+        "point_mm": [
+          0.0,
+          20.0,
+          20.0
+        ],
+        "outward": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      },
+      {
+        "id": "out1",
+        "point_mm": [
+          40.0,
+          20.0,
+          20.0
+        ],
+        "outward": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      },
+      {
+        "id": "out2",
+        "point_mm": [
+          20.0,
+          40.0,
+          20.0
+        ],
+        "outward": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      }
+    ],
+    "junctions": 1,
+    "centerline_mm": 60.0,
+    "lumen_volume_mm3": 732.6489038380934,
+    "note": "Rami rettilinei e raccordi sferici locali, non curve a raggio di piega garantito. Nessuna verifica di portata, pressione, tenuta o stampa.",
+    "port_probe_verified": true,
+    "material_volume_mm3": 2112.6133775775215,
+    "open_ports": true
+  },
+  "block": {
+    "recipe": {
+      "inner_diameter_mm": 4.0,
+      "wall_mm": 2.0,
+      "separation_mm": 2.0,
+      "nodes": [
+        {
+          "id": "in",
+          "point_mm": [
+            0.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "junction",
+          "point_mm": [
+            20.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "out1",
+          "point_mm": [
+            40.0,
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "id": "out2",
+          "point_mm": [
+            20.0,
+            40.0,
+            20.0
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "first": "junction",
+          "second": "in"
+        },
+        {
+          "first": "junction",
+          "second": "out1"
+        },
+        {
+          "first": "junction",
+          "second": "out2"
+        }
+      ]
+    },
+    "ports": [
+      {
+        "id": "in",
+        "point_mm": [
+          0.0,
+          20.0,
+          20.0
+        ],
+        "outward": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      },
+      {
+        "id": "out1",
+        "point_mm": [
+          40.0,
+          20.0,
+          20.0
+        ],
+        "outward": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      },
+      {
+        "id": "out2",
+        "point_mm": [
+          20.0,
+          40.0,
+          20.0
+        ],
+        "outward": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "area_mm2": 12.566370614359172
+      }
+    ],
+    "junctions": 1,
+    "centerline_mm": 60.0,
+    "lumen_volume_mm3": 732.6489038380934,
+    "note": "Rami rettilinei e raccordi sferici locali, non curve a raggio di piega garantito. Nessuna verifica di portata, pressione, tenuta o stampa.",
+    "port_probe_verified": true,
+    "block": {
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        40.0,
+        40.0,
+        40.0
+      ]
+    },
+    "material_volume_mm3": 63267.35109633917,
+    "open_ports": true
+  },
+  "organic": {
+    "recipe": {
+      "inner_diameter_mm": 2.0,
+      "wall_mm": 1.0,
+      "separation_mm": 1.0,
+      "nodes": [
+        {
+          "id": "a",
+          "point_mm": [
+            -6.0,
+            0.0,
+            -20.0
+          ]
+        },
+        {
+          "id": "b",
+          "point_mm": [
+            6.0,
+            0.0,
+            -20.0
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "first": "a",
+          "second": "b"
+        }
+      ]
+    },
+    "ports": [
+      {
+        "id": "a",
+        "point_mm": [
+          -6.0,
+          0.0,
+          -20.0
+        ],
+        "outward": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 3.141592653589793
+      },
+      {
+        "id": "b",
+        "point_mm": [
+          6.0,
+          0.0,
+          -20.0
+        ],
+        "outward": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 3.141592653589793
+      }
+    ],
+    "junctions": 0,
+    "centerline_mm": 12.0,
+    "lumen_volume_mm3": 37.699111843077524,
+    "note": "Canale sigillato nel materiale: porte nominali, da aprire con lavorazione successiva. Margini AABB conservativi rispetto anche ai vani esistenti; nessuna verifica di tenuta, pressione o portata.",
+    "source_sha256": "79bd639bc808cea2db9e057628dfc9c360f46c779784e0903446a0f7949368c7",
+    "mm_per_unit": 20,
+    "source_volume_mm3": 35443.76036596568,
+    "material_volume_mm3": 35406.08374604593,
+    "removed_mm3": 37.67661698537154,
+    "texture_preserved": true,
+    "topology": {
+      "faces": 7744,
+      "vertices": 3880,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 4.425760468255741
+    },
+    "open_ports": false
+  },
+  "reimport": {
+    "tube": {
+      "stl_faces": 1764,
+      "stl_volume_mm3": 2111.5454968772715,
+      "step_volume_mm3": 2112.613377577521
+    },
+    "lumen": {
+      "stl_faces": 876,
+      "stl_volume_mm3": 732.2733115445304,
+      "step_volume_mm3": 732.6489038381117
+    },
+    "manifold": {
+      "stl_faces": 900,
+      "stl_volume_mm3": 63267.72668845546,
+      "step_volume_mm3": 63267.35109633916
+    },
+    "manifold-section": {
+      "stl_faces": 454,
+      "stl_volume_mm3": 31633.868939764172
+    },
+    "positive": {
+      "stl_faces": 4416,
+      "stl_volume_mm3": 17418.4957734652
+    },
+    "negative": {
+      "stl_faces": 5124,
+      "stl_volume_mm3": 17987.588007158658
+    }
+  }
+}

@@ -1,0 +1,153 @@
+=== regressione legacy ===
+.........................                                                [100%]
+25 passed in 45.61s
+
+
+=== nuovi test ===
+.......                                                                  [100%]
+7 passed in 51.77s
+
+
+=== budget ===
+.                                                                        [100%]
+1 passed in 2.58s
+
+
+=== demo ===
+{
+  "settings": {
+    "A": {
+      "width": 174,
+      "length": 87,
+      "height": 26,
+      "wall": 4.5,
+      "chamber_mode": "grid",
+      "grid_columns": 3,
+      "grid_rows": 2,
+      "top_enabled": true,
+      "bottom_enabled": true,
+      "left_offset": 18,
+      "right_offset": -18,
+      "screw_count": 4,
+      "opening_width": 11,
+      "passage_width": 9.5,
+      "passage_height": 6.5,
+      "top_open": true
+    },
+    "B": {
+      "width": 180,
+      "length": 87,
+      "height": 26,
+      "wall": 4.5,
+      "chamber_mode": "grid",
+      "grid_columns": 3,
+      "grid_rows": 2,
+      "top_enabled": false,
+      "bottom_enabled": true,
+      "left_offset": 18,
+      "right_offset": -18,
+      "screw_count": 4,
+      "opening_width": 11,
+      "passage_width": 9.5,
+      "passage_height": 6.5,
+      "bottom_offset": 2,
+      "bottom_open": true,
+      "grid_x_splits": [
+        0.3,
+        0.7
+      ],
+      "grid_y_splits": [
+        0.55
+      ],
+      "grid_edges": [
+        [
+          "x",
+          0,
+          0,
+          3,
+          7,
+          5
+        ],
+        [
+          "y",
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          "y",
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "offset_mm": [
+    -2.0,
+    87.25,
+    0
+  ],
+  "parts": {
+    "A-body": {
+      "volume_mm3": 116866.18051165609,
+      "step_volume_mm3": 116866.18051165597
+    },
+    "A-lid": {
+      "volume_mm3": 37350.650456136165,
+      "step_volume_mm3": 37350.650456136165
+    },
+    "A-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "A-gate_right": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.399999999999
+    },
+    "A-gate_bottom": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.4000000000003
+    },
+    "A-gate_top": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.4000000000017
+    },
+    "B-body": {
+      "volume_mm3": 115485.17214672988,
+      "step_volume_mm3": 115485.17214672998
+    },
+    "B-lid": {
+      "volume_mm3": 38739.025456136194,
+      "step_volume_mm3": 38739.025456136194
+    },
+    "B-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "B-gate_right": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.399999999999
+    },
+    "B-gate_bottom": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.399999999999
+    }
+  }
+}
+
+
+=== SvelteKit ===
+
+> forma-maker-studio@2.19.0-dev.8 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found
+
+
+=== TypeScript mirato ===
+exit 0; nessun errore.

@@ -1,0 +1,71 @@
+{
+  "samples": [
+    {
+      "travel": 0.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 0,
+        "skipped": []
+      }
+    },
+    {
+      "travel": 5.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 0,
+        "skipped": []
+      }
+    },
+    {
+      "travel": 10.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 0,
+        "skipped": []
+      }
+    },
+    {
+      "travel": 15.0,
+      "report": {
+        "issues": [
+          {
+            "first": "736c5781-d4d3-5a1d-ab27-3b75b2778a62",
+            "second": "63573c10-462b-51dc-94cf-d13345c0a958",
+            "first_name": "Fixed / Master",
+            "second_name": "Moving / Master",
+            "status": "intersection",
+            "volume_mm3": 499.9999999999999,
+            "message": "Fixed / Master \u2194 Moving / Master: compenetrazione 500 mm\u00b3."
+          }
+        ],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": []
+      }
+    },
+    {
+      "travel": 20.0,
+      "report": {
+        "issues": [
+          {
+            "first": "736c5781-d4d3-5a1d-ab27-3b75b2778a62",
+            "second": "63573c10-462b-51dc-94cf-d13345c0a958",
+            "first_name": "Fixed / Master",
+            "second_name": "Moving / Master",
+            "status": "intersection",
+            "volume_mm3": 999.9999999999998,
+            "message": "Fixed / Master \u2194 Moving / Master: compenetrazione 1000 mm\u00b3."
+          }
+        ],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": []
+      }
+    }
+  ],
+  "continuous": false,
+  "complete": true
+}

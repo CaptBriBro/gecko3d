@@ -1,0 +1,13 @@
+Backend (shim SQLModel, CadQuery reale):
+........................................................................ [ 53%]
+..............................................................           [100%]
+134 passed in 71.01s (0:01:11)
+
+TypeScript mirato: exit 0
+
+SvelteKit check: exit 127
+
+> forma-maker-studio@2.19.0-dev.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

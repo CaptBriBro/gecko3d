@@ -1,0 +1,51 @@
+{
+  "gyroid": {
+    "removed_fraction": 0.18058758522098364,
+    "removed_mm3": 6761.355495311378,
+    "material_volume_mm3": 30679.51003837169,
+    "conditional_clearance_lower_mm": 3.9136387241068356,
+    "closed_void_components": 3,
+    "bands": [
+      {
+        "eligible_voxels": 6031,
+        "removed_voxels": 3925,
+        "retained_fraction": 0.34919582158845963
+      },
+      {
+        "eligible_voxels": 18616,
+        "removed_voxels": 12271,
+        "retained_fraction": 0.3408358401375161
+      },
+      {
+        "eligible_voxels": 187,
+        "removed_voxels": 107,
+        "retained_fraction": 0.4278074866310161
+      }
+    ]
+  },
+  "schwarz-p": {
+    "removed_fraction": 0.09994557511568887,
+    "removed_mm3": 3742.048838593126,
+    "material_volume_mm3": 33698.81669508994,
+    "conditional_clearance_lower_mm": 3.9420470362407753,
+    "closed_void_components": 25,
+    "bands": [
+      {
+        "eligible_voxels": 6031,
+        "removed_voxels": 2555,
+        "retained_fraction": 0.5763554966008954
+      },
+      {
+        "eligible_voxels": 18616,
+        "removed_voxels": 6406,
+        "retained_fraction": 0.6558874086807047
+      },
+      {
+        "eligible_voxels": 187,
+        "removed_voxels": 181,
+        "retained_fraction": 0.03208556149732622
+      }
+    ]
+  }
+}
+{'gyroid.stl': {'faces': 42268, 'volume_mm3': 30679.51012986554}, 'gyroid-section.stl': {'faces': 24854, 'volume_mm3': 15707.275118335378}, 'gyroid.glb': {'meshes': 2, 'faces': 42268}, 'gyroid-section.glb': {'meshes': 3, 'faces': 24854}, 'schwarz-p.stl': {'faces': 27742, 'volume_mm3': 33698.816818657484}, 'schwarz-p-section.stl': {'faces': 16634, 'volume_mm3': 17288.27789156719}, 'schwarz-p.glb': {'meshes': 2, 'faces': 27742}, 'schwarz-p-section.glb': {'meshes': 3, 'faces': 16634}}

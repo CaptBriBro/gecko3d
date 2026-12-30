@@ -1,0 +1,18 @@
+{
+  "issues": [
+    {
+      "first": "b35cba22-0b73-5e44-8fe6-9e52a9ea9dd1",
+      "second": "ed11af15-c539-5bcb-9462-95444001ae07",
+      "first_name": "Frame / Master block",
+      "second_name": "Arm / Arm master",
+      "status": "intersection",
+      "volume_mm3": 12.373066958946458,
+      "distance_mm": null,
+      "message": "Frame / Master block \u2194 Arm / Arm master: compenetrazione 12.3731 mm\u00b3."
+    }
+  ],
+  "complete": true,
+  "tested_pairs": 1,
+  "skipped": [],
+  "minimum_clearance_mm": 0.0
+}

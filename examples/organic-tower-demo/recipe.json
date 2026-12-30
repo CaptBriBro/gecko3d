@@ -1,0 +1,47 @@
+{
+  "core_style": "organic",
+  "levels": 5,
+  "organic_chambers": [
+    {
+      "height": 17,
+      "depth": 28,
+      "rounding": 3,
+      "start_angle": -35,
+      "sweep": 290
+    },
+    {
+      "height": 25,
+      "depth": 29,
+      "rounding": 2,
+      "start_angle": 140,
+      "sweep": 290
+    },
+    {
+      "height": 19,
+      "depth": 30,
+      "rounding": 3,
+      "start_angle": -35,
+      "sweep": 290
+    },
+    {
+      "height": 20,
+      "depth": 29,
+      "rounding": 4,
+      "start_angle": 140,
+      "sweep": 290
+    }
+  ],
+  "bottom_port": true,
+  "side_ports": [
+    {
+      "angle": 0,
+      "z": 12,
+      "diameter": 8
+    },
+    {
+      "angle": 180,
+      "z": 35,
+      "diameter": 8
+    }
+  ]
+}

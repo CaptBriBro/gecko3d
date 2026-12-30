@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "name": "Prototipo ESP32 + I²C",
+    "assets": 3,
+    "unique_blobs": 3,
+    "workflows": 1,
+    "measurements": 2,
+    "approvals_to_recheck": 2,
+    "sha256": "4aa145a2f672386e7da89ac1d85a02f99e8420cd0b9e55b8b46bd3ad01e933f8"
+  },
+  "original_project": "guided-electronics-demo",
+  "restored_project": "c0822303-d5d0-4a8f-806b-8a4d796bcaf6",
+  "restored_revision": 0,
+  "original_approvals": 2,
+  "restored_approvals_before_review": 0,
+  "after_review": 2,
+  "identical_recomputed_glb": true,
+  "reimported": {
+    "source.glb": {
+      "sha256": "89e21513d1790bcddaf8caecabc0c301cd6c36b8eff2edfc8f749d9a2a34c660",
+      "faces": 12,
+      "volume_mm3": 64000.0
+    },
+    "shell.glb": {
+      "sha256": "ad6297d52028b87f781aaae0c908dc41d7b8bd7b495c5b87c3545895c033a6a5",
+      "faces": 27656,
+      "volume_mm3": 40127.54044646308
+    },
+    "opening.glb": {
+      "sha256": "636477f67f98becd98f7b5cab0a20f1e9dcaff16b964c904aa07d77154e86a68",
+      "faces": 81116,
+      "volume_mm3": 39613.76346126931
+    }
+  },
+  "measurements_preserved": true,
+  "parent_chain": [
+    "2dc420bf46804bb3b6f5211b0b8e49d7",
+    "2dece2b3c3d3462f987b96567711752a",
+    "c001104a82a441979523d36fcb14c9b0"
+  ],
+  "repository": "test double; checkpoint SQLite real"
+}

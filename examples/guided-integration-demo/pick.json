@@ -1,0 +1,50 @@
+{
+  "simulation": true,
+  "scale": 20,
+  "pick": {
+    "point": [
+      1,
+      1,
+      2
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "x_dir": [
+      1,
+      0,
+      0
+    ]
+  },
+  "action": {
+    "kind": "surface_grid",
+    "options": {
+      "width_mm": 30,
+      "height_mm": 30,
+      "front_mm": 3,
+      "depth_mm": 14,
+      "voxel_mm": 0.6,
+      "pitch_mm": 8,
+      "web_mm": 2,
+      "border_mm": 2,
+      "pattern": "square",
+      "center_mm": [
+        20,
+        20,
+        40
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "x_dir": [
+        1,
+        0,
+        0
+      ]
+    }
+  }
+}

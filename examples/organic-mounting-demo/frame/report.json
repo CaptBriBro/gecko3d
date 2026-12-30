@@ -1,0 +1,134 @@
+{
+  "recipe": {
+    "width_mm": 80.0,
+    "depth_mm": 55.0,
+    "height_mm": 24.0,
+    "wall_mm": 2.5,
+    "floor_mm": 3.0,
+    "corner_mm": 4.0,
+    "lid_mm": 3.0,
+    "lip_depth_mm": 2.5,
+    "lip_wall_mm": 1.2,
+    "fit_clearance_mm": 0.35,
+    "screw_xy_mm": [
+      [
+        -31.0,
+        -18.0
+      ],
+      [
+        31.0,
+        -18.0
+      ],
+      [
+        -31.0,
+        18.0
+      ],
+      [
+        31.0,
+        18.0
+      ]
+    ],
+    "boss_diameter_mm": 7.0,
+    "screw_clearance_mm": 3.4,
+    "screw_pilot_mm": 2.6,
+    "screw_depth_mm": 8.0,
+    "head_diameter_mm": 6.0,
+    "head_depth_mm": 1.5,
+    "posts": [
+      {
+        "xy_mm": [
+          -19.0,
+          -10.0
+        ],
+        "diameter_mm": 6.0,
+        "height_mm": 5.0,
+        "pilot_mm": 2.5,
+        "pilot_depth_mm": 3.0
+      },
+      {
+        "xy_mm": [
+          -19.0,
+          10.0
+        ],
+        "diameter_mm": 6.0,
+        "height_mm": 5.0,
+        "pilot_mm": 2.5,
+        "pilot_depth_mm": 3.0
+      },
+      {
+        "xy_mm": [
+          19.0,
+          -10.0
+        ],
+        "diameter_mm": 6.0,
+        "height_mm": 5.0,
+        "pilot_mm": 2.5,
+        "pilot_depth_mm": 3.0
+      },
+      {
+        "xy_mm": [
+          19.0,
+          10.0
+        ],
+        "diameter_mm": 6.0,
+        "height_mm": 5.0,
+        "pilot_mm": 2.5,
+        "pilot_depth_mm": 3.0
+      }
+    ],
+    "frame_opening_mm": [
+      48.0,
+      25.0
+    ],
+    "panel_overlap_mm": 2.0,
+    "panel_thickness_mm": 1.0,
+    "panel_clearance_mm": 0.25
+  },
+  "outer_size_mm": [
+    80.0,
+    55.0,
+    27.0
+  ],
+  "internal_size_mm": [
+    75.0,
+    50.0,
+    21.0
+  ],
+  "screw_count": 4,
+  "post_count": 4,
+  "volumes_mm3": {
+    "body": 30130.314651325465,
+    "lid": 9710.287118176147,
+    "panel": 1507.9999999999998
+  },
+  "nominal_assembly_interference_mm3": 0.0,
+  "screw_probes_verified": true,
+  "organic_attachment_verified": false,
+  "note": "Cartuccia CAD indipendente; fori pilota non filettati, pannello opzionale senza ritenzione, non verifica resistenza, tenuta o montaggio reale.",
+  "reimport": {
+    "body.step": {
+      "valid": true,
+      "volume_mm3": 30130.31465132562
+    },
+    "body.stl": {
+      "valid": true,
+      "volume_mm3": 30127.588192907217
+    },
+    "lid.step": {
+      "valid": true,
+      "volume_mm3": 9710.28711817619
+    },
+    "lid.stl": {
+      "valid": true,
+      "volume_mm3": 9710.329724242823
+    },
+    "panel.step": {
+      "valid": true,
+      "volume_mm3": 1507.9999999999998
+    },
+    "panel.stl": {
+      "valid": true,
+      "volume_mm3": 1508.0
+    }
+  }
+}

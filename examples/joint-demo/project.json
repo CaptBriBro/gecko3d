@@ -1,0 +1,538 @@
+{
+  "id": "0ca3c31c-e18f-4db0-876e-53dc171bf9f9",
+  "name": "Smart Joint · printable examples",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "84540aec-0da8-4e77-a758-b697497c74a0",
+      "name": "peg / lower",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-68d290a2-22aa-5a0d-8555-46aa72b7c3fd-0-male",
+            "kind": "cylinder_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 7.99,
+            "diameter": 5.0,
+            "height": 4.01,
+            "label": "Giunzione · perno",
+            "enabled": true
+          }
+        ]
+      },
+      "joint_recipes": {
+        "joint-68d290a2-22aa-5a0d-8555-46aa72b7c3fd": {
+          "lower_id": "84540aec-0da8-4e77-a758-b697497c74a0",
+          "upper_id": "afeb7cd7-abbd-486d-bcc0-2c4c16c0ce08",
+          "kind": "peg",
+          "automatic": false,
+          "count": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "diameter": 5.0,
+          "width": 8.0,
+          "length": 5.0,
+          "taper": 0.65,
+          "angle": 0.0,
+          "depth": 4.0,
+          "clearance": 0.25
+        }
+      }
+    },
+    {
+      "id": "afeb7cd7-abbd-486d-bcc0-2c4c16c0ce08",
+      "name": "peg / upper",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45,
+        0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-68d290a2-22aa-5a0d-8555-46aa72b7c3fd-0-female",
+            "kind": "cylinder_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.01,
+            "diameter": 5.5,
+            "height": 4.26,
+            "label": "Giunzione · sede",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "6ea1e247-0b9e-49c1-90dc-13ca393a9128",
+      "name": "screw / lower",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        38,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-0ddb1e8d-5964-5d7f-a5b0-974c1d656c8b-0-pilot",
+            "kind": "cylinder_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "diameter": 3.28,
+            "height": 4.01,
+            "label": "Giunzione · foro pilota",
+            "enabled": true
+          }
+        ]
+      },
+      "joint_recipes": {
+        "joint-0ddb1e8d-5964-5d7f-a5b0-974c1d656c8b": {
+          "lower_id": "6ea1e247-0b9e-49c1-90dc-13ca393a9128",
+          "upper_id": "34573565-fc6f-4585-bb9a-b79e1fb7e0a8",
+          "kind": "screw",
+          "automatic": false,
+          "count": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "diameter": 4.0,
+          "width": 8.0,
+          "length": 5.0,
+          "taper": 0.65,
+          "angle": 0.0,
+          "depth": 4.0,
+          "clearance": 0.25
+        }
+      }
+    },
+    {
+      "id": "34573565-fc6f-4585-bb9a-b79e1fb7e0a8",
+      "name": "screw / upper",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45,
+        38,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-0ddb1e8d-5964-5d7f-a5b0-974c1d656c8b-0-hole",
+            "kind": "cylinder_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.01,
+            "diameter": 4.5,
+            "height": 8.02,
+            "label": "Giunzione · foro passante",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca776edf-4f10-4357-a8de-11442b8dc776",
+      "name": "tongue / lower",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        76,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-14a253aa-99d5-5116-9f50-0ac966e7c59f-0-male",
+            "kind": "prism_add",
+            "points": [
+              [
+                -6.5,
+                -3.5
+              ],
+              [
+                6.5,
+                -3.5
+              ],
+              [
+                6.5,
+                3.5
+              ],
+              [
+                -6.5,
+                3.5
+              ]
+            ],
+            "z": 7.99,
+            "height": 4.01,
+            "label": "Giunzione · rettangolare",
+            "enabled": true
+          }
+        ]
+      },
+      "joint_recipes": {
+        "joint-14a253aa-99d5-5116-9f50-0ac966e7c59f": {
+          "lower_id": "ca776edf-4f10-4357-a8de-11442b8dc776",
+          "upper_id": "485c8e59-e79c-427f-aa4c-678e06e91373",
+          "kind": "tongue",
+          "automatic": false,
+          "count": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "diameter": 3.0,
+          "width": 13.0,
+          "length": 7.0,
+          "taper": 0.65,
+          "angle": 0.0,
+          "depth": 4.0,
+          "clearance": 0.25
+        }
+      }
+    },
+    {
+      "id": "485c8e59-e79c-427f-aa4c-678e06e91373",
+      "name": "tongue / upper",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45,
+        76,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-14a253aa-99d5-5116-9f50-0ac966e7c59f-0-female",
+            "kind": "prism_cut",
+            "points": [
+              [
+                -6.75,
+                -3.75
+              ],
+              [
+                -6.75,
+                3.75
+              ],
+              [
+                6.75,
+                3.75
+              ],
+              [
+                6.75,
+                -3.75
+              ]
+            ],
+            "z": -0.01,
+            "height": 4.26,
+            "label": "Giunzione · rettangolare",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "d1a86d1c-fca0-413a-a5b9-0e6ed85f9bc8",
+      "name": "trapezoid / lower",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        114,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-2e36ee40-e8b5-5a9c-bbe7-9d4de5273155-0-male",
+            "kind": "prism_add",
+            "points": [
+              [
+                -4.73992146180573,
+                -5.981901414760481
+              ],
+              [
+                7.47608260841108,
+                -1.535639551526787
+              ],
+              [
+                1.9913205460069479,
+                4.981492495532899
+              ],
+              [
+                -4.727481692612297,
+                2.536048470754368
+              ]
+            ],
+            "z": 7.99,
+            "height": 4.01,
+            "label": "Giunzione · trapezoidale",
+            "enabled": true
+          }
+        ]
+      },
+      "joint_recipes": {
+        "joint-2e36ee40-e8b5-5a9c-bbe7-9d4de5273155": {
+          "lower_id": "d1a86d1c-fca0-413a-a5b9-0e6ed85f9bc8",
+          "upper_id": "663362a3-476d-4d85-b8ce-1c99a7a0a1cf",
+          "kind": "trapezoid",
+          "automatic": false,
+          "count": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "diameter": 3.0,
+          "width": 13.0,
+          "length": 8.0,
+          "taper": 0.55,
+          "angle": 20.0,
+          "depth": 4.0,
+          "clearance": 0.25
+        }
+      }
+    },
+    {
+      "id": "663362a3-476d-4d85-b8ce-1c99a7a0a1cf",
+      "name": "trapezoid / upper",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45,
+        114,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 32,
+          "length": 24
+        },
+        "height": 8,
+        "features": [
+          {
+            "id": "joint-2e36ee40-e8b5-5a9c-bbe7-9d4de5273155-0-female",
+            "kind": "prism_cut",
+            "points": [
+              [
+                -4.99044342920117,
+                -6.339128397041207
+              ],
+              [
+                -4.977226174433147,
+                2.7111933563183204
+              ],
+              [
+                2.070054956164963,
+                5.2761939203619015
+              ],
+              [
+                7.897614647469353,
+                -1.6482588796390154
+              ]
+            ],
+            "z": -0.01,
+            "height": 4.26,
+            "label": "Giunzione · trapezoidale",
+            "enabled": true
+          }
+        ]
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

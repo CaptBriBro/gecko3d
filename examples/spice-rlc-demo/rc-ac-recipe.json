@@ -1,0 +1,46 @@
+{
+  "ground_net_id": "GND",
+  "elements": [
+    {
+      "instance_id": "V1",
+      "kind": "voltage",
+      "positive_pin": "1",
+      "negative_pin": "2",
+      "base_pin": null,
+      "value": 10.0,
+      "ac_magnitude": 1.0,
+      "ac_phase_deg": 0.0,
+      "emission": 1.0,
+      "beta": 100.0
+    },
+    {
+      "instance_id": "R1",
+      "kind": "resistor",
+      "positive_pin": "1",
+      "negative_pin": "2",
+      "base_pin": null,
+      "value": 1000.0,
+      "ac_magnitude": 0.0,
+      "ac_phase_deg": 0.0,
+      "emission": 1.0,
+      "beta": 100.0
+    },
+    {
+      "instance_id": "R2",
+      "kind": "capacitor",
+      "positive_pin": "1",
+      "negative_pin": "2",
+      "base_pin": null,
+      "value": 1e-6,
+      "ac_magnitude": 0.0,
+      "ac_phase_deg": 0.0,
+      "emission": 1.0,
+      "beta": 100.0
+    }
+  ],
+  "analysis": "ac",
+  "f_start": 10.0,
+  "f_stop": 2000.0,
+  "dt": 0.00001,
+  "steps": 200
+}

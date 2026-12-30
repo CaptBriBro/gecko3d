@@ -1,0 +1,16 @@
+# Forma Maker Studio v2.11 — verification report
+
+## Executed
+- `pytest -q tests/test_servo_drive.py tests/test_mounting.py` (temporary Pydantic BaseModel shim for unavailable SQLModel): 18 passed, 1 failed, 110.28 s. Failure: strict assembly-instance values did not admit boolean recipe fields.
+- Added StrictBool to generator/instance value contract, rejected boolean snapshot dimension overrides, and rendered boolean GUI fields as checkboxes. `pytest -q tests/test_servo_drive.py::test_servo_class_and_script`: 1 passed, 46.11 s, exit normally. Thus 19 distinct tests passed across the two executions; not a full post-fix rerun. The test verifies creation and update via Bridge, read-only two-pose sweep, and no mutation of the project by that sweep.
+- 52 Svelte components compiled individually after final boolean change, no compiler warnings/errors (not a SvelteKit build or TypeScript check). No live browser validation.
+- Demo generator ran with real CadQuery/OpenCascade. 5 sampled servo-iris poses, 33 single valid B-rep solids per pose; 31 printable + 2 commercial-reference objects. All 346 candidate pairs checked across five poses with zero detected volumetric overlaps; every sample reported complete. Link center distance 43.0320 mm; relative servo angle -86.6729 to -98.9590 degrees; opening projection 1256.581 to 0 mm². See examples/servo-motion-demo/report.json.
+- Bearing mount and optional retainer, standalone toothed belt (52 internal teeth), and deliberately separated worm/wheel prototype generated as valid B-reps. 36 printable STL + 36 STEP files, references excluded. Actual renderings and five-frame forward/backward animation are supplied.
+
+## Limits and decisions
+- The servo is a centered generic envelope, not a catalog product. A common fixed frame, actual motor hardware, axial retention of linkage pins, torque and loads are not validated. Circle-intersection inverse kinematics is a prescribed motion, not a dynamic solver. Only five physical interference samples and 21 analytic feasibility samples checked, not continuous.
+- The belt has a generic trapezoidal tooth profile and is not meshed with the pulley generator; no commercial belt standard, elastic deformation, print or load certification.
+- Worm/wheel prototype has a deliberate gap, perpendicular axes and a non-conjugate wheel; it does not transmit motion. A working worm crown is not implemented. Bearing retainer dimensions must match the actual bearing ring faces; no preload or strength certification.
+- The wizard's five-frame player was compiled only, not verified in a browser. It displays the normal scene-interference report, which may be incomplete with many objects. The Python read-only sweep checks isolated newly generated iris geometry; it is not a sweep of an edited scene.
+- The trusted local Python process timeout was raised from 30 to 120 seconds to accommodate CAD sweeps. It is not a sandbox; high sample counts can still exceed the timeout. The actual subprocess sweep and full regression were not rerun here.
+- Real SQLModel is unavailable in this environment; the shim was outside the repository and is not shipped. SQLModel persistence, full SvelteKit build/typecheck, end-to-end browser, actual provider calls and physical printing remain unverified. No claim of production readiness.

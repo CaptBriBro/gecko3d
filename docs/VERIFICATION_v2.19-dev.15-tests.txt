@@ -1,0 +1,30 @@
+Sessione finale accessori e torre
+.......................                                                  [100%]
+23 passed in 25.45s
+Regressione precedente (prima di integrare la torre)
+................................................................         [100%]
+64 passed in 174.76s (0:02:54)
+Accessori, sessione precedente
+...............                                                          [100%]
+15 passed in 20.23s
+Demo box
+A-body verified
+A-lid verified
+A-panel verified
+A-hydration_cup verified
+A-hydration_cap verified
+B-body verified
+B-lid verified
+B-panel verified
+C-body verified
+C-lid verified
+C-panel verified
+All verified
+Demo torre
+base verified
+tube verified
+core verified
+lid verified
+plug verified
+TS exit
+0

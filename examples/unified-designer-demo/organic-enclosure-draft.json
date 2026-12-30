@@ -1,0 +1,252 @@
+{
+  "message": "Usa la ricetta ibrida confermata e crea il vano con posa dichiarata.",
+  "questions": [],
+  "warnings": [],
+  "action": {
+    "kind": "organic_enclosure",
+    "recipe": {
+      "boards": [
+        {
+          "id": "BB",
+          "kind": "breadboard",
+          "rows": 4,
+          "columns": 10,
+          "pitch": 2.54,
+          "origin": [
+            0.0,
+            0.0,
+            18.0
+          ],
+          "x_positions": null,
+          "y_positions": null,
+          "rotation": 0,
+          "margin": 2.0,
+          "thickness": 8.0,
+          "hole_diameter": null,
+          "split": 5,
+          "groups": null,
+          "cuts": [],
+          "terminal_positions": null,
+          "terminal_modes": null,
+          "terminal_rect": null,
+          "terminal_height": 0.0
+        },
+        {
+          "id": "MF",
+          "kind": "perfboard",
+          "rows": 3,
+          "columns": 4,
+          "pitch": 2.54,
+          "origin": [
+            56.0,
+            0.0,
+            0.0
+          ],
+          "x_positions": null,
+          "y_positions": null,
+          "rotation": 0,
+          "margin": 2.0,
+          "thickness": 1.6,
+          "hole_diameter": null,
+          "split": null,
+          "groups": null,
+          "cuts": [],
+          "terminal_positions": null,
+          "terminal_modes": null,
+          "terminal_rect": null,
+          "terminal_height": 0.0
+        }
+      ],
+      "carriers": [
+        {
+          "id": "PCB",
+          "kind": "pcb",
+          "instances": [
+            "s",
+            "t"
+          ],
+          "terminals": [
+            {
+              "endpoint": {
+                "instance_id": "s",
+                "pin": "1"
+              },
+              "mode": "internal"
+            },
+            {
+              "endpoint": {
+                "instance_id": "t",
+                "pin": "1"
+              },
+              "mode": "solder"
+            }
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": 0
+        },
+        {
+          "id": "MOD",
+          "kind": "module",
+          "instances": [
+            "m"
+          ],
+          "terminals": [
+            {
+              "endpoint": {
+                "instance_id": "m",
+                "pin": "1"
+              },
+              "mode": "plug"
+            }
+          ],
+          "origin": [
+            38.0,
+            0.0,
+            0.0
+          ],
+          "rotation": 0
+        }
+      ],
+      "placements": [],
+      "mounts": [
+        {
+          "instance_id": "a",
+          "anchor": {
+            "board": "BB",
+            "row": 0,
+            "column": 0
+          },
+          "anchor_pin": "1",
+          "source": "pins",
+          "rotation": 0,
+          "side": "top",
+          "tolerance": 0.15,
+          "lead_diameter": 0.6,
+          "standoff": 0.0
+        },
+        {
+          "instance_id": "b",
+          "anchor": {
+            "board": "BB",
+            "row": 2,
+            "column": 0
+          },
+          "anchor_pin": "1",
+          "source": "pins",
+          "rotation": 0,
+          "side": "top",
+          "tolerance": 0.15,
+          "lead_diameter": 0.6,
+          "standoff": 0.0
+        },
+        {
+          "instance_id": "c",
+          "anchor": {
+            "board": "MF",
+            "row": 0,
+            "column": 0
+          },
+          "anchor_pin": "1",
+          "source": "pins",
+          "rotation": 0,
+          "side": "top",
+          "tolerance": 0.15,
+          "lead_diameter": 0.6,
+          "standoff": 0.0
+        }
+      ],
+      "wires": [
+        {
+          "first": {
+            "board": "BB",
+            "row": 0,
+            "column": 1
+          },
+          "second": {
+            "board": "PCB",
+            "row": 0,
+            "column": 1
+          },
+          "kind": "hybrid_wire",
+          "first_terminal": null,
+          "second_terminal": {
+            "instance_id": "t",
+            "pin": "1"
+          }
+        },
+        {
+          "first": {
+            "board": "BB",
+            "row": 2,
+            "column": 4
+          },
+          "second": {
+            "board": "MOD",
+            "row": 0,
+            "column": 0
+          },
+          "kind": "jumper",
+          "first_terminal": null,
+          "second_terminal": {
+            "instance_id": "m",
+            "pin": "1"
+          }
+        },
+        {
+          "first": {
+            "board": "BB",
+            "row": 2,
+            "column": 3
+          },
+          "second": {
+            "board": "MF",
+            "row": 0,
+            "column": 0
+          },
+          "kind": "hybrid_wire",
+          "first_terminal": null,
+          "second_terminal": null
+        }
+      ]
+    },
+    "settings": {
+      "diameter": 1.0,
+      "clearance": 0.5,
+      "bend_radius": 3.0,
+      "max_length": 500.0,
+      "max_candidates": 800,
+      "max_bridge_span": 3.0,
+      "bridge_diameter": 0.6,
+      "case_clearance": 3.0,
+      "wall": 2.0,
+      "floor": 2.0,
+      "lid": 2.0,
+      "max_outer": [
+        300.0,
+        300.0,
+        150.0
+      ],
+      "supports": [],
+      "openings": [],
+      "allow_unmodeled": false
+    },
+    "placement": {
+      "center_mm": [
+        0.0,
+        0.0,
+        -35.0
+      ],
+      "angle_deg": 15.0,
+      "clearance_mm": 1.0,
+      "wall_mm": 2.0,
+      "cad_ids": [
+        "spacer-demo"
+      ],
+      "split": true
+    }
+  }
+}

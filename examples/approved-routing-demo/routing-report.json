@@ -1,0 +1,1438 @@
+{
+  "status": "complete",
+  "recipe": {
+    "boards": [
+      {
+        "id": "BB1",
+        "kind": "breadboard",
+        "rows": 10,
+        "columns": 10,
+        "pitch": 2.54,
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_positions": [
+          0.0,
+          2.54,
+          5.08,
+          7.62,
+          10.16,
+          17.78,
+          20.32,
+          22.86,
+          25.4,
+          27.94
+        ],
+        "y_positions": null,
+        "rotation": 0,
+        "margin": 2.0,
+        "thickness": 8.0,
+        "hole_diameter": 1.0,
+        "split": 5,
+        "groups": null,
+        "cuts": []
+      },
+      {
+        "id": "MF1",
+        "kind": "perfboard",
+        "rows": 8,
+        "columns": 12,
+        "pitch": 2.54,
+        "origin": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "x_positions": null,
+        "y_positions": null,
+        "rotation": 0,
+        "margin": 2.0,
+        "thickness": 1.6,
+        "hole_diameter": 1.0,
+        "split": null,
+        "groups": null,
+        "cuts": []
+      },
+      {
+        "id": "ST1",
+        "kind": "stripboard",
+        "rows": 8,
+        "columns": 9,
+        "pitch": 2.54,
+        "origin": [
+          100.0,
+          0.0,
+          0.0
+        ],
+        "x_positions": null,
+        "y_positions": null,
+        "rotation": 90,
+        "margin": 2.0,
+        "thickness": 1.6,
+        "hole_diameter": 1.0,
+        "split": null,
+        "groups": null,
+        "cuts": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    ],
+    "placements": [
+      {
+        "endpoint": {
+          "instance_id": "T5a",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "MF1",
+          "row": 6,
+          "column": 0
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T5b",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "MF1",
+          "row": 6,
+          "column": 1
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T6a",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "MF1",
+          "row": 7,
+          "column": 0
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T6b",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "MF1",
+          "row": 7,
+          "column": 5
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T7a",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "ST1",
+          "row": 0,
+          "column": 0
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T7b",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "ST1",
+          "row": 0,
+          "column": 1
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T8a",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "ST1",
+          "row": 0,
+          "column": 4
+        }
+      },
+      {
+        "endpoint": {
+          "instance_id": "T8b",
+          "pin": "1"
+        },
+        "hole": {
+          "board": "ST1",
+          "row": 0,
+          "column": 5
+        }
+      }
+    ],
+    "mounts": [
+      {
+        "instance_id": "U1",
+        "anchor": {
+          "board": "BB1",
+          "row": 2,
+          "column": 4
+        },
+        "anchor_pin": "1",
+        "source": "pins",
+        "rotation": 0,
+        "side": "top",
+        "tolerance": 0.15,
+        "lead_diameter": 0.6,
+        "standoff": 0.0
+      },
+      {
+        "instance_id": "P1",
+        "anchor": {
+          "board": "MF1",
+          "row": 3,
+          "column": 3
+        },
+        "anchor_pin": "1",
+        "source": "pins",
+        "rotation": 0,
+        "side": "top",
+        "tolerance": 0.15,
+        "lead_diameter": 0.6,
+        "standoff": 0.0
+      },
+      {
+        "instance_id": "S1",
+        "anchor": {
+          "board": "ST1",
+          "row": 3,
+          "column": 3
+        },
+        "anchor_pin": "1",
+        "source": "pins",
+        "rotation": 0,
+        "side": "bottom",
+        "tolerance": 0.15,
+        "lead_diameter": 0.6,
+        "standoff": 0.0
+      }
+    ],
+    "wires": [
+      {
+        "first": {
+          "board": "BB1",
+          "row": 2,
+          "column": 3
+        },
+        "second": {
+          "board": "MF1",
+          "row": 3,
+          "column": 3
+        },
+        "kind": "jumper"
+      },
+      {
+        "first": {
+          "board": "ST1",
+          "row": 2,
+          "column": 0
+        },
+        "second": {
+          "board": "ST1",
+          "row": 2,
+          "column": 1
+        },
+        "kind": "soldered_wire"
+      },
+      {
+        "first": {
+          "board": "BB1",
+          "row": 3,
+          "column": 3
+        },
+        "second": {
+          "board": "MF1",
+          "row": 3,
+          "column": 4
+        },
+        "kind": "hybrid_wire"
+      },
+      {
+        "first": {
+          "board": "BB1",
+          "row": 3,
+          "column": 9
+        },
+        "second": {
+          "board": "ST1",
+          "row": 3,
+          "column": 2
+        },
+        "kind": "hybrid_wire"
+      },
+      {
+        "first": {
+          "board": "BB1",
+          "row": 2,
+          "column": 9
+        },
+        "second": {
+          "board": "ST1",
+          "row": 4,
+          "column": 2
+        },
+        "kind": "hybrid_wire"
+      },
+      {
+        "first": {
+          "board": "MF1",
+          "row": 6,
+          "column": 0
+        },
+        "second": {
+          "board": "MF1",
+          "row": 6,
+          "column": 1
+        },
+        "kind": "solder_bridge"
+      },
+      {
+        "first": {
+          "board": "MF1",
+          "row": 7,
+          "column": 0
+        },
+        "second": {
+          "board": "MF1",
+          "row": 7,
+          "column": 5
+        },
+        "kind": "soldered_wire"
+      }
+    ]
+  },
+  "before": {
+    "boards": 3,
+    "placed_pins": 16,
+    "wires": [
+      {
+        "index": 0,
+        "kind": "jumper",
+        "straight_mm": 40.081
+      },
+      {
+        "index": 1,
+        "kind": "soldered_wire",
+        "straight_mm": 2.54,
+        "termination_mm": 2.54
+      }
+    ],
+    "nets": [
+      {
+        "net_id": "N1",
+        "name": "Rete 1",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N2",
+        "name": "Rete 2",
+        "groups": 2,
+        "missing": [],
+        "connected": false
+      },
+      {
+        "net_id": "N3",
+        "name": "Rete 3",
+        "groups": 2,
+        "missing": [],
+        "connected": false
+      },
+      {
+        "net_id": "N4",
+        "name": "Rete 4",
+        "groups": 2,
+        "missing": [],
+        "connected": false
+      },
+      {
+        "net_id": "N5",
+        "name": "Rete 5",
+        "groups": 2,
+        "missing": [],
+        "connected": false
+      },
+      {
+        "net_id": "N6",
+        "name": "Rete 6",
+        "groups": 2,
+        "missing": [],
+        "connected": false
+      },
+      {
+        "net_id": "N7",
+        "name": "Rete 7",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N8",
+        "name": "Rete 8",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      }
+    ],
+    "issues": [
+      {
+        "code": "SHORT",
+        "message": "Reti distinte collegate fisicamente: N7, N8",
+        "severity": "error",
+        "net_ids": [
+          "N7",
+          "N8"
+        ],
+        "pins": [
+          [
+            "T7a",
+            "1"
+          ],
+          [
+            "T7b",
+            "1"
+          ],
+          [
+            "T8a",
+            "1"
+          ],
+          [
+            "T8b",
+            "1"
+          ]
+        ]
+      },
+      {
+        "code": "OPEN",
+        "message": "Rete 2: 2 gruppi elettrici ancora separati",
+        "severity": "error",
+        "net_ids": [
+          "N2"
+        ]
+      },
+      {
+        "code": "OPEN",
+        "message": "Rete 3: 2 gruppi elettrici ancora separati",
+        "severity": "error",
+        "net_ids": [
+          "N3"
+        ]
+      },
+      {
+        "code": "OPEN",
+        "message": "Rete 4: 2 gruppi elettrici ancora separati",
+        "severity": "error",
+        "net_ids": [
+          "N4"
+        ]
+      },
+      {
+        "code": "OPEN",
+        "message": "Rete 5: 2 gruppi elettrici ancora separati",
+        "severity": "error",
+        "net_ids": [
+          "N5"
+        ]
+      },
+      {
+        "code": "OPEN",
+        "message": "Rete 6: 2 gruppi elettrici ancora separati",
+        "severity": "error",
+        "net_ids": [
+          "N6"
+        ]
+      }
+    ],
+    "geometry": {
+      "boards": [
+        {
+          "id": "BB1",
+          "kind": "breadboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            17.78,
+            20.32,
+            22.86,
+            25.4,
+            27.94
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32,
+            22.86
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            29.94,
+            24.86
+          ],
+          "bounds": [
+            -2.0,
+            -2.0,
+            -8.0,
+            29.94,
+            24.86,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MF1",
+          "kind": "perfboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32,
+            22.86,
+            25.4,
+            27.94
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            29.94,
+            19.78
+          ],
+          "bounds": [
+            38.0,
+            -2.0,
+            -1.6,
+            69.94,
+            19.78,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            40.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "ST1",
+          "kind": "stripboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            22.32,
+            19.78
+          ],
+          "bounds": [
+            80.22,
+            -2.0,
+            -1.6,
+            102.0,
+            22.32,
+            0.0
+          ],
+          "rotation": 90,
+          "origin": [
+            100.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "bodies": [
+        {
+          "instance_id": "U1",
+          "label": "U1",
+          "board": "BB1",
+          "side": "top",
+          "rect": [
+            11.47,
+            4.12,
+            16.47,
+            11.120000000000001
+          ],
+          "bounds": [
+            11.47,
+            4.12,
+            0.0,
+            16.47,
+            11.120000000000001,
+            3.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 2,
+              "column": 4
+            },
+            {
+              "pin": "2",
+              "row": 3,
+              "column": 4
+            },
+            {
+              "pin": "3",
+              "row": 3,
+              "column": 5
+            },
+            {
+              "pin": "4",
+              "row": 2,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "instance_id": "P1",
+          "label": "P1",
+          "board": "MF1",
+          "side": "top",
+          "rect": [
+            6.890000000000001,
+            6.12,
+            10.89,
+            9.120000000000001
+          ],
+          "bounds": [
+            46.89,
+            6.12,
+            0.0,
+            50.89,
+            9.120000000000001,
+            3.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 3,
+              "column": 3
+            },
+            {
+              "pin": "2",
+              "row": 3,
+              "column": 4
+            }
+          ]
+        },
+        {
+          "instance_id": "S1",
+          "label": "S1",
+          "board": "ST1",
+          "side": "bottom",
+          "rect": [
+            6.12,
+            6.890000000000001,
+            9.120000000000001,
+            10.89
+          ],
+          "bounds": [
+            89.11,
+            6.12,
+            -4.6,
+            93.11,
+            9.120000000000001,
+            -1.6
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 3,
+              "column": 3
+            },
+            {
+              "pin": "2",
+              "row": 4,
+              "column": 3
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "valid": true,
+      "unmodeled_instances": [
+        "T5a",
+        "T5b",
+        "T6a",
+        "T6b",
+        "T7a",
+        "T7b",
+        "T8a",
+        "T8b"
+      ],
+      "note": "Ingombri parallelepipedi nominali; nessun controllo di piegatura terminali, qualità contatti, accessibilità, saldatura o incastri reali. Margini e spessori devono essere misurati.",
+      "pins": [
+        {
+          "instance_id": "P1",
+          "pin": "1",
+          "board": "MF1",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "instance_id": "P1",
+          "pin": "2",
+          "board": "MF1",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "instance_id": "S1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "instance_id": "S1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 4,
+          "column": 3
+        },
+        {
+          "instance_id": "T5a",
+          "pin": "1",
+          "board": "MF1",
+          "row": 6,
+          "column": 0
+        },
+        {
+          "instance_id": "T5b",
+          "pin": "1",
+          "board": "MF1",
+          "row": 6,
+          "column": 1
+        },
+        {
+          "instance_id": "T6a",
+          "pin": "1",
+          "board": "MF1",
+          "row": 7,
+          "column": 0
+        },
+        {
+          "instance_id": "T6b",
+          "pin": "1",
+          "board": "MF1",
+          "row": 7,
+          "column": 5
+        },
+        {
+          "instance_id": "T7a",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "T7b",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "instance_id": "T8a",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "instance_id": "T8b",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 5
+        },
+        {
+          "instance_id": "U1",
+          "pin": "1",
+          "board": "BB1",
+          "row": 2,
+          "column": 4
+        },
+        {
+          "instance_id": "U1",
+          "pin": "2",
+          "board": "BB1",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "instance_id": "U1",
+          "pin": "3",
+          "board": "BB1",
+          "row": 3,
+          "column": 5
+        },
+        {
+          "instance_id": "U1",
+          "pin": "4",
+          "board": "BB1",
+          "row": 2,
+          "column": 5
+        }
+      ]
+    },
+    "complete": false,
+    "note": "Continuità nominale del cablaggio dichiarato; controlli di ingombro separati in geometry; nessuna saldatura reale, portata o simulazione elettrica. straight_mm misura le superfici superiori per compatibilità; termination_mm, se presente, usa le facce di terminazione nominali. Non lunghezze di taglio."
+  },
+  "after": {
+    "boards": 3,
+    "placed_pins": 16,
+    "wires": [
+      {
+        "index": 0,
+        "kind": "jumper",
+        "straight_mm": 40.081
+      },
+      {
+        "index": 1,
+        "kind": "soldered_wire",
+        "straight_mm": 2.54,
+        "termination_mm": 2.54
+      },
+      {
+        "index": 2,
+        "kind": "hybrid_wire",
+        "straight_mm": 42.54,
+        "termination_mm": 42.57
+      },
+      {
+        "index": 3,
+        "kind": "hybrid_wire",
+        "straight_mm": 64.49,
+        "termination_mm": 64.51
+      },
+      {
+        "index": 4,
+        "kind": "hybrid_wire",
+        "straight_mm": 61.9,
+        "termination_mm": 61.921
+      },
+      {
+        "index": 5,
+        "kind": "solder_bridge",
+        "straight_mm": 2.54,
+        "termination_mm": 2.54
+      },
+      {
+        "index": 6,
+        "kind": "soldered_wire",
+        "straight_mm": 12.7,
+        "termination_mm": 12.7
+      }
+    ],
+    "nets": [
+      {
+        "net_id": "N1",
+        "name": "Rete 1",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N2",
+        "name": "Rete 2",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N3",
+        "name": "Rete 3",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N4",
+        "name": "Rete 4",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N5",
+        "name": "Rete 5",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N6",
+        "name": "Rete 6",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N7",
+        "name": "Rete 7",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "N8",
+        "name": "Rete 8",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      }
+    ],
+    "issues": [],
+    "geometry": {
+      "boards": [
+        {
+          "id": "BB1",
+          "kind": "breadboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            17.78,
+            20.32,
+            22.86,
+            25.4,
+            27.94
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32,
+            22.86
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            29.94,
+            24.86
+          ],
+          "bounds": [
+            -2.0,
+            -2.0,
+            -8.0,
+            29.94,
+            24.86,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "MF1",
+          "kind": "perfboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32,
+            22.86,
+            25.4,
+            27.94
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            29.94,
+            19.78
+          ],
+          "bounds": [
+            38.0,
+            -2.0,
+            -1.6,
+            69.94,
+            19.78,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            40.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "ST1",
+          "kind": "stripboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            22.32,
+            19.78
+          ],
+          "bounds": [
+            80.22,
+            -2.0,
+            -1.6,
+            102.0,
+            22.32,
+            0.0
+          ],
+          "rotation": 90,
+          "origin": [
+            100.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "bodies": [
+        {
+          "instance_id": "U1",
+          "label": "U1",
+          "board": "BB1",
+          "side": "top",
+          "rect": [
+            11.47,
+            4.12,
+            16.47,
+            11.120000000000001
+          ],
+          "bounds": [
+            11.47,
+            4.12,
+            0.0,
+            16.47,
+            11.120000000000001,
+            3.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 2,
+              "column": 4
+            },
+            {
+              "pin": "2",
+              "row": 3,
+              "column": 4
+            },
+            {
+              "pin": "3",
+              "row": 3,
+              "column": 5
+            },
+            {
+              "pin": "4",
+              "row": 2,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "instance_id": "P1",
+          "label": "P1",
+          "board": "MF1",
+          "side": "top",
+          "rect": [
+            6.890000000000001,
+            6.12,
+            10.89,
+            9.120000000000001
+          ],
+          "bounds": [
+            46.89,
+            6.12,
+            0.0,
+            50.89,
+            9.120000000000001,
+            3.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 3,
+              "column": 3
+            },
+            {
+              "pin": "2",
+              "row": 3,
+              "column": 4
+            }
+          ]
+        },
+        {
+          "instance_id": "S1",
+          "label": "S1",
+          "board": "ST1",
+          "side": "bottom",
+          "rect": [
+            6.12,
+            6.890000000000001,
+            9.120000000000001,
+            10.89
+          ],
+          "bounds": [
+            89.11,
+            6.12,
+            -4.6,
+            93.11,
+            9.120000000000001,
+            -1.6
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 3,
+              "column": 3
+            },
+            {
+              "pin": "2",
+              "row": 4,
+              "column": 3
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "valid": true,
+      "unmodeled_instances": [
+        "T5a",
+        "T5b",
+        "T6a",
+        "T6b",
+        "T7a",
+        "T7b",
+        "T8a",
+        "T8b"
+      ],
+      "note": "Ingombri parallelepipedi nominali; nessun controllo di piegatura terminali, qualità contatti, accessibilità, saldatura o incastri reali. Margini e spessori devono essere misurati.",
+      "pins": [
+        {
+          "instance_id": "P1",
+          "pin": "1",
+          "board": "MF1",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "instance_id": "P1",
+          "pin": "2",
+          "board": "MF1",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "instance_id": "S1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "instance_id": "S1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 4,
+          "column": 3
+        },
+        {
+          "instance_id": "T5a",
+          "pin": "1",
+          "board": "MF1",
+          "row": 6,
+          "column": 0
+        },
+        {
+          "instance_id": "T5b",
+          "pin": "1",
+          "board": "MF1",
+          "row": 6,
+          "column": 1
+        },
+        {
+          "instance_id": "T6a",
+          "pin": "1",
+          "board": "MF1",
+          "row": 7,
+          "column": 0
+        },
+        {
+          "instance_id": "T6b",
+          "pin": "1",
+          "board": "MF1",
+          "row": 7,
+          "column": 5
+        },
+        {
+          "instance_id": "T7a",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "T7b",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "instance_id": "T8a",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "instance_id": "T8b",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 5
+        },
+        {
+          "instance_id": "U1",
+          "pin": "1",
+          "board": "BB1",
+          "row": 2,
+          "column": 4
+        },
+        {
+          "instance_id": "U1",
+          "pin": "2",
+          "board": "BB1",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "instance_id": "U1",
+          "pin": "3",
+          "board": "BB1",
+          "row": 3,
+          "column": 5
+        },
+        {
+          "instance_id": "U1",
+          "pin": "4",
+          "board": "BB1",
+          "row": 2,
+          "column": 5
+        }
+      ]
+    },
+    "complete": true,
+    "note": "Continuità nominale del cablaggio dichiarato; controlli di ingombro separati in geometry; nessuna saldatura reale, portata o simulazione elettrica. straight_mm misura le superfici superiori per compatibilità; termination_mm, se presente, usa le facce di terminazione nominali. Non lunghezze di taglio."
+  },
+  "added": [
+    {
+      "net_id": "N2",
+      "wire": {
+        "first": {
+          "board": "BB1",
+          "row": 3,
+          "column": 3
+        },
+        "second": {
+          "board": "MF1",
+          "row": 3,
+          "column": 4
+        },
+        "kind": "hybrid_wire"
+      },
+      "straight_mm": 42.57
+    },
+    {
+      "net_id": "N3",
+      "wire": {
+        "first": {
+          "board": "BB1",
+          "row": 3,
+          "column": 9
+        },
+        "second": {
+          "board": "ST1",
+          "row": 3,
+          "column": 2
+        },
+        "kind": "hybrid_wire"
+      },
+      "straight_mm": 64.51
+    },
+    {
+      "net_id": "N4",
+      "wire": {
+        "first": {
+          "board": "BB1",
+          "row": 2,
+          "column": 9
+        },
+        "second": {
+          "board": "ST1",
+          "row": 4,
+          "column": 2
+        },
+        "kind": "hybrid_wire"
+      },
+      "straight_mm": 61.921
+    },
+    {
+      "net_id": "N5",
+      "wire": {
+        "first": {
+          "board": "MF1",
+          "row": 6,
+          "column": 0
+        },
+        "second": {
+          "board": "MF1",
+          "row": 6,
+          "column": 1
+        },
+        "kind": "solder_bridge"
+      },
+      "straight_mm": 2.54
+    },
+    {
+      "net_id": "N6",
+      "wire": {
+        "first": {
+          "board": "MF1",
+          "row": 7,
+          "column": 0
+        },
+        "second": {
+          "board": "MF1",
+          "row": 7,
+          "column": 5
+        },
+        "kind": "soldered_wire"
+      },
+      "straight_mm": 12.7
+    }
+  ],
+  "cuts_added": [
+    {
+      "board": "ST1",
+      "row": 0,
+      "column": 3
+    }
+  ],
+  "diagnostics": [],
+  "candidate_checks": 70,
+  "note": "Proposta di continuità nominale; non è un percorso 3D, una lunghezza di taglio o una verifica di saldabilità. Verificare ERC, terminali e hardware reale.",
+  "approval_token": "bfcf327537179c7e11f1fd5e35e3d01b15663286be25197a3a2a3ba4687959d6"
+}

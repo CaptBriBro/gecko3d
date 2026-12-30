@@ -1,0 +1,29 @@
+<script lang="ts">
+ import type {Project,Vec3} from '$lib/models/project';
+ import type {AssemblyInstance,AssemblyCommand} from '$lib/models/assemblyClasses';
+ import type {SweepReport,InterferenceReport} from '$lib/models/interference';
+ import InterferencePanel from './InterferencePanel.svelte';
+ import {api} from '$lib/services/api';
+ let {project,instance,busy,onCommand}:{project:Project;instance:AssemblyInstance;busy:boolean;onCommand:(c:AssemblyCommand)=>Promise<void>}=$props();
+ let parent=$state(''),pivot=$state<Vec3>([0,0,0]),rotationAxis=$state<Vec3>([0,0,1]),custom=$state(false),minimum=$state(-180),maximum=$state(180),angle=$state(0),driver=$state(''),driverTeeth=$state(20),drivenTeeth=$state(40),internal=$state(false),clearance=$state(.25),steps=$state(5),scanning=$state(false),message=$state(''),sweep=$state<SweepReport|null>(null),report=$state<InterferenceReport|null>(null);
+ function canDrive(i:AssemblyInstance){const all=project.cad_assembly_instances??[];const seen=new Set([instance.id]);let cursor:AssemblyInstance|undefined=i;while(cursor){if(seen.has(cursor.id))return false;seen.add(cursor.id);const driverId:string|undefined=cursor.gear_coupling?.driver;cursor=driverId?all.find(x=>x.id===driverId):undefined}return true}
+ let candidates=$derived((project.cad_assembly_instances??[]).filter(i=>i.id!==instance.id&&i.parent===instance.parent&&i.revolute&&canDrive(i)));
+ $effect(()=>{parent=instance.parent??'';minimum=instance.revolute?.minimum??-180;maximum=instance.revolute?.maximum??180;angle=instance.revolute?.angle??0;sweep=null;report=null});
+ async function scan(motion:boolean){scanning=true;message='';try{const snapshot=project;if(motion){const result=await api.sweep(snapshot,instance.id,steps,clearance);if(snapshot!==project)throw Error('Progetto modificato');sweep=result}else{const result=await api.clearance(snapshot,clearance,instance.members);if(snapshot!==project)throw Error('Progetto modificato');report=result}}catch(e){message=String(e)}finally{scanning=false}}
+</script>
+<details><summary>Giunto rotazionale XYZ · rapporto di trasmissione</summary>
+ {#if instance.revolute}
+  <p>Asse {(instance.revolute.axis??[0,0,1]).map(v=>v.toFixed(2)).join(', ')} · perno relativo: {instance.revolute.pivot.join(', ')} mm</p>
+  {#if instance.gear_coupling}<p>Condotto · {instance.gear_coupling.driver_teeth}/{instance.gear_coupling.driven_teeth} · {instance.gear_coupling.internal?'stesso verso':'verso opposto'} · {instance.revolute.angle.toFixed(2)}°</p><button disabled={busy} onclick={()=>onCommand({kind:'assembly_gear_uncouple',instance:instance.id})}>Scollega rapporto</button>
+  {:else}<label>Angolo (°)<input type="range" min={instance.revolute.minimum} max={instance.revolute.maximum} step="1" bind:value={angle}/></label><p>{angle}°</p><button disabled={busy||scanning} onclick={()=>onCommand({kind:'assembly_revolute_set',instance:instance.id,angle})}>Applica angolo</button><button disabled={busy||scanning||instance.revolute.angle!==0} onclick={()=>onCommand({kind:'assembly_revolute_release',instance:instance.id})}>Rimuovi giunto a zero</button>
+  {#if candidates.length}<label>Gruppo motore<select bind:value={driver}><option value="">Seleziona</option>{#each candidates as d}<option value={d.id}>{d.name}</option>{/each}</select></label><label>Denti motore<input type="number" min="4" max="500" bind:value={driverTeeth}/></label><label>Denti condotto<input type="number" min="4" max="500" bind:value={drivenTeeth}/></label><label><input type="checkbox" bind:checked={internal}/> Stesso verso (interno)</label><button disabled={busy||!driver} onclick={()=>onCommand({kind:'assembly_gear_couple',instance:instance.id,driver,driver_teeth:driverTeeth,driven_teeth:drivenTeeth,internal})}>Collega rapporto angolare</button>{/if}
+  {/if}
+ {:else}
+  <p>La posa corrente è lo zero. Sono supportati gruppi terminali, asse XYZ globale.</p><label>Genitore fisso<select bind:value={parent}><option value="">Seleziona</option>{#each (project.cad_assembly_instances??[]).filter(i=>i.id!==instance.id&&!i.revolute) as i}<option value={i.id}>{i.name}</option>{/each}</select></label><label><input type="checkbox" bind:checked={custom}/> Perno personalizzato relativo al genitore</label>{#if custom}{#each ['X','Y','Z'] as axis,j}<label>{axis} mm<input type="number" step="any" bind:value={pivot[j]}/></label>{/each}{/if}<p>Direzione asse (normalizzata dal backend)</p>{#each ['X','Y','Z'] as axis,j}<label>Asse {axis}<input type="number" step="any" bind:value={rotationAxis[j]}/></label>{/each}<label>Minimo °<input type="number" bind:value={minimum}/></label><label>Massimo °<input type="number" bind:value={maximum}/></label><button disabled={busy||!parent||!rotationAxis.some(v=>v!==0)||minimum>0||maximum<0||minimum>=maximum} onclick={()=>onCommand({kind:'assembly_revolute_define',instance:instance.id,parent,pivot:custom?pivot:null,axis:rotationAxis,minimum,maximum})}>Crea giunto</button>
+ {/if}
+ <label>Gioco minimo (mm)<input type="number" min="0" max="100" step=".05" bind:value={clearance}/></label><button disabled={busy||scanning} onclick={()=>scan(false)}>Controlla gioco attuale</button>
+ {#if instance.revolute&&!instance.gear_coupling}<label>Campioni (2–9)<input type="number" min="2" max="9" bind:value={steps}/></label><button disabled={busy||scanning} onclick={()=>scan(true)}>Verifica posizioni angolari</button>{/if}
+ {#if sweep}<p>Verifica discreta {sweep.complete?'completata':'incompleta'}; non certifica la traiettoria.</p>{#each sweep.samples as sample}<p>{sample.travel.toFixed(2)}° · {sample.error??`${sample.report.issues.length} segnalazioni`}</p><InterferencePanel report={sample.report}/>{/each}{/if}
+ <InterferencePanel {report}/>{#if message}<p role="status">{message}</p>{/if}
+ <p class="muted">Il rapporto è cinematico, non garantisce accoppiamento dei denti, coppia o resistenza.</p>
+</details>

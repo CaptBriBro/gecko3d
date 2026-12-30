@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "name": "Prototipo ESP32 + I\u00b2C",
+    "assets": 0,
+    "unique_blobs": 0,
+    "step_files": 1,
+    "pdf_files": 1,
+    "workflows": 0,
+    "measurements": 0,
+    "approvals_to_recheck": 0,
+    "sha256": "d5d3bc22a95005cbdacd8bf78c9d410084f2863e5479f37c4b47389749602787"
+  },
+  "new_project_id": "47061365-acb3-4669-9a46-886b175a0f57",
+  "original_project_id": "34e79915-9367-4784-8df3-50a84feb387a",
+  "step_dimensions_mm": [
+    2.0,
+    3.0,
+    1.0
+  ],
+  "step_volume_mm3": 5.999999999999999,
+  "pdf_pages": 1,
+  "step_identical": true,
+  "pdf_identical": true,
+  "repository": "in-memory doubles; real STEP/PDF parsers and SQLite checkpoint store"
+}

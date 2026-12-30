@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"CommonJS","moduleResolution":"node","strict":true,"skipLibCheck":true,"outDir":"../.test-build","baseUrl":"..","paths":{"$lib/*":["src/lib/*"]}},"files":["../src/lib/sketch/mixedDraft.ts"]}

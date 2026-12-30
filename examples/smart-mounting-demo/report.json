@@ -1,0 +1,84 @@
+{
+  "outer_dimensions": [
+    56.0,
+    24.8,
+    42.2
+  ],
+  "printable_ids": [
+    "a59c5cfb-9bd1-5c9f-b179-d1b4606a5f1b",
+    "04e7cadc-bf29-5062-9a1e-e833fb4be333"
+  ],
+  "mounting": {
+    "supports": [
+      "module:v",
+      "module:b"
+    ],
+    "guides": [
+      "module:v"
+    ],
+    "openings": [
+      "v/USB"
+    ],
+    "warnings": [],
+    "extraction": [
+      {
+        "unit": "module:v",
+        "clear": true,
+        "obstacles": []
+      },
+      {
+        "unit": "module:b",
+        "clear": true,
+        "obstacles": []
+      }
+    ],
+    "cables": [
+      {
+        "name": "Libero",
+        "length_mm": 6.0,
+        "clear": true,
+        "obstacles": [],
+        "points": [
+          [
+            -19.0,
+            4.0,
+            10.0
+          ],
+          [
+            -13.0,
+            4.0,
+            10.0
+          ]
+        ],
+        "diameter": 1.0
+      },
+      {
+        "name": "Ostruito",
+        "length_mm": 9.0,
+        "clear": false,
+        "obstacles": [
+          "b"
+        ],
+        "points": [
+          [
+            -26.0,
+            0.0,
+            3.0
+          ],
+          [
+            -26.0,
+            0.0,
+            12.0
+          ]
+        ],
+        "diameter": 1.0
+      }
+    ]
+  },
+  "warnings": [
+    "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+    "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+    "Il coperchio è in posa montata; rigenerazione non automatica.",
+    "Cavo Ostruito: ostacoli b"
+  ]
+}

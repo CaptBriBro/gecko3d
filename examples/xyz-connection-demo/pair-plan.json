@@ -1,0 +1,16 @@
+{
+  "offset": [
+    -35.0,
+    0.0,
+    32.5
+  ],
+  "adapter_position": [
+    -45.0,
+    0.0,
+    22.5
+  ],
+  "excluded_lower_roles": [],
+  "bore": 9.0,
+  "samples": 5,
+  "structural": false
+}

@@ -1,0 +1,957 @@
+{
+  "reports": {
+    "uniform": {
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "options": {
+        "pattern": "gyroid",
+        "period_mm": 16.0,
+        "voxel_mm": 1.0,
+        "skin_mm": 3.0,
+        "threshold_low": 0.35,
+        "threshold_high": 0.35,
+        "gradient_axis": "z",
+        "keepouts": [],
+        "target_removed_fraction": null,
+        "target_tolerance": 0.01,
+        "final_target_removed_fraction": null,
+        "reinforcements": [],
+        "drains": [],
+        "drain_probe_diameter_mm": null,
+        "require_all_drained": true,
+        "auto_drain": null
+      },
+      "mm_per_unit": 20,
+      "grid": [
+        50,
+        51,
+        72
+      ],
+      "source_volume_mm3": 37440.865533683056,
+      "material_volume_mm3": 33230.86552404775,
+      "removed_mm3": 4210.000009635307,
+      "removed_fraction": 0.11244398198668377,
+      "eligible_voxels": 6708,
+      "removed_voxels": 4318,
+      "voxelization_error_fraction": 0.00037033154777317394,
+      "closed_void_components": 3,
+      "omitted_small_components": 15,
+      "retained_material_voxel_connected": true,
+      "conditional_clearance_lower_mm": 4.82922058760667,
+      "texture_preserved": true,
+      "bands": [
+        {
+          "eligible_voxels": 1560,
+          "removed_voxels": 1029,
+          "retained_fraction": 0.3403846153846154
+        },
+        {
+          "eligible_voxels": 5147,
+          "removed_voxels": 3288,
+          "retained_fraction": 0.361181270643093
+        },
+        {
+          "eligible_voxels": 1,
+          "removed_voxels": 1,
+          "retained_fraction": 0.0
+        }
+      ],
+      "topology": {
+        "faces": 16700,
+        "vertices": 8302,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 4.153858190505969
+      },
+      "note": "TPMS a foglio, soglia normalizzata non spessore esatto. Vuoti nuovi sigillati, senza drenaggio. Superfici sorgente e UV invariate; topologia voxel e margine campionato condizionati alla validit\u00e0 della sorgente. Nessuna verifica strutturale, tenuta o stampabilit\u00e0; non usare con resina/polvere intrappolabile senza drenaggio verificato.",
+      "manufacturing": {
+        "bounds_mm": [
+          [
+            -19.756674766540527,
+            -21.88518524169922,
+            -32.00000047683716
+          ],
+          [
+            22.647805213928223,
+            21.88518524169922,
+            32.00000047683716
+          ]
+        ],
+        "volume_mm3": 33230.86552404776,
+        "surface_area_mm2": 9987.651079240823,
+        "overhang_angle_deg": 45,
+        "orientations": [
+          {
+            "build_axis": [
+              1,
+              0,
+              0
+            ],
+            "height_mm": 42.40447998046875,
+            "downward_area_mm2": 1411.1648112868108,
+            "downward_area_fraction": 0.14129096021585044
+          },
+          {
+            "build_axis": [
+              -1,
+              0,
+              0
+            ],
+            "height_mm": 42.40447998046875,
+            "downward_area_mm2": 1478.054640310449,
+            "downward_area_fraction": 0.14798821350322927
+          },
+          {
+            "build_axis": [
+              0,
+              1,
+              0
+            ],
+            "height_mm": 43.77037048339844,
+            "downward_area_mm2": 1410.954522622063,
+            "downward_area_fraction": 0.14126990534888728
+          },
+          {
+            "build_axis": [
+              0,
+              -1,
+              0
+            ],
+            "height_mm": 43.77037048339844,
+            "downward_area_mm2": 1410.8437399244165,
+            "downward_area_fraction": 0.1412588133817403
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              1
+            ],
+            "height_mm": 64.00000095367432,
+            "downward_area_mm2": 498.21552944750607,
+            "downward_area_fraction": 0.049883153255427526
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              -1
+            ],
+            "height_mm": 64.00000095367432,
+            "downward_area_mm2": 470.00765961734464,
+            "downward_area_fraction": 0.04705887859801673
+          }
+        ],
+        "lowest_downward_area_axis": [
+          0,
+          0,
+          -1
+        ],
+        "note": "Screening angolare su triangoli, include superfici interne; non calcola supporti effettivi, ponti, spessori locali o tempi slicer."
+      }
+    },
+    "reinforced": {
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "options": {
+        "pattern": "gyroid",
+        "period_mm": 16.0,
+        "voxel_mm": 1.0,
+        "skin_mm": 3.0,
+        "threshold_low": 0.35,
+        "threshold_high": 0.35,
+        "gradient_axis": "z",
+        "keepouts": [],
+        "target_removed_fraction": null,
+        "target_tolerance": 0.01,
+        "final_target_removed_fraction": null,
+        "reinforcements": [
+          {
+            "center_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "transition_mm": 5.0,
+            "threshold_boost": 0.35
+          }
+        ],
+        "drains": [],
+        "drain_probe_diameter_mm": null,
+        "require_all_drained": true,
+        "auto_drain": null
+      },
+      "mm_per_unit": 20,
+      "grid": [
+        50,
+        51,
+        72
+      ],
+      "source_volume_mm3": 37440.865533683056,
+      "material_volume_mm3": 34404.990528985785,
+      "removed_mm3": 3035.87500469728,
+      "removed_fraction": 0.08108453053699054,
+      "eligible_voxels": 6708,
+      "removed_voxels": 3146,
+      "voxelization_error_fraction": 0.00037033154777317394,
+      "closed_void_components": 4,
+      "omitted_small_components": 17,
+      "retained_material_voxel_connected": true,
+      "conditional_clearance_lower_mm": 4.82922058760667,
+      "texture_preserved": true,
+      "bands": [
+        {
+          "eligible_voxels": 1560,
+          "removed_voxels": 1028,
+          "retained_fraction": 0.34102564102564104
+        },
+        {
+          "eligible_voxels": 5147,
+          "removed_voxels": 2117,
+          "retained_fraction": 0.5886924421993394
+        },
+        {
+          "eligible_voxels": 1,
+          "removed_voxels": 1,
+          "retained_fraction": 0.0
+        }
+      ],
+      "topology": {
+        "faces": 15340,
+        "vertices": 7624,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 4.300623816123223
+      },
+      "note": "TPMS a foglio, soglia normalizzata non spessore esatto. Vuoti nuovi sigillati, senza drenaggio. Superfici sorgente e UV invariate; topologia voxel e margine campionato condizionati alla validit\u00e0 della sorgente. Nessuna verifica strutturale, tenuta o stampabilit\u00e0; non usare con resina/polvere intrappolabile senza drenaggio verificato.",
+      "reinforcement_regions": [
+        {
+          "zone": {
+            "center_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "transition_mm": 5.0,
+            "threshold_boost": 0.35
+          },
+          "eligible_core_voxels": 1607,
+          "tpms_removed_core_voxels": 467,
+          "extra_drain_core_voxels": 0,
+          "retained_eligible_fraction": 0.7093963907902925
+        }
+      ],
+      "manufacturing": {
+        "bounds_mm": [
+          [
+            -19.756674766540527,
+            -21.88518524169922,
+            -32.00000047683716
+          ],
+          [
+            22.647805213928223,
+            21.88518524169922,
+            32.00000047683716
+          ]
+        ],
+        "volume_mm3": 34404.990528985785,
+        "surface_area_mm2": 9525.722473761609,
+        "overhang_angle_deg": 45,
+        "orientations": [
+          {
+            "build_axis": [
+              1,
+              0,
+              0
+            ],
+            "height_mm": 42.40447998046875,
+            "downward_area_mm2": 1390.507960311946,
+            "downward_area_fraction": 0.14597401552922304
+          },
+          {
+            "build_axis": [
+              -1,
+              0,
+              0
+            ],
+            "height_mm": 42.40447998046875,
+            "downward_area_mm2": 1449.8231386888297,
+            "downward_area_fraction": 0.15220085853669738
+          },
+          {
+            "build_axis": [
+              0,
+              1,
+              0
+            ],
+            "height_mm": 43.77037048339844,
+            "downward_area_mm2": 1377.7872579475725,
+            "downward_area_fraction": 0.1446386100101758
+          },
+          {
+            "build_axis": [
+              0,
+              -1,
+              0
+            ],
+            "height_mm": 43.77037048339844,
+            "downward_area_mm2": 1366.838374999153,
+            "downward_area_fraction": 0.14348920816915242
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              1
+            ],
+            "height_mm": 64.00000095367432,
+            "downward_area_mm2": 474.44974890968325,
+            "downward_area_fraction": 0.04980721937013644
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              -1
+            ],
+            "height_mm": 64.00000095367432,
+            "downward_area_mm2": 437.33303483110575,
+            "downward_area_fraction": 0.045910747036325056
+          }
+        ],
+        "lowest_downward_area_axis": [
+          0,
+          0,
+          -1
+        ],
+        "note": "Screening angolare su triangoli, include superfici interne; non calcola supporti effettivi, ponti, spessori locali o tempi slicer."
+      }
+    },
+    "final-drained": {
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "options": {
+        "pattern": "gyroid",
+        "period_mm": 16.0,
+        "voxel_mm": 1.0,
+        "skin_mm": 3.0,
+        "threshold_low": 0.35,
+        "threshold_high": 0.35,
+        "gradient_axis": "z",
+        "keepouts": [],
+        "target_removed_fraction": null,
+        "target_tolerance": 0.003,
+        "final_target_removed_fraction": 0.11,
+        "reinforcements": [
+          {
+            "center_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "transition_mm": 5.0,
+            "threshold_boost": 0.35
+          }
+        ],
+        "drains": [],
+        "drain_probe_diameter_mm": 3.0,
+        "require_all_drained": true,
+        "auto_drain": {
+          "diameter_mm": 6.0,
+          "max_ports": 12,
+          "directions": [
+            "-z",
+            "+z",
+            "-x",
+            "+x",
+            "-y",
+            "+y"
+          ]
+        }
+      },
+      "mm_per_unit": 20,
+      "grid": [
+        50,
+        51,
+        72
+      ],
+      "source_volume_mm3": 37440.865533683056,
+      "material_volume_mm3": 33374.70850220789,
+      "removed_mm3": 4066.157031475166,
+      "removed_fraction": 0.10860211091586852,
+      "eligible_voxels": 6708,
+      "removed_voxels": 4123,
+      "voxelization_error_fraction": 0.00037033154777317394,
+      "closed_void_components": 0,
+      "omitted_small_components": 18,
+      "retained_material_voxel_connected": true,
+      "conditional_clearance_lower_mm": null,
+      "texture_preserved": false,
+      "bands": [],
+      "topology": {
+        "faces": 30028,
+        "vertices": 14982,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 4.171838562775986
+      },
+      "drainage": {
+        "ports": [
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -1.6829999999999998,
+              -13.729
+            ],
+            "end_mm": [
+              -6.827000000000002,
+              -1.6829999999999998,
+              -13.729
+            ],
+            "diameter_mm": 6.0,
+            "opening_voxels": 29
+          },
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -4.683,
+              -6.728999999999999
+            ],
+            "end_mm": [
+              -10.827000000000002,
+              -4.683,
+              -6.728999999999999
+            ],
+            "diameter_mm": 6.0,
+            "opening_voxels": 29
+          },
+          {
+            "start_mm": [
+              28.647805213928223,
+              12.317,
+              -5.728999999999999
+            ],
+            "end_mm": [
+              5.172999999999998,
+              12.317,
+              -5.728999999999999
+            ],
+            "diameter_mm": 6.0,
+            "opening_voxels": 29
+          },
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -0.6829999999999998,
+              10.271
+            ],
+            "end_mm": [
+              -0.8270000000000017,
+              -0.6829999999999998,
+              10.271
+            ],
+            "diameter_mm": 6.0,
+            "opening_voxels": 29
+          }
+        ],
+        "connected_void_fraction": 1.0,
+        "trapped_void_voxels": 0,
+        "original_closed_void_voxels": 0,
+        "all_new_voids_exterior": true,
+        "extra_cut_voxels": 1153,
+        "removed_voxel_mm3": 4123.0,
+        "reconstruction_delta_mm3": 70.70850220788998,
+        "clearance_probe": {
+          "diameter_mm": 3.0,
+          "new_void_voxels": 2970,
+          "eligible_center_voxels": 445,
+          "accessible_center_voxels": 316,
+          "unreachable_center_voxels": 129,
+          "below_clearance_voxels": 2525,
+          "accessible_center_fraction": 0.7101123595505618,
+          "note": "Sonda discreta EDT: accessibilit\u00e0 dei centri a 6 vicini, non misura esatta della strozzatura o prova di drenaggio fisico."
+        }
+      },
+      "note": "Ricostruzione voxel neutra: texture non trasferita, pelle modificata alle bocche e approssimata altrove. Connettivit\u00e0 a 6 vicini, non prova di drenaggio fisico, passaggio minimo, pulizia, spessore o resistenza.",
+      "automatic_drainage": {
+        "strategy": "bounded_axis_greedy",
+        "candidate_trials": 4,
+        "initial_components": 4,
+        "ports": 4,
+        "unconnected_voxels": 0,
+        "failed_component_ids": [],
+        "drains": [
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -1.6829999999999998,
+              -13.729
+            ],
+            "end_mm": [
+              -6.827000000000002,
+              -1.6829999999999998,
+              -13.729
+            ],
+            "diameter_mm": 6.0
+          },
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -4.683,
+              -6.728999999999999
+            ],
+            "end_mm": [
+              -10.827000000000002,
+              -4.683,
+              -6.728999999999999
+            ],
+            "diameter_mm": 6.0
+          },
+          {
+            "start_mm": [
+              28.647805213928223,
+              12.317,
+              -5.728999999999999
+            ],
+            "end_mm": [
+              5.172999999999998,
+              12.317,
+              -5.728999999999999
+            ],
+            "diameter_mm": 6.0
+          },
+          {
+            "start_mm": [
+              -25.756674766540527,
+              -0.6829999999999998,
+              10.271
+            ],
+            "end_mm": [
+              -0.8270000000000017,
+              -0.6829999999999998,
+              10.271
+            ],
+            "diameter_mm": 6.0
+          }
+        ],
+        "note": "Ricerca assiale limitata a 96 tentativi e 8 linee candidate per direzione/componente; non ottimo globale. Verifica finale identica ai drenaggi manuali."
+      },
+      "reinforcement_regions": [
+        {
+          "zone": {
+            "center_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "size_mm": [
+              12.0,
+              12.0,
+              12.0
+            ],
+            "transition_mm": 5.0,
+            "threshold_boost": 0.35
+          },
+          "eligible_core_voxels": 1607,
+          "tpms_removed_core_voxels": 421,
+          "extra_drain_core_voxels": 0,
+          "retained_eligible_fraction": 0.7380211574362165
+        }
+      ],
+      "manufacturing": {
+        "bounds_mm": [
+          [
+            -19.327000379562378,
+            -22.183001041412354,
+            -32.22899913787842
+          ],
+          [
+            22.672998905181885,
+            21.816999912261963,
+            31.770999431610107
+          ]
+        ],
+        "volume_mm3": 33374.70850220789,
+        "surface_area_mm2": 10552.735459740006,
+        "overhang_angle_deg": 45,
+        "orientations": [
+          {
+            "build_axis": [
+              1,
+              0,
+              0
+            ],
+            "height_mm": 41.99999928474426,
+            "downward_area_mm2": 800.5885556069669,
+            "downward_area_fraction": 0.07586550033982292
+          },
+          {
+            "build_axis": [
+              -1,
+              0,
+              0
+            ],
+            "height_mm": 41.99999928474426,
+            "downward_area_mm2": 824.6948994954809,
+            "downward_area_fraction": 0.07814986954252706
+          },
+          {
+            "build_axis": [
+              0,
+              1,
+              0
+            ],
+            "height_mm": 44.000000953674316,
+            "downward_area_mm2": 1114.5992791912836,
+            "downward_area_fraction": 0.10562183458910895
+          },
+          {
+            "build_axis": [
+              0,
+              -1,
+              0
+            ],
+            "height_mm": 44.000000953674316,
+            "downward_area_mm2": 1078.652565475085,
+            "downward_area_fraction": 0.10221544637314925
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              1
+            ],
+            "height_mm": 63.999998569488525,
+            "downward_area_mm2": 786.0495892844291,
+            "downward_area_fraction": 0.07448775649529979
+          },
+          {
+            "build_axis": [
+              0,
+              0,
+              -1
+            ],
+            "height_mm": 63.999998569488525,
+            "downward_area_mm2": 803.314576773837,
+            "downward_area_fraction": 0.07612382399223232
+          }
+        ],
+        "lowest_downward_area_axis": [
+          0,
+          0,
+          1
+        ],
+        "note": "Screening angolare su triangoli, include superfici interne; non calcola supporti effettivi, ponti, spessori locali o tempi slicer."
+      },
+      "final_target": {
+        "requested_fraction": 0.11,
+        "tolerance_fraction": 0.003,
+        "achieved_fraction": 0.10860211091586852,
+        "error_fraction": 0.001397889084131479,
+        "solved_threshold": 0.375,
+        "trials": [
+          {
+            "threshold": 0.35,
+            "achieved_fraction": 0.1133473717114477,
+            "ports": 4,
+            "valid": true
+          },
+          {
+            "threshold": 0.15,
+            "valid": false,
+            "reason": "Reticolo disconnette il materiale alla risoluzione scelta"
+          },
+          {
+            "threshold": 0.55,
+            "achieved_fraction": 0.05842298390951635,
+            "ports": 2,
+            "valid": true
+          },
+          {
+            "threshold": 0.75,
+            "achieved_fraction": 0.07170949078160639,
+            "ports": 7,
+            "valid": true
+          },
+          {
+            "threshold": 0.9,
+            "achieved_fraction": 0.04757699092593506,
+            "ports": 5,
+            "valid": true
+          },
+          {
+            "threshold": 0.45,
+            "achieved_fraction": 0.08533987343372265,
+            "ports": 3,
+            "valid": true
+          },
+          {
+            "threshold": 0.4,
+            "achieved_fraction": 0.09522546205389648,
+            "ports": 3,
+            "valid": true
+          },
+          {
+            "threshold": 0.375,
+            "achieved_fraction": 0.10860211091586852,
+            "ports": 4,
+            "valid": true
+          }
+        ],
+        "note": "Volume finale ricostruito incluso drenaggio e scostamento raster; ricerca limitata, non ottimo globale."
+      }
+    }
+  },
+  "print_job": {
+    "source_sha256": "914f510d02199afa8a79cf536cb5759ec264840b1f0017557e05c6567d4478b8",
+    "mm_per_unit": 20,
+    "options": {
+      "build_axis": "-x",
+      "bed_mm": [
+        220.0,
+        220.0,
+        250.0
+      ],
+      "edge_margin_mm": 5.0,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.2,
+      "material": "PETG"
+    },
+    "transform_local_mm_to_bed": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        110.22899985313416
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        110.1830005645752
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        22.672998905181885
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bounds_mm": [
+      [
+        78.00000071525574,
+        87.99999952316284,
+        0.0
+      ],
+      [
+        141.99999928474426,
+        132.00000047683716,
+        41.99999928474426
+      ]
+    ],
+    "size_mm": [
+      63.999998569488525,
+      44.000000953674316,
+      41.99999928474426
+    ],
+    "volume_mm3": 33374.70850220789,
+    "fits_bed": true,
+    "orientation": {
+      "bounds_mm": [
+        [
+          78.00000071525574,
+          87.99999952316284,
+          0.0
+        ],
+        [
+          141.99999928474426,
+          132.00000047683716,
+          41.99999928474426
+        ]
+      ],
+      "volume_mm3": 33374.70850220789,
+      "surface_area_mm2": 10552.735459740006,
+      "overhang_angle_deg": 45,
+      "orientations": [
+        {
+          "build_axis": [
+            1,
+            0,
+            0
+          ],
+          "height_mm": 63.999998569488525,
+          "downward_area_mm2": 786.0495892844291,
+          "downward_area_fraction": 0.07448775649529979
+        },
+        {
+          "build_axis": [
+            -1,
+            0,
+            0
+          ],
+          "height_mm": 63.999998569488525,
+          "downward_area_mm2": 803.314576773837,
+          "downward_area_fraction": 0.07612382399223232
+        },
+        {
+          "build_axis": [
+            0,
+            1,
+            0
+          ],
+          "height_mm": 44.000000953674316,
+          "downward_area_mm2": 1114.5992791912836,
+          "downward_area_fraction": 0.10562183458910895
+        },
+        {
+          "build_axis": [
+            0,
+            -1,
+            0
+          ],
+          "height_mm": 44.000000953674316,
+          "downward_area_mm2": 1078.652565475085,
+          "downward_area_fraction": 0.10221544637314925
+        },
+        {
+          "build_axis": [
+            0,
+            0,
+            1
+          ],
+          "height_mm": 41.99999928474426,
+          "downward_area_mm2": 824.6948994954809,
+          "downward_area_fraction": 0.07814986954252706
+        },
+        {
+          "build_axis": [
+            0,
+            0,
+            -1
+          ],
+          "height_mm": 41.99999928474426,
+          "downward_area_mm2": 800.5885556069669,
+          "downward_area_fraction": 0.07586550033982292
+        }
+      ],
+      "lowest_downward_area_axis": [
+        1,
+        0,
+        0
+      ],
+      "note": "Screening angolare su triangoli, include superfici interne; non calcola supporti effettivi, ponti, spessori locali o tempi slicer."
+    },
+    "slicer_executed": false,
+    "note": "3MF Core e STL posizionati in coordinate piatto (origine angolo inferiore). Parametri processo indicativi in JSON, non importati automaticamente dallo slicer. Nessun G-code, supporto o certificazione di stampa."
+  },
+  "reimport": {
+    "uniform.stl": {
+      "faces": 16700,
+      "volume_mm3": 33230.86561740609
+    },
+    "uniform.3mf": {
+      "faces": 16700,
+      "volume_mm3": 33230.865524041954
+    },
+    "uniform.glb": {
+      "meshes": 2,
+      "faces": 16700
+    },
+    "uniform-section.glb": {
+      "meshes": 3,
+      "faces": 10544
+    },
+    "reinforced.stl": {
+      "faces": 15340,
+      "volume_mm3": 34404.99063351176
+    },
+    "reinforced.3mf": {
+      "faces": 15340,
+      "volume_mm3": 34404.990528979804
+    },
+    "reinforced.glb": {
+      "meshes": 2,
+      "faces": 15340
+    },
+    "reinforced-section.glb": {
+      "meshes": 3,
+      "faces": 9760
+    },
+    "final-drained.stl": {
+      "faces": 30028,
+      "volume_mm3": 33374.708359654986
+    },
+    "final-drained.3mf": {
+      "faces": 30028,
+      "volume_mm3": 33374.708502216374
+    },
+    "final-drained.glb": {
+      "meshes": 1,
+      "faces": 30028
+    },
+    "final-drained-section.glb": {
+      "meshes": 2,
+      "faces": 17734
+    },
+    "print.3mf": {
+      "volume_mm3": 33374.708502204216,
+      "bounds_mm": [
+        [
+          78.0000007153,
+          87.9999995232,
+          0.0
+        ],
+        [
+          141.999999285,
+          132.000000477,
+          41.9999992847
+        ]
+      ]
+    },
+    "print.stl": {
+      "volume_mm3": 33374.70915500323,
+      "bounds_mm": [
+        [
+          78.0,
+          88.0,
+          0.0
+        ],
+        [
+          142.0,
+          132.0,
+          42.0
+        ]
+      ]
+    }
+  }
+}

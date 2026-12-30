@@ -1,0 +1,52 @@
+{
+  "boards": 3,
+  "placed_pins": 6,
+  "wires": [
+    {
+      "index": 0,
+      "kind": "jumper",
+      "straight_mm": 35.092
+    },
+    {
+      "index": 1,
+      "kind": "solder_bridge",
+      "straight_mm": 2.54
+    },
+    {
+      "index": 2,
+      "kind": "jumper",
+      "straight_mm": 25.049
+    },
+    {
+      "index": 3,
+      "kind": "jumper",
+      "straight_mm": 65.0
+    }
+  ],
+  "nets": [
+    {
+      "net_id": "vcc",
+      "name": "VCC",
+      "groups": 1,
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net_id": "sig",
+      "name": "LED_A",
+      "groups": 1,
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net_id": "gnd",
+      "name": "GND",
+      "groups": 1,
+      "missing": [],
+      "connected": true
+    }
+  ],
+  "issues": [],
+  "complete": true,
+  "note": "Continuità nominale del cablaggio dichiarato; nessun controllo meccanico, saldatura reale, portata o simulazione elettrica. Lunghezze rettilinee minime, non lunghezze di taglio."
+}

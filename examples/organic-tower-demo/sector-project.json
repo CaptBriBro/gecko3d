@@ -1,0 +1,1117 @@
+{
+  "id": "3c2a1d8e-2b38-4757-afaa-e46d746e56bf",
+  "name": "Torre organica a settori",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "940cada5-16d6-58fd-ace6-9b896b100816",
+      "name": "Torre A / Base torre",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 46.0
+        },
+        "height": 10.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "e96d04c7-c78d-531a-841e-1cce7d6758cf",
+            "enabled": true,
+            "label": "Sede tubo e nucleo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 7.0,
+            "diameter": 80.5,
+            "height": 3.02
+          },
+          {
+            "id": "1c58602d-3983-5efa-b332-d36c833d8039",
+            "enabled": true,
+            "label": "Foro inferiore passante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 10.0,
+            "height": 7.04
+          }
+        ]
+      },
+      "mechanical_role": "base",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "4cc717d3-e874-5938-8e53-aa98007127ff"
+    },
+    {
+      "id": "e783fb2b-fd45-530d-8920-374e55e36704",
+      "name": "Torre A / Tubo trasparente (geometria nominale)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 40.0
+        },
+        "height": 120.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "9b4b71ea-5563-538c-9535-c1d2bae3b597",
+            "enabled": true,
+            "label": "Cavità tubo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 76.0,
+            "height": 120.04
+          },
+          {
+            "id": "7bfaefb3-3a00-526d-a994-8b842ebb0613",
+            "enabled": true,
+            "label": "Foro laterale 1",
+            "kind": "oriented_extrude_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  32.0,
+                  0.0,
+                  12.0
+                ],
+                "normal": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "x_dir": [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "circle",
+                "x": 0.0,
+                "y": 0.0,
+                "radius": 4.0
+              }
+            },
+            "height": 10.0,
+            "face_reference": null
+          },
+          {
+            "id": "955721d9-6dd1-5a80-9405-39503880d480",
+            "enabled": true,
+            "label": "Foro laterale 2",
+            "kind": "oriented_extrude_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  -32.0,
+                  3.91886975727153e-15,
+                  35.0
+                ],
+                "normal": [
+                  -1.0,
+                  1.2246467991473532e-16,
+                  0.0
+                ],
+                "x_dir": [
+                  -1.2246467991473532e-16,
+                  -1.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "circle",
+                "x": 0.0,
+                "y": 0.0,
+                "radius": 4.0
+              }
+            },
+            "height": 10.0,
+            "face_reference": null
+          }
+        ]
+      },
+      "mechanical_role": "tube",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "4cc717d3-e874-5938-8e53-aa98007127ff"
+    },
+    {
+      "id": "52b46bca-3a9b-572d-a71f-97d348485008",
+      "name": "Torre A / Nucleo a camere organiche",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d7cdb5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 37.75
+        },
+        "height": 96.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "ff4b869e-2a81-5313-b567-93d19f0c3596",
+            "enabled": true,
+            "label": "Camera organica 1",
+            "kind": "revolve_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "normal": [
+                  -0.573576436351046,
+                  -0.8191520442889918,
+                  0.0
+                ],
+                "x_dir": [
+                  0.8191520442889918,
+                  -0.573576436351046,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "0",
+                    "start": [
+                      38.75,
+                      3.0
+                    ],
+                    "end": [
+                      12.75,
+                      3.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "1",
+                    "center": [
+                      12.75,
+                      6.0
+                    ],
+                    "radius": 3.0,
+                    "start_angle": -90.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "2",
+                    "start": [
+                      9.75,
+                      6.0
+                    ],
+                    "end": [
+                      9.75,
+                      17.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "3",
+                    "center": [
+                      12.75,
+                      17.0
+                    ],
+                    "radius": 3.0,
+                    "start_angle": 180.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "4",
+                    "start": [
+                      12.75,
+                      20.0
+                    ],
+                    "end": [
+                      38.75,
+                      20.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "5",
+                    "start": [
+                      38.75,
+                      20.0
+                    ],
+                    "end": [
+                      38.75,
+                      3.0
+                    ]
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "axis_start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis_end": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "angle": 290.0
+          },
+          {
+            "id": "8c9a37cd-0494-5958-a88a-8262680023d4",
+            "enabled": true,
+            "label": "Camera organica 2",
+            "kind": "revolve_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "normal": [
+                  0.6427876096865395,
+                  0.7660444431189779,
+                  0.0
+                ],
+                "x_dir": [
+                  -0.7660444431189779,
+                  0.6427876096865395,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "0",
+                    "start": [
+                      38.75,
+                      23.0
+                    ],
+                    "end": [
+                      10.75,
+                      23.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "1",
+                    "center": [
+                      10.75,
+                      25.0
+                    ],
+                    "radius": 2.0,
+                    "start_angle": -90.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "2",
+                    "start": [
+                      8.75,
+                      25.0
+                    ],
+                    "end": [
+                      8.75,
+                      46.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "3",
+                    "center": [
+                      10.75,
+                      46.0
+                    ],
+                    "radius": 2.0,
+                    "start_angle": 180.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "4",
+                    "start": [
+                      10.75,
+                      48.0
+                    ],
+                    "end": [
+                      38.75,
+                      48.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "5",
+                    "start": [
+                      38.75,
+                      48.0
+                    ],
+                    "end": [
+                      38.75,
+                      23.0
+                    ]
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "axis_start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis_end": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "angle": 290.0
+          },
+          {
+            "id": "21500423-1d86-5724-814e-1eb3baebf7e6",
+            "enabled": true,
+            "label": "Camera organica 3",
+            "kind": "revolve_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "normal": [
+                  -0.573576436351046,
+                  -0.8191520442889918,
+                  0.0
+                ],
+                "x_dir": [
+                  0.8191520442889918,
+                  -0.573576436351046,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "0",
+                    "start": [
+                      38.75,
+                      51.0
+                    ],
+                    "end": [
+                      10.75,
+                      51.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "1",
+                    "center": [
+                      10.75,
+                      54.0
+                    ],
+                    "radius": 3.0,
+                    "start_angle": -90.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "2",
+                    "start": [
+                      7.75,
+                      54.0
+                    ],
+                    "end": [
+                      7.75,
+                      67.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "3",
+                    "center": [
+                      10.75,
+                      67.0
+                    ],
+                    "radius": 3.0,
+                    "start_angle": 180.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "4",
+                    "start": [
+                      10.75,
+                      70.0
+                    ],
+                    "end": [
+                      38.75,
+                      70.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "5",
+                    "start": [
+                      38.75,
+                      70.0
+                    ],
+                    "end": [
+                      38.75,
+                      51.0
+                    ]
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "axis_start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis_end": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "angle": 290.0
+          },
+          {
+            "id": "64f08f29-3bcd-5a6c-813c-e5548486a424",
+            "enabled": true,
+            "label": "Camera organica 4",
+            "kind": "revolve_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "normal": [
+                  0.6427876096865395,
+                  0.7660444431189779,
+                  0.0
+                ],
+                "x_dir": [
+                  -0.7660444431189779,
+                  0.6427876096865395,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "0",
+                    "start": [
+                      38.75,
+                      73.0
+                    ],
+                    "end": [
+                      12.75,
+                      73.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "1",
+                    "center": [
+                      12.75,
+                      77.0
+                    ],
+                    "radius": 4.0,
+                    "start_angle": -90.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "2",
+                    "start": [
+                      8.75,
+                      77.0
+                    ],
+                    "end": [
+                      8.75,
+                      89.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "3",
+                    "center": [
+                      12.75,
+                      89.0
+                    ],
+                    "radius": 4.0,
+                    "start_angle": 180.0,
+                    "sweep": -90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "4",
+                    "start": [
+                      12.75,
+                      93.0
+                    ],
+                    "end": [
+                      38.75,
+                      93.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "5",
+                    "start": [
+                      38.75,
+                      93.0
+                    ],
+                    "end": [
+                      38.75,
+                      73.0
+                    ]
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "axis_start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis_end": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "angle": 290.0
+          },
+          {
+            "id": "3661f746-920a-543c-b539-63cb6c99ad50",
+            "enabled": true,
+            "label": "Passaggio 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "0de38aef-2f88-5735-ba77-eef47f5ffba3",
+            "enabled": true,
+            "label": "Passaggio 2",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -24.0,
+            "y": 2.9391523179536475e-15,
+            "z": 19.98,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "edc440f4-caad-592c-97f9-269a6c64a469",
+            "enabled": true,
+            "label": "Passaggio 3",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": -5.878304635907295e-15,
+            "z": 47.98,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "2e6cb8aa-f5ef-5303-a06d-3191d2b1d7ab",
+            "enabled": true,
+            "label": "Passaggio 4",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -24.0,
+            "y": 8.817456953860943e-15,
+            "z": 69.98,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "7e637f1b-d2cd-5e9a-bb19-0bd813bc8b0f",
+            "enabled": true,
+            "label": "Passaggio 5",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": -1.175660927181459e-14,
+            "z": 92.98,
+            "diameter": 12.0,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "core",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "4cc717d3-e874-5938-8e53-aa98007127ff"
+    },
+    {
+      "id": "d23c1fcf-ea5d-5abf-b753-cf4ff6d91931",
+      "name": "Torre A / Tappo superiore",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        127.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 43.0
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "dd508c80-98cf-58a9-909c-83bf4ef8de4a",
+            "enabled": true,
+            "label": "Battuta tappo",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -3.0,
+            "diameter": 75.5,
+            "height": 3.02
+          },
+          {
+            "id": "70edc884-817f-5a5b-874b-3b41151be73d",
+            "enabled": true,
+            "label": "Bocchettone superiore",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.98,
+            "diameter": 16.0,
+            "height": 10.02
+          },
+          {
+            "id": "6eb8584d-fd16-5dc8-bd13-0e0d5ee332e6",
+            "enabled": true,
+            "label": "Foro superiore passante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -3.02,
+            "diameter": 12.0,
+            "height": 17.04
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          127.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "4cc717d3-e874-5938-8e53-aa98007127ff"
+    },
+    {
+      "id": "959ea497-d9d4-5b09-b63b-5bc812abae6a",
+      "name": "Torre A / Tappo cieco",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        141.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d6a044",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 8.0
+        },
+        "height": 3.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "6e587362-3f7d-507c-9631-7439ead98c01",
+            "enabled": true,
+            "label": "Perno tappo removibile",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -5.0,
+            "diameter": 11.5,
+            "height": 5.02
+          }
+        ]
+      },
+      "mechanical_role": "plug",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          141.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "4cc717d3-e874-5938-8e53-aa98007127ff"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "cb1329b1-1532-53ed-a081-0b5145f9922b",
+      "name": "TorreOrganica",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "tower_nest",
+        "diameter": 80.0,
+        "tube_height": 120.0,
+        "tube_wall": 2.0,
+        "base_height": 10.0,
+        "base_margin": 6.0,
+        "seat_depth": 3.0,
+        "lid_thickness": 4.0,
+        "clearance": 0.25,
+        "top_chamber_height": 8.0,
+        "core_style": "organic",
+        "organic_chambers": [
+          {
+            "height": 17.0,
+            "depth": 28.0,
+            "rounding": 3.0,
+            "start_angle": -35.0,
+            "sweep": 290.0
+          },
+          {
+            "height": 25.0,
+            "depth": 29.0,
+            "rounding": 2.0,
+            "start_angle": 140.0,
+            "sweep": 290.0
+          },
+          {
+            "height": 19.0,
+            "depth": 30.0,
+            "rounding": 3.0,
+            "start_angle": -35.0,
+            "sweep": 290.0
+          },
+          {
+            "height": 20.0,
+            "depth": 29.0,
+            "rounding": 4.0,
+            "start_angle": 140.0,
+            "sweep": 290.0
+          }
+        ],
+        "side_ports": [
+          {
+            "angle": 0.0,
+            "z": 12.0,
+            "diameter": 8.0
+          },
+          {
+            "angle": 180.0,
+            "z": 35.0,
+            "diameter": 8.0
+          }
+        ],
+        "chamber_rounding": 2.0,
+        "passage_twist": 180.0,
+        "levels": 5,
+        "shelf_thickness": 3.0,
+        "shaft_diameter": 14.0,
+        "passage_diameter": 12.0,
+        "passage_offset": 24.0,
+        "top_port": true,
+        "top_plug": true,
+        "top_port_diameter": 12.0,
+        "top_port_wall": 2.0,
+        "top_port_height": 10.0,
+        "top_port_x": 0.0,
+        "top_port_y": 0.0,
+        "bottom_port": true,
+        "bottom_port_diameter": 10.0,
+        "bottom_port_x": 24.0,
+        "bottom_port_y": 0.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "4cc717d3-e874-5938-8e53-aa98007127ff",
+      "template_id": "cb1329b1-1532-53ed-a081-0b5145f9922b",
+      "name": "Torre A",
+      "values": {
+        "diameter": 80.0,
+        "tube_height": 120.0,
+        "tube_wall": 2.0,
+        "base_height": 10.0,
+        "base_margin": 6.0,
+        "seat_depth": 3.0,
+        "lid_thickness": 4.0,
+        "clearance": 0.25,
+        "top_chamber_height": 8.0,
+        "core_style": "organic",
+        "chamber_rounding": 2.0,
+        "passage_twist": 180.0,
+        "levels": 5,
+        "shelf_thickness": 3.0,
+        "shaft_diameter": 14.0,
+        "passage_diameter": 12.0,
+        "passage_offset": 24.0,
+        "top_port": true,
+        "top_plug": true,
+        "top_port_diameter": 12.0,
+        "top_port_wall": 2.0,
+        "top_port_height": 10.0,
+        "top_port_x": 0.0,
+        "top_port_y": 0.0,
+        "bottom_port": true,
+        "bottom_port_diameter": 10.0,
+        "bottom_port_x": 24.0,
+        "bottom_port_y": 0.0,
+        "layout": "assembly"
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "940cada5-16d6-58fd-ace6-9b896b100816",
+        "e783fb2b-fd45-530d-8920-374e55e36704",
+        "52b46bca-3a9b-572d-a71f-97d348485008",
+        "d23c1fcf-ea5d-5abf-b753-cf4ff6d91931",
+        "959ea497-d9d4-5b09-b63b-5bc812abae6a"
+      ],
+      "fingerprint": "d9c4e52462b5afe646b3954974ae4329dcbea17c2a4c19183ecdbff79c1e9724",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

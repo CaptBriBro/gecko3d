@@ -1,0 +1,6216 @@
+{
+  "engine": "scipy-numpy-mna-linear",
+  "analysis": "transient",
+  "axis_unit": "s",
+  "samples": [
+    {
+      "x": 1e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.900990099009901
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 9.90099009900991e-05
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 9.900990099009902e-05
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -9.900990099009902e-05
+        }
+      ]
+    },
+    {
+      "x": 2e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.80296049406921
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0001970395059307908
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0001970395059307911
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0001970395059307911
+        }
+      ]
+    },
+    {
+      "x": 3.0000000000000004e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.705901479276443
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0002940985207235567
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0002940985207235556
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0002940985207235556
+        }
+      ]
+    },
+    {
+      "x": 4e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.609803444828161
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0003901965551718387
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00039019655517183726
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00039019655517183726
+        }
+      ]
+    },
+    {
+      "x": 5e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.514656876067487
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00048534312393251253
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0004853431239325121
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0004853431239325121
+        }
+      ]
+    },
+    {
+      "x": 6.000000000000001e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.420452352542068
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0005795476474579325
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0005795476474579328
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0005795476474579328
+        }
+      ]
+    },
+    {
+      "x": 7.000000000000001e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.327180547071354
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0006728194529286462
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0006728194529286464
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0006728194529286464
+        }
+      ]
+    },
+    {
+      "x": 8e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.234832224823123
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0007651677751768773
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0007651677751768777
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0007651677751768777
+        }
+      ]
+    },
+    {
+      "x": 9e-05,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.143398242399131
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0008566017576008687
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0008566017576008692
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0008566017576008692
+        }
+      ]
+    },
+    {
+      "x": 0.0001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 9.052869546929832
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0009471304530701677
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0009471304530701677
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0009471304530701677
+        }
+      ]
+    },
+    {
+      "x": 0.00011,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.963237175178051
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.001036762824821949
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.001036762824821948
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.001036762824821948
+        }
+      ]
+    },
+    {
+      "x": 0.00012000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.874492252651535
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0011255077473484648
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0011255077473484635
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0011255077473484635
+        }
+      ]
+    },
+    {
+      "x": 0.00013000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.786625992724295
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0012133740072757053
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0012133740072757066
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0012133740072757066
+        }
+      ]
+    },
+    {
+      "x": 0.00014000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.699629695766626
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0013003703042333736
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.001300370304233373
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.001300370304233373
+        }
+      ]
+    },
+    {
+      "x": 0.00015000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.613494748283788
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.001386505251716212
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.001386505251716211
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.001386505251716211
+        }
+      ]
+    },
+    {
+      "x": 0.00016,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.528212622063158
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0014717873779368418
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0014717873779368426
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0014717873779368426
+        }
+      ]
+    },
+    {
+      "x": 0.00017,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.44377487332986
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0015562251266701406
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0015562251266701414
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0015562251266701414
+        }
+      ]
+    },
+    {
+      "x": 0.00018,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.360173141910751
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0016398268580892488
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.001639826858089249
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.001639826858089249
+        }
+      ]
+    },
+    {
+      "x": 0.00019,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.277399150406685
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0017226008495933147
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.001722600849593316
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.001722600849593316
+        }
+      ]
+    },
+    {
+      "x": 0.0002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.195444703372955
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0018045552966270452
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0018045552966270456
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0018045552966270456
+        }
+      ]
+    },
+    {
+      "x": 0.00021,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.114301686507876
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0018856983134921243
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0018856983134921247
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0018856983134921247
+        }
+      ]
+    },
+    {
+      "x": 0.00022,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 8.033962065849382
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0019660379341506183
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0019660379341506187
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0019660379341506187
+        }
+      ]
+    },
+    {
+      "x": 0.00023,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.954417886979585
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002045582113020415
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0020455821130204144
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0020455821130204144
+        }
+      ]
+    },
+    {
+      "x": 0.00024000000000000003,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.875661274237213
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0021243387257627866
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002124338725762786
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002124338725762786
+        }
+      ]
+    },
+    {
+      "x": 0.00025,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.797684429937836
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002202315570062164
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0022023155700621644
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0022023155700621644
+        }
+      ]
+    },
+    {
+      "x": 0.00026000000000000003,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.720479633601817
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002279520366398183
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002279520366398183
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002279520366398183
+        }
+      ]
+    },
+    {
+      "x": 0.00027,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.644039241189919
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002355960758810081
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002355960758810082
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002355960758810082
+        }
+      ]
+    },
+    {
+      "x": 0.00028000000000000003,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.568355684346453
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0024316443156535473
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0024316443156535464
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0024316443156535464
+        }
+      ]
+    },
+    {
+      "x": 0.00029,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.493421469649954
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0025065785303500458
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0025065785303500458
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0025065785303500458
+        }
+      ]
+    },
+    {
+      "x": 0.00030000000000000003,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.419229177871241
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002580770822128759
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0025807708221287583
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0025807708221287583
+        }
+      ]
+    },
+    {
+      "x": 0.00031,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.345771463238853
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0026542285367611475
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002654228536761147
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002654228536761147
+        }
+      ]
+    },
+    {
+      "x": 0.00032,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.273041052711735
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0027269589472882654
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0027269589472882646
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0027269589472882646
+        }
+      ]
+    },
+    {
+      "x": 0.00033000000000000005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.201030745259144
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0027989692547408557
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0027989692547408557
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0027989692547408557
+        }
+      ]
+    },
+    {
+      "x": 0.00034,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.129733411147668
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.002870266588852332
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002870266588852332
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002870266588852332
+        }
+      ]
+    },
+    {
+      "x": 0.00035000000000000005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 7.0591419912353155
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0029408580087646845
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.002940858008764685
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.002940858008764685
+        }
+      ]
+    },
+    {
+      "x": 0.00036,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.98924949627259
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00301075050372741
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0030107505037274104
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0030107505037274104
+        }
+      ]
+    },
+    {
+      "x": 0.00037000000000000005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.920049006210484
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0030799509937895157
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0030799509937895157
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0030799509937895157
+        }
+      ]
+    },
+    {
+      "x": 0.00038,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.851533669515332
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.003148466330484668
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0031484663304846686
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0031484663304846686
+        }
+      ]
+    },
+    {
+      "x": 0.00039000000000000005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.7836967024904276
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0032163032975095723
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.003216303297509573
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.003216303297509573
+        }
+      ]
+    },
+    {
+      "x": 0.0004,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.716531388604383
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0032834686113956167
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0032834686113956167
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0032834686113956167
+        }
+      ]
+    },
+    {
+      "x": 0.00041000000000000005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.650031077826122
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.003349968922173878
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.003349968922173878
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.003349968922173878
+        }
+      ]
+    },
+    {
+      "x": 0.00042,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.5841891859664585
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0034158108140335416
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0034158108140335424
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0034158108140335424
+        }
+      ]
+    },
+    {
+      "x": 0.00043000000000000004,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.518999194026195
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0034810008059738048
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0034810008059738048
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0034810008059738048
+        }
+      ]
+    },
+    {
+      "x": 0.00044,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.454454647550689
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0035455453524493113
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0035455453524493113
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0035455453524493113
+        }
+      ]
+    },
+    {
+      "x": 0.00045000000000000004,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.39054915599078
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00360945084400922
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0036094508440092194
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0036094508440092194
+        }
+      ]
+    },
+    {
+      "x": 0.00046,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.327276392070079
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.003672723607929921
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0036727236079299205
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0036727236079299205
+        }
+      ]
+    },
+    {
+      "x": 0.00047000000000000004,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.2646300911584945
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0037353699088415056
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.003735369908841505
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.003735369908841505
+        }
+      ]
+    },
+    {
+      "x": 0.00048000000000000007,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.202604050651975
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.003797395949348025
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.003797395949348025
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.003797395949348025
+        }
+      ]
+    },
+    {
+      "x": 0.0004900000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.14119212935839
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00385880787064161
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0038588078706416093
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0038588078706416093
+        }
+      ]
+    },
+    {
+      "x": 0.0005,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.080388246889496
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0039196117531105044
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0039196117531105044
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0039196117531105044
+        }
+      ]
+    },
+    {
+      "x": 0.00051,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 6.020186383058906
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.003979813616941094
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.003979813616941094
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.003979813616941094
+        }
+      ]
+    },
+    {
+      "x": 0.0005200000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.960580577286044
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004039419422713956
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004039419422713956
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004039419422713956
+        }
+      ]
+    },
+    {
+      "x": 0.0005300000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.9015649280059845
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004098435071994016
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004098435071994016
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004098435071994016
+        }
+      ]
+    },
+    {
+      "x": 0.00054,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.843133592085133
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004156866407914867
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004156866407914867
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004156866407914867
+        }
+      ]
+    },
+    {
+      "x": 0.00055,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.785280784242706
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004214719215757294
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004214719215757294
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004214719215757294
+        }
+      ]
+    },
+    {
+      "x": 0.0005600000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.728000776477925
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004271999223522074
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004271999223522074
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004271999223522074
+        }
+      ]
+    },
+    {
+      "x": 0.0005700000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.671287897502896
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004328712102497104
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004328712102497104
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004328712102497104
+        }
+      ]
+    },
+    {
+      "x": 0.00058,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.615136532181085
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004384863467818916
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004384863467818916
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004384863467818916
+        }
+      ]
+    },
+    {
+      "x": 0.00059,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.55954112097137
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00444045887902863
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00444045887902863
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00444045887902863
+        }
+      ]
+    },
+    {
+      "x": 0.0006000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.504496159377593
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004495503840622406
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004495503840622406
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004495503840622406
+        }
+      ]
+    },
+    {
+      "x": 0.0006100000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.449996197403558
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004550003802596442
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004550003802596442
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004550003802596442
+        }
+      ]
+    },
+    {
+      "x": 0.00062,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.3960358390134235
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004603964160986577
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004603964160986577
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004603964160986577
+        }
+      ]
+    },
+    {
+      "x": 0.00063,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.342609741597448
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004657390258402552
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004657390258402552
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004657390258402552
+        }
+      ]
+    },
+    {
+      "x": 0.00064,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.289712615443017
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004710287384556983
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004710287384556983
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004710287384556983
+        }
+      ]
+    },
+    {
+      "x": 0.0006500000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.237339223210908
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004762660776789092
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004762660776789092
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004762660776789092
+        }
+      ]
+    },
+    {
+      "x": 0.0006600000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.18548437941674
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00481451562058326
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00481451562058326
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00481451562058326
+        }
+      ]
+    },
+    {
+      "x": 0.00067,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.134142949917564
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004865857050082436
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004865857050082436
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004865857050082436
+        }
+      ]
+    },
+    {
+      "x": 0.00068,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.083309851403529
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0049166901485964715
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0049166901485964715
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0049166901485964715
+        }
+      ]
+    },
+    {
+      "x": 0.0006900000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 5.032980050894582
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.004967019949105418
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.004967019949105418
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.004967019949105418
+        }
+      ]
+    },
+    {
+      "x": 0.0007000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.983148565242159
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005016851434757841
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005016851434757841
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005016851434757841
+        }
+      ]
+    },
+    {
+      "x": 0.00071,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.933810460635801
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005066189539364199
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0050661895393642
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0050661895393642
+        }
+      ]
+    },
+    {
+      "x": 0.00072,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.884960852114654
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005115039147885346
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005115039147885346
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005115039147885346
+        }
+      ]
+    },
+    {
+      "x": 0.0007300000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.836594903083816
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0051634050969161845
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0051634050969161845
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0051634050969161845
+        }
+      ]
+    },
+    {
+      "x": 0.0007400000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.78870782483546
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00521129217516454
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00521129217516454
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00521129217516454
+        }
+      ]
+    },
+    {
+      "x": 0.00075,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.741294876074712
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005258705123925287
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005258705123925288
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005258705123925288
+        }
+      ]
+    },
+    {
+      "x": 0.00076,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.69435136245021
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00530564863754979
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00530564863754979
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00530564863754979
+        }
+      ]
+    },
+    {
+      "x": 0.0007700000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.647872636089317
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005352127363910684
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005352127363910684
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005352127363910684
+        }
+      ]
+    },
+    {
+      "x": 0.0007800000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.601854095137936
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005398145904862064
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005398145904862064
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005398145904862064
+        }
+      ]
+    },
+    {
+      "x": 0.00079,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.556291183304887
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005443708816695114
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005443708816695114
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005443708816695114
+        }
+      ]
+    },
+    {
+      "x": 0.0008,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.511179389410779
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005488820610589222
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005488820610589222
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005488820610589222
+        }
+      ]
+    },
+    {
+      "x": 0.0008100000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.466514246941364
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005533485753058636
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005533485753058636
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005533485753058636
+        }
+      ]
+    },
+    {
+      "x": 0.0008200000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.422291333605311
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005577708666394689
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005577708666394689
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005577708666394689
+        }
+      ]
+    },
+    {
+      "x": 0.0008300000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.378506270896347
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005621493729103653
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005621493729103653
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005621493729103653
+        }
+      ]
+    },
+    {
+      "x": 0.00084,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.335154723659749
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005664845276340251
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005664845276340251
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005664845276340251
+        }
+      ]
+    },
+    {
+      "x": 0.0008500000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.292232399663117
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0057077676003368825
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005707767600336883
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005707767600336883
+        }
+      ]
+    },
+    {
+      "x": 0.0008600000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.249735049171401
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005750264950828599
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005750264950828599
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005750264950828599
+        }
+      ]
+    },
+    {
+      "x": 0.0008700000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.20765846452614
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00579234153547386
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00579234153547386
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00579234153547386
+        }
+      ]
+    },
+    {
+      "x": 0.00088,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.1659984797288505
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005834001520271149
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005834001520271149
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005834001520271149
+        }
+      ]
+    },
+    {
+      "x": 0.0008900000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.124750970028564
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005875249029971436
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005875249029971436
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005875249029971436
+        }
+      ]
+    },
+    {
+      "x": 0.0009000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.08391185151343
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00591608814848657
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00591608814848657
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00591608814848657
+        }
+      ]
+    },
+    {
+      "x": 0.0009100000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.043477080706366
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005956522919293634
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005956522919293634
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005956522919293634
+        }
+      ]
+    },
+    {
+      "x": 0.00092,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 4.003442654164719
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.005996557345835282
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.005996557345835282
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.005996557345835282
+        }
+      ]
+    },
+    {
+      "x": 0.00093,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.96380460808388
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0060361953919161205
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0060361953919161205
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0060361953919161205
+        }
+      ]
+    },
+    {
+      "x": 0.0009400000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.9245590179048304
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00607544098209517
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00607544098209517
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00607544098209517
+        }
+      ]
+    },
+    {
+      "x": 0.0009500000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.885701997925574
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0061142980020744255
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006114298002074426
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006114298002074426
+        }
+      ]
+    },
+    {
+      "x": 0.0009600000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.84722970091641
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0061527702990835905
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0061527702990835905
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0061527702990835905
+        }
+      ]
+    },
+    {
+      "x": 0.00097,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.809138317739019
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006190861682260981
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006190861682260981
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006190861682260981
+        }
+      ]
+    },
+    {
+      "x": 0.0009800000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.7714240769693257
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0062285759230306745
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0062285759230306745
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0062285759230306745
+        }
+      ]
+    },
+    {
+      "x": 0.00099,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.734083244524085
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006265916755475915
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006265916755475915
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006265916755475915
+        }
+      ]
+    },
+    {
+      "x": 0.001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.697112123291173
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006302887876708826
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006302887876708827
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006302887876708827
+        }
+      ]
+    },
+    {
+      "x": 0.00101,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.660507052763537
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006339492947236463
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006339492947236463
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006339492947236463
+        }
+      ]
+    },
+    {
+      "x": 0.00102,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.624264408676768
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006375735591323232
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006375735591323232
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006375735591323232
+        }
+      ]
+    },
+    {
+      "x": 0.00103,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.588380602650265
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006411619397349735
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006411619397349735
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006411619397349735
+        }
+      ]
+    },
+    {
+      "x": 0.0010400000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.5528520818319453
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006447147918168055
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006447147918168055
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006447147918168055
+        }
+      ]
+    },
+    {
+      "x": 0.0010500000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.5176753285464795
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006482324671453521
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006482324671453521
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006482324671453521
+        }
+      ]
+    },
+    {
+      "x": 0.0010600000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.482846859947009
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006517153140052991
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006517153140052991
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006517153140052991
+        }
+      ]
+    },
+    {
+      "x": 0.00107,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.448363227670305
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006551636772329695
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006551636772329695
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006551636772329695
+        }
+      ]
+    },
+    {
+      "x": 0.00108,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.414221017495351
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006585778982504649
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006585778982504649
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006585778982504649
+        }
+      ]
+    },
+    {
+      "x": 0.00109,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.380416849005298
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006619583150994702
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006619583150994702
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006619583150994702
+        }
+      ]
+    },
+    {
+      "x": 0.0011,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.346947375252769
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006653052624747231
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006653052624747231
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006653052624747231
+        }
+      ]
+    },
+    {
+      "x": 0.00111,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.313809282428484
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006686190717571516
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006686190717571516
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006686190717571516
+        }
+      ]
+    },
+    {
+      "x": 0.0011200000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.2809992895331512
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0067190007104668496
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006719000710466849
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006719000710466849
+        }
+      ]
+    },
+    {
+      "x": 0.0011300000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.248514148052624
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006751485851947375
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006751485851947376
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006751485851947376
+        }
+      ]
+    },
+    {
+      "x": 0.0011400000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.2163506416362613
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006783649358363739
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006783649358363739
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006783649358363739
+        }
+      ]
+    },
+    {
+      "x": 0.0011500000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.1845055857784748
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006815494414221526
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006815494414221525
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006815494414221525
+        }
+      ]
+    },
+    {
+      "x": 0.00116,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.1529758275034405
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00684702417249656
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00684702417249656
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00684702417249656
+        }
+      ]
+    },
+    {
+      "x": 0.00117,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.1217582450529098
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00687824175494709
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00687824175494709
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00687824175494709
+        }
+      ]
+    },
+    {
+      "x": 0.00118,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.090849747577138
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0069091502524228614
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006909150252422862
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006909150252422862
+        }
+      ]
+    },
+    {
+      "x": 0.00119,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.0602472748288485
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006939752725171152
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006939752725171152
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006939752725171152
+        }
+      ]
+    },
+    {
+      "x": 0.0012000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 3.0299477968602453
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.006970052203139755
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.006970052203139755
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.006970052203139755
+        }
+      ]
+    },
+    {
+      "x": 0.0012100000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.999948313723015
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007000051686276984
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007000051686276985
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007000051686276985
+        }
+      ]
+    },
+    {
+      "x": 0.0012200000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.9702458551713007
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0070297541448286986
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007029754144828699
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007029754144828699
+        }
+      ]
+    },
+    {
+      "x": 0.0012300000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.940837480367624
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007059162519632376
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007059162519632376
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007059162519632376
+        }
+      ]
+    },
+    {
+      "x": 0.00124,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.911720277591707
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007088279722408293
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007088279722408293
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007088279722408293
+        }
+      ]
+    },
+    {
+      "x": 0.00125,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.8828913639521847
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007117108636047816
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007117108636047816
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007117108636047816
+        }
+      ]
+    },
+    {
+      "x": 0.00126,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.854347885101173
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007145652114898826
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007145652114898827
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007145652114898827
+        }
+      ]
+    },
+    {
+      "x": 0.00127,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.826087014951655
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007173912985048345
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007173912985048345
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007173912985048345
+        }
+      ]
+    },
+    {
+      "x": 0.00128,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.798105955397677
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007201894044602323
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007201894044602323
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007201894044602323
+        }
+      ]
+    },
+    {
+      "x": 0.0012900000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.770401936037303
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007229598063962697
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007229598063962697
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007229598063962697
+        }
+      ]
+    },
+    {
+      "x": 0.0013000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.74297221389832
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00725702778610168
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00725702778610168
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00725702778610168
+        }
+      ]
+    },
+    {
+      "x": 0.0013100000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.715814073166652
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007284185926833348
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007284185926833348
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007284185926833348
+        }
+      ]
+    },
+    {
+      "x": 0.0013200000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.6889248249174766
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007311075175082523
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007311075175082523
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007311075175082523
+        }
+      ]
+    },
+    {
+      "x": 0.00133,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.6623018068489857
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007337698193151014
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007337698193151014
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007337698193151014
+        }
+      ]
+    },
+    {
+      "x": 0.00134,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.6359423830187976
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0073640576169812025
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0073640576169812025
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0073640576169812025
+        }
+      ]
+    },
+    {
+      "x": 0.00135,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.6098439435829675
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007390156056417032
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007390156056417033
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007390156056417033
+        }
+      ]
+    },
+    {
+      "x": 0.00136,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.58400390453759
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007415996095462409
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00741599609546241
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00741599609546241
+        }
+      ]
+    },
+    {
+      "x": 0.0013700000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.558419707462961
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0074415802925370395
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0074415802925370395
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0074415802925370395
+        }
+      ]
+    },
+    {
+      "x": 0.0013800000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.5330888192702576
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007466911180729742
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0074669111807297425
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0074669111807297425
+        }
+      ]
+    },
+    {
+      "x": 0.0013900000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.50800873195075
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00749199126804925
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00749199126804925
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00749199126804925
+        }
+      ]
+    },
+    {
+      "x": 0.0014000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.483176962327475
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007516823037672525
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007516823037672525
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007516823037672525
+        }
+      ]
+    },
+    {
+      "x": 0.00141,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.45859105180938
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00754140894819062
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00754140894819062
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00754140894819062
+        }
+      ]
+    },
+    {
+      "x": 0.00142,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.434248566147901
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007565751433852099
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007565751433852099
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007565751433852099
+        }
+      ]
+    },
+    {
+      "x": 0.00143,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.410147095195942
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007589852904804058
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007589852904804058
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007589852904804058
+        }
+      ]
+    },
+    {
+      "x": 0.00144,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.386284252669249
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007613715747330751
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007613715747330751
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007613715747330751
+        }
+      ]
+    },
+    {
+      "x": 0.0014500000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.362657675910147
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007637342324089853
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007637342324089853
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007637342324089853
+        }
+      ]
+    },
+    {
+      "x": 0.0014600000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.3392650256536105
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00766073497434639
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00766073497434639
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00766073497434639
+        }
+      ]
+    },
+    {
+      "x": 0.0014700000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.3161039857956522
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007683896014204348
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007683896014204348
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007683896014204348
+        }
+      ]
+    },
+    {
+      "x": 0.0014800000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.2931722631640117
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007706827736835988
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007706827736835988
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007706827736835988
+        }
+      ]
+    },
+    {
+      "x": 0.0014900000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.2704675872911
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0077295324127089
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0077295324127089
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0077295324127089
+        }
+      ]
+    },
+    {
+      "x": 0.0015,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.2479877101892076
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0077520122898107925
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0077520122898107925
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0077520122898107925
+        }
+      ]
+    },
+    {
+      "x": 0.00151,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.2257304061279277
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007774269593872072
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0077742695938720725
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0077742695938720725
+        }
+      ]
+    },
+    {
+      "x": 0.00152,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.2036934714137897
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007796306528586211
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007796306528586211
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007796306528586211
+        }
+      ]
+    },
+    {
+      "x": 0.0015300000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.181874724172068
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007818125275827932
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007818125275827932
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007818125275827932
+        }
+      ]
+    },
+    {
+      "x": 0.0015400000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.160272004130761
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007839727995869239
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007839727995869239
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007839727995869239
+        }
+      ]
+    },
+    {
+      "x": 0.0015500000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.1388831724066923
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007861116827593308
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007861116827593308
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007861116827593308
+        }
+      ]
+    },
+    {
+      "x": 0.0015600000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.117706111293756
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007882293888706244
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007882293888706244
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007882293888706244
+        }
+      ]
+    },
+    {
+      "x": 0.0015700000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.0967387240532243
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007903261275946776
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007903261275946776
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007903261275946776
+        }
+      ]
+    },
+    {
+      "x": 0.00158,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.075978934706164
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007924021065293836
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007924021065293836
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007924021065293836
+        }
+      ]
+    },
+    {
+      "x": 0.00159,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.0554246878278852
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007944575312172115
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007944575312172115
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007944575312172115
+        }
+      ]
+    },
+    {
+      "x": 0.0016,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.0350739483444413
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.007964926051655559
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.007964926051655559
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.007964926051655559
+        }
+      ]
+    },
+    {
+      "x": 0.00161,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 2.0149247013311298
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00798507529866887
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00798507529866887
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00798507529866887
+        }
+      ]
+    },
+    {
+      "x": 0.0016200000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.9949749518129982
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008005025048187
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008005025048187002
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008005025048187002
+        }
+      ]
+    },
+    {
+      "x": 0.0016300000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.9752227245673248
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008024777275432675
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008024777275432675
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008024777275432675
+        }
+      ]
+    },
+    {
+      "x": 0.0016400000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.9556660639280452
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008044333936071953
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008044333936071955
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008044333936071955
+        }
+      ]
+    },
+    {
+      "x": 0.0016500000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.936303033592124
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008063696966407876
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008063696966407876
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008063696966407876
+        }
+      ]
+    },
+    {
+      "x": 0.0016600000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.9171317164278465
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008082868283572154
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008082868283572154
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008082868283572154
+        }
+      ]
+    },
+    {
+      "x": 0.00167,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.898150214284997
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008101849785715003
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008101849785715003
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008101849785715003
+        }
+      ]
+    },
+    {
+      "x": 0.00168,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.8793566478069283
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008120643352193072
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008120643352193072
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008120643352193072
+        }
+      ]
+    },
+    {
+      "x": 0.00169,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.8607491562444827
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008139250843755517
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008139250843755517
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008139250843755517
+        }
+      ]
+    },
+    {
+      "x": 0.0017000000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.842325897271766
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008157674102728232
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008157674102728234
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008157674102728234
+        }
+      ]
+    },
+    {
+      "x": 0.0017100000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.8240850468037288
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008175914953196271
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008175914953196271
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008175914953196271
+        }
+      ]
+    },
+    {
+      "x": 0.0017200000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.8060247988155742
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008193975201184426
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008193975201184426
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008193975201184426
+        }
+      ]
+    },
+    {
+      "x": 0.0017300000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.7881433651639345
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008211856634836066
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008211856634836066
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008211856634836066
+        }
+      ]
+    },
+    {
+      "x": 0.0017400000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.770438975409837
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008229561024590163
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008229561024590163
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008229561024590163
+        }
+      ]
+    },
+    {
+      "x": 0.00175,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.7529098766434024
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008247090123356598
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008247090123356598
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008247090123356598
+        }
+      ]
+    },
+    {
+      "x": 0.00176,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.7355543333102996
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.0082644456666897
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.0082644456666897
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.0082644456666897
+        }
+      ]
+    },
+    {
+      "x": 0.00177,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.7183706270399013
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008281629372960099
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008281629372960099
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008281629372960099
+        }
+      ]
+    },
+    {
+      "x": 0.0017800000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.701357056475148
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008298642943524852
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008298642943524852
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008298642943524852
+        }
+      ]
+    },
+    {
+      "x": 0.0017900000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6845119371041075
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008315488062895893
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008315488062895893
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008315488062895893
+        }
+      ]
+    },
+    {
+      "x": 0.0018000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6678336010931758
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008332166398906824
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008332166398906824
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008332166398906824
+        }
+      ]
+    },
+    {
+      "x": 0.0018100000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6513203971219563
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008348679602878044
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008348679602878044
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008348679602878044
+        }
+      ]
+    },
+    {
+      "x": 0.0018200000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6349706902197592
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008365029309780241
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008365029309780241
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008365029309780241
+        }
+      ]
+    },
+    {
+      "x": 0.0018300000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6187828616037232
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008381217138396277
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008381217138396277
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008381217138396277
+        }
+      ]
+    },
+    {
+      "x": 0.00184,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.6027553085185362
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008397244691481464
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008397244691481464
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008397244691481464
+        }
+      ]
+    },
+    {
+      "x": 0.00185,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.5868864440777597
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00841311355592224
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00841311355592224
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00841311355592224
+        }
+      ]
+    },
+    {
+      "x": 0.00186,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.5711746971066916
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008428825302893309
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008428825302893309
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008428825302893309
+        }
+      ]
+    },
+    {
+      "x": 0.0018700000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.5556185119868244
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008444381488013174
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008444381488013176
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008444381488013176
+        }
+      ]
+    },
+    {
+      "x": 0.0018800000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.5402163485018077
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008459783651498192
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008459783651498192
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008459783651498192
+        }
+      ]
+    },
+    {
+      "x": 0.0018900000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.5249666816849594
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008475033318315039
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00847503331831504
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00847503331831504
+        }
+      ]
+    },
+    {
+      "x": 0.0019000000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.509868001668276
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008490131998331724
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008490131998331724
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008490131998331724
+        }
+      ]
+    },
+    {
+      "x": 0.0019100000000000002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.4949188135329454
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008505081186467055
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008505081186467055
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008505081186467055
+        }
+      ]
+    },
+    {
+      "x": 0.0019200000000000003,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.4801176371613336
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008519882362838667
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008519882362838667
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008519882362838667
+        }
+      ]
+    },
+    {
+      "x": 0.00193,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.465463007090429
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008534536992909571
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008534536992909571
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008534536992909571
+        }
+      ]
+    },
+    {
+      "x": 0.00194,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.4509534723667616
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008549046527633239
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008549046527633239
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008549046527633239
+        }
+      ]
+    },
+    {
+      "x": 0.0019500000000000001,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.4365875964027341
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008563412403597266
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008563412403597266
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008563412403597266
+        }
+      ]
+    },
+    {
+      "x": 0.0019600000000000004,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.4223639568343907
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00857763604316561
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00857763604316561
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00857763604316561
+        }
+      ]
+    },
+    {
+      "x": 0.00197,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.408281145380585
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008591718854619415
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008591718854619415
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008591718854619415
+        }
+      ]
+    },
+    {
+      "x": 0.00198,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.3943377677035507
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.00860566223229645
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.00860566223229645
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.00860566223229645
+        }
+      ]
+    },
+    {
+      "x": 0.00199,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.3805324432708421
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008619467556729158
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008619467556729158
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008619467556729158
+        }
+      ]
+    },
+    {
+      "x": 0.002,
+      "voltages": [
+        {
+          "net_id": "GND",
+          "voltage_v": 0.0
+        },
+        {
+          "net_id": "OUT",
+          "voltage_v": 1.3668638052186568
+        },
+        {
+          "net_id": "VCC",
+          "voltage_v": 10.0
+        }
+      ],
+      "currents": [
+        {
+          "instance_id": "R1",
+          "current_a": 0.008633136194781343
+        },
+        {
+          "instance_id": "R2",
+          "current_a": 0.008633136194781343
+        },
+        {
+          "instance_id": "V1",
+          "current_a": -0.008633136194781343
+        }
+      ]
+    }
+  ],
+  "node_names": {
+    "GND": "0",
+    "OUT": "n1",
+    "VCC": "n2"
+  },
+  "residual": 1.734723475976807e-18,
+  "condition": 1980.200485200362,
+  "spice": "Forma Maker Studio - explicit circuit model\nR1 n2 n1 1000\nL2 n1 0 1\nV3 n2 0 DC 10 AC 1 0\n.tran 1.0000000000000001e-05 0.002 0 1.0000000000000001e-05 uic\n.end\n",
+  "note": "RLC e sorgenti ideali. AC fasori complessi con ampiezza picco; transitorio Euler implicito a passo fisso, energia iniziale zero, sorgenti costanti applicate da t=0. Nessuna simulazione semiconduttori, tolleranze o verifica hardware. Il deck esterno può usare integrazione e passi diversi."
+}

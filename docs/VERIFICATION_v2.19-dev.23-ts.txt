@@ -1,0 +1,1 @@
+tsc -p (modelli face, parametric, mechanical, client API): exit 0, nessun messaggio.

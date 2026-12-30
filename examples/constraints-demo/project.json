@@ -1,0 +1,519 @@
+{
+  "id": "a4f31f89-5df9-49cf-84e4-a8d3313a6ce6",
+  "name": "Parametric anchors & arbitrary rotation",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "6aa94881-fae7-4ef9-9122-fad8fdb23a95",
+      "name": "Master block",
+      "type": "box",
+      "params": {
+        "width": 20,
+        "depth": 12,
+        "height": 6
+      },
+      "position": [
+        -200,
+        0,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": false,
+      "cuts": []
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 12,
+        "depth": 12,
+        "height": 6
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Second / Master block",
+      "id": "e82f9444-d4d9-5e44-9d6e-f5e420069969",
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "5d84f240-402e-51df-a6e4-bdfe6c9fdf14"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 12,
+        "height": 6
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Third / Master block",
+      "id": "b147ec81-c1b2-5f99-aa08-3337adeabf6d",
+      "position": [
+        37.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "98e4a0c2-547d-5625-83e8-1970102910cd"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 32,
+        "depth": 12,
+        "height": 6
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Base / Master block",
+      "id": "2586f582-2163-58dd-a16c-23ec62fe5d06",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "225bd1d7-78c7-57b3-a285-2ac047f24ace"
+    },
+    {
+      "id": "0a5eb489-1cd7-442f-b618-394a3344cfc4",
+      "name": "Arm master",
+      "type": "box",
+      "params": {
+        "width": 30,
+        "depth": 8,
+        "height": 5
+      },
+      "position": [
+        -200,
+        60,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": false,
+      "cuts": []
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 20,
+        "depth": 12,
+        "height": 6
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Frame / Master block",
+      "id": "b35cba22-0b73-5e44-8fe6-9e52a9ea9dd1",
+      "position": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "assembly_instance_id": "94fd10a6-eb64-5906-a37f-95d68db3cb86"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 30,
+        "depth": 8,
+        "height": 5
+      },
+      "rotation": [
+        0.0,
+        -1.0471975511965976,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Arm / Arm master",
+      "id": "ed11af15-c539-5bcb-9462-95444001ae07",
+      "position": [
+        18.5,
+        40.0,
+        12.990381056766578
+      ],
+      "assembly_instance_id": "e8712902-21d5-50ae-870c-bbf5a4fe03d6"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "9df26a18-bc11-5496-8dcf-beab7edc66cd",
+      "name": "Block",
+      "version": 1,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "box",
+          "params": {
+            "width": 20,
+            "depth": 12,
+            "height": 6
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Master block",
+          "id": "m1",
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {},
+      "bindings": {
+        "m1_width": [
+          "members.m1.params.width"
+        ],
+        "m1_depth": [
+          "members.m1.params.depth"
+        ],
+        "m1_height": [
+          "members.m1.params.height"
+        ]
+      },
+      "anchors": {
+        "left": {
+          "point": [
+            "-m1_width / 2",
+            0.0,
+            0.0
+          ]
+        },
+        "right": {
+          "point": [
+            "m1_width / 2",
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "03167826-0c05-52bf-bba8-d6965a8e30ae",
+      "name": "Arm",
+      "version": 1,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "box",
+          "params": {
+            "width": 30,
+            "depth": 8,
+            "height": 5
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Arm master",
+          "id": "m1",
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {},
+      "bindings": {
+        "m1_width": [
+          "members.m1.params.width"
+        ],
+        "m1_depth": [
+          "members.m1.params.depth"
+        ],
+        "m1_height": [
+          "members.m1.params.height"
+        ]
+      },
+      "anchors": {}
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "225bd1d7-78c7-57b3-a285-2ac047f24ace",
+      "template_id": "9df26a18-bc11-5496-8dcf-beab7edc66cd",
+      "name": "Base",
+      "values": {
+        "m1_width": 32,
+        "m1_depth": 12,
+        "m1_height": 6
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "2586f582-2163-58dd-a16c-23ec62fe5d06"
+      ],
+      "fingerprint": "69e81b99dc54ce17ad817aca67e0ecf7b62a3b8faac377c6ae2d527c58e96034",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null
+    },
+    {
+      "id": "5d84f240-402e-51df-a6e4-bdfe6c9fdf14",
+      "template_id": "9df26a18-bc11-5496-8dcf-beab7edc66cd",
+      "name": "Second",
+      "values": {
+        "m1_width": 12,
+        "m1_depth": 12,
+        "m1_height": 6
+      },
+      "location": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "e82f9444-d4d9-5e44-9d6e-f5e420069969"
+      ],
+      "fingerprint": "6123de5ed75fb13459f8f9ca24093a1882ce47e57a7a15a7bfdfe546f0e5a1c6",
+      "parent": "225bd1d7-78c7-57b3-a285-2ac047f24ace",
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": {
+        "own": "left",
+        "target": "right",
+        "offset": [
+          2.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "98e4a0c2-547d-5625-83e8-1970102910cd",
+      "template_id": "9df26a18-bc11-5496-8dcf-beab7edc66cd",
+      "name": "Third",
+      "values": {
+        "m1_width": 10,
+        "m1_depth": 12,
+        "m1_height": 6
+      },
+      "location": [
+        37.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "b147ec81-c1b2-5f99-aa08-3337adeabf6d"
+      ],
+      "fingerprint": "d8c923b94cba758c402e4ad050381a13fc78b68e907280b6b2dba0dddcf5c5d1",
+      "parent": "5d84f240-402e-51df-a6e4-bdfe6c9fdf14",
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": {
+        "own": "left",
+        "target": "right",
+        "offset": [
+          2.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "94fd10a6-eb64-5906-a37f-95d68db3cb86",
+      "template_id": "9df26a18-bc11-5496-8dcf-beab7edc66cd",
+      "name": "Frame",
+      "values": {
+        "m1_width": 20,
+        "m1_depth": 12,
+        "m1_height": 6
+      },
+      "location": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "members": [
+        "b35cba22-0b73-5e44-8fe6-9e52a9ea9dd1"
+      ],
+      "fingerprint": "4b0ed49b3de6286d58ea254c238402168c5ff43bc9dae429ec8331bb8a192a07",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null
+    },
+    {
+      "id": "e8712902-21d5-50ae-870c-bbf5a4fe03d6",
+      "template_id": "03167826-0c05-52bf-bba8-d6965a8e30ae",
+      "name": "Arm",
+      "values": {
+        "m1_width": 30,
+        "m1_depth": 8,
+        "m1_height": 5
+      },
+      "location": [
+        18.5,
+        40.0,
+        12.990381056766578
+      ],
+      "members": [
+        "ed11af15-c539-5bcb-9462-95444001ae07"
+      ],
+      "fingerprint": "819db41e639ad4ecdcff1adce35f8349279da13bbcc1ade3e9057aea70745ab1",
+      "parent": "94fd10a6-eb64-5906-a37f-95d68db3cb86",
+      "slider": null,
+      "revolute": {
+        "pivot": [
+          11.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          26.0,
+          0.0,
+          0.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": -60.0
+      },
+      "gear_coupling": null,
+      "mate": null
+    }
+  ],
+  "assistant_history": []
+}

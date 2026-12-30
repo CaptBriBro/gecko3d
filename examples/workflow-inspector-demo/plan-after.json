@@ -1,0 +1,35 @@
+{
+  "message": "Modifica parametrica di una tubazione curva",
+  "steps": [
+    {
+      "id": "tube",
+      "title": "Tubo curvo CAD",
+      "action": {
+        "kind": "bent_tube",
+        "options": {
+          "points_mm": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              30,
+              0,
+              0
+            ],
+            [
+              30,
+              30,
+              0
+            ]
+          ],
+          "inner_diameter_mm": 6,
+          "wall_mm": 2.5,
+          "bend_radius_mm": 12,
+          "separation_mm": 2
+        }
+      }
+    }
+  ]
+}

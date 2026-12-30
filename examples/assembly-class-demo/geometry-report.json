@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Iride A",
+    "parts": 20,
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "values": {
+      "outer_diameter": 80.0,
+      "aperture": 40.0,
+      "blades": 4,
+      "plate_thickness": 3.0,
+      "blade_thickness": 1.0,
+      "pivot_diameter": 2.5,
+      "clearance": 0.25,
+      "driver_travel": 18.0,
+      "blade_swing": 50.0,
+      "layout": "assembly"
+    },
+    "valid": true
+  },
+  {
+    "name": "Iride B",
+    "parts": 28,
+    "location": [
+      110.0,
+      0.0,
+      0.0
+    ],
+    "values": {
+      "outer_diameter": 80.0,
+      "aperture": 40.0,
+      "blades": 6,
+      "plate_thickness": 3.0,
+      "blade_thickness": 1.0,
+      "pivot_diameter": 2.5,
+      "clearance": 0.25,
+      "driver_travel": 18.0,
+      "blade_swing": 50.0,
+      "layout": "assembly"
+    },
+    "valid": true
+  },
+  {
+    "name": "Trasmissione",
+    "parts": 2,
+    "location": [
+      210.0,
+      0.0,
+      0.0
+    ],
+    "values": {
+      "style": "pair",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 5.0,
+      "backlash": 0.15
+    },
+    "valid": true
+  }
+]

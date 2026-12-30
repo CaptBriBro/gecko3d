@@ -1,0 +1,1 @@
+Parti separate in coordinate locali mm. Cerniera con adattatori e piloti nominali, viti non incluse. Rimuovere ponte di chiusura e viti prima di aprire. Cartuccia CAD inclusa; REFERENCE-only.glb non stampabile. Nessuna certificazione di ritenzione, carico, tenuta o stampa. Verificare montaggio e ritenzione del perno.

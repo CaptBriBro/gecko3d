@@ -1,0 +1,12 @@
+# Run in Forma's Python console. Start in an empty project.
+Hatch = cad.define_assembly_generator('ServiceHatch','sliding_hatch',layout='assembly')
+a = Hatch(name='Hatch A')
+b = a.copy(opening_width=42,location=(100,0,0),name='Hatch B')
+b.update(opening_width=46)
+Portal = cad.define_assembly_generator('BoxPortal','box_portal',layout='assembly')
+pair = Portal(location=(0,140,0))
+plate = cad.box(80,100,4,location=(220,0,2),name='Service plate')
+cad.mount_hatch(plate,frame_thickness=4)
+mount = cad.box(30,25,8,location=(220,100,4),name='Fasteners')
+cad.fastener(mount,style='magnet_round',x=-7,diameter=6,depth=2)
+cad.fastener(mount,style='heat_insert',x=7,diameter=4.6,depth=4,boss_diameter=9,boss_height=5)

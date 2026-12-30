@@ -1,0 +1,39 @@
+{
+  "center_xy_mm": [
+    0.0,
+    0.0
+  ],
+  "rim_z_mm": -19.42433476448059,
+  "size_mm": [
+    100.0,
+    70.0
+  ],
+  "plate_mm": 3.0,
+  "overlap_mm": 2.0,
+  "anchors": {
+    "xy_mm": [
+      [
+        -44.0,
+        0.0
+      ],
+      [
+        44.0,
+        0.0
+      ],
+      [
+        0.0,
+        -29.0
+      ],
+      [
+        0.0,
+        29.0
+      ]
+    ],
+    "pilot_mm": 2.4,
+    "pilot_depth_mm": 4.0,
+    "clearance_mm": 3.2,
+    "head_diameter_mm": 5.5,
+    "head_height_mm": 2.0,
+    "land_mm": 1.0
+  }
+}

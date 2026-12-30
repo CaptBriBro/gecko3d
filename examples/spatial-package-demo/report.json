@@ -1,0 +1,492 @@
+{
+  "planar": {
+    "spatial": {
+      "bounds": [
+        -50.0000001,
+        -37.5000001,
+        -1.0000000355271367e-07,
+        50.0000001,
+        37.5000001,
+        30.00248625756216
+      ],
+      "electronics_bounds": [
+        -35.0,
+        -29.0,
+        2.8,
+        38.0,
+        30.0,
+        9.8
+      ],
+      "units": [
+        {
+          "id": "carrier:Main",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            -35.0,
+            -27.0,
+            2.8,
+            0.0,
+            -3.0,
+            9.4
+          ],
+          "instance_ids": [
+            "ctrl",
+            "io"
+          ]
+        },
+        {
+          "id": "module:sensor",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            -29.0,
+            2.8,
+            38.0,
+            5.0,
+            7.8
+          ],
+          "instance_ids": [
+            "sensor"
+          ]
+        },
+        {
+          "id": "module:battery",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            8.0,
+            2.8,
+            38.0,
+            30.0,
+            9.8
+          ],
+          "instance_ids": [
+            "battery"
+          ]
+        }
+      ],
+      "ports": [
+        {
+          "instance_id": "sensor",
+          "name": "Connettore",
+          "center": [
+            25.0,
+            -29.0,
+            5.3
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "width": 6.0,
+          "height": 3.0,
+          "confirmed": false
+        }
+      ],
+      "unrouted_nets": [
+        "external"
+      ],
+      "complete": true,
+      "tested_pairs": 0
+    },
+    "collisions": [],
+    "warnings": [
+      "carrier:Main: Routing preliminare su uno o due strati, vias passanti e DRC geometrico di base. Non certificato per fabbricazione.",
+      "carrier:Main: Controller: specifiche da confermare.",
+      "carrier:Main: Controller/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: I/O: specifiche da confermare.",
+      "carrier:Main: I/O/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: 2 componenti rappresentati con ingombri semplificati.",
+      "module:sensor: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:sensor: Sensore: specifiche da confermare.",
+      "module:sensor: Nessuna rete elettrica definita.",
+      "module:sensor: 1 componenti rappresentati con ingombri semplificati.",
+      "module:battery: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:battery: Batteria: specifiche da confermare.",
+      "module:battery: Nessuna rete elettrica definita.",
+      "module:battery: 1 componenti rappresentati con ingombri semplificati.",
+      "Studio 3D: case automatico, routing inter-unità ed esportazione PCB sospesi.",
+      "1 reti inter-unità non instradate.",
+      "Porte: centri e normali trasformati; non è verificato il mating o il corridoio di inserimento. Ingombri escludono keepout e fili esterni; non sono un certificato di montabilità."
+    ]
+  },
+  "vertical": {
+    "spatial": {
+      "bounds": [
+        -50.0000001,
+        -37.5000001,
+        -1.0000000355271367e-07,
+        50.0000001,
+        37.5000001,
+        39.8
+      ],
+      "electronics_bounds": [
+        -35.0,
+        -27.0,
+        2.8,
+        38.0,
+        30.0,
+        39.8
+      ],
+      "units": [
+        {
+          "id": "carrier:Main",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            -35.0,
+            -27.0,
+            2.8,
+            0.0,
+            -3.0,
+            9.4
+          ],
+          "instance_ids": [
+            "ctrl",
+            "io"
+          ]
+        },
+        {
+          "id": "module:sensor",
+          "pose": {
+            "pivot": [
+              25.0,
+              -12.0,
+              2.8
+            ],
+            "rotation": [
+              90.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              20.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            -17.000000000000004,
+            5.800000000000001,
+            38.0,
+            -11.999999999999998,
+            39.8
+          ],
+          "instance_ids": [
+            "sensor"
+          ]
+        },
+        {
+          "id": "module:battery",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            8.0,
+            2.8,
+            38.0,
+            30.0,
+            9.8
+          ],
+          "instance_ids": [
+            "battery"
+          ]
+        }
+      ],
+      "ports": [
+        {
+          "instance_id": "sensor",
+          "name": "Connettore",
+          "center": [
+            25.0,
+            -14.5,
+            5.800000000000001
+          ],
+          "normal": [
+            0.0,
+            -6.123233995736766e-17,
+            -1.0
+          ],
+          "width": 6.0,
+          "height": 3.0,
+          "confirmed": false
+        }
+      ],
+      "unrouted_nets": [
+        "external"
+      ],
+      "complete": true,
+      "tested_pairs": 2
+    },
+    "collisions": [],
+    "warnings": [
+      "carrier:Main: Routing preliminare su uno o due strati, vias passanti e DRC geometrico di base. Non certificato per fabbricazione.",
+      "carrier:Main: Controller: specifiche da confermare.",
+      "carrier:Main: Controller/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: I/O: specifiche da confermare.",
+      "carrier:Main: I/O/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: 2 componenti rappresentati con ingombri semplificati.",
+      "module:sensor: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:sensor: Sensore: specifiche da confermare.",
+      "module:sensor: Nessuna rete elettrica definita.",
+      "module:sensor: 1 componenti rappresentati con ingombri semplificati.",
+      "module:battery: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:battery: Batteria: specifiche da confermare.",
+      "module:battery: Nessuna rete elettrica definita.",
+      "module:battery: 1 componenti rappresentati con ingombri semplificati.",
+      "Studio 3D: case automatico, routing inter-unità ed esportazione PCB sospesi.",
+      "1 reti inter-unità non instradate.",
+      "Porte: centri e normali trasformati; non è verificato il mating o il corridoio di inserimento. Ingombri escludono keepout e fili esterni; non sono un certificato di montabilità."
+    ]
+  },
+  "blocked": {
+    "spatial": {
+      "bounds": [
+        -50.0000001,
+        -37.5000001,
+        -1.0000000355271367e-07,
+        50.0000001,
+        37.5000001,
+        39.8
+      ],
+      "electronics_bounds": [
+        -35.0,
+        -27.0,
+        2.8,
+        38.0,
+        -3.0,
+        39.8
+      ],
+      "units": [
+        {
+          "id": "carrier:Main",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "bounds": [
+            -35.0,
+            -27.0,
+            2.8,
+            0.0,
+            -3.0,
+            9.4
+          ],
+          "instance_ids": [
+            "ctrl",
+            "io"
+          ]
+        },
+        {
+          "id": "module:sensor",
+          "pose": {
+            "pivot": [
+              25.0,
+              -12.0,
+              2.8
+            ],
+            "rotation": [
+              90.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              20.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            -17.000000000000004,
+            5.800000000000001,
+            38.0,
+            -11.999999999999998,
+            39.8
+          ],
+          "instance_ids": [
+            "sensor"
+          ]
+        },
+        {
+          "id": "module:battery",
+          "pose": {
+            "pivot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "translation": [
+              0.0,
+              -34.0,
+              5.0
+            ]
+          },
+          "bounds": [
+            12.0,
+            -26.0,
+            7.8,
+            38.0,
+            -4.0,
+            14.8
+          ],
+          "instance_ids": [
+            "battery"
+          ]
+        }
+      ],
+      "ports": [
+        {
+          "instance_id": "sensor",
+          "name": "Connettore",
+          "center": [
+            25.0,
+            -14.5,
+            5.800000000000001
+          ],
+          "normal": [
+            0.0,
+            -6.123233995736766e-17,
+            -1.0
+          ],
+          "width": 6.0,
+          "height": 3.0,
+          "confirmed": false
+        }
+      ],
+      "unrouted_nets": [
+        "external"
+      ],
+      "complete": true,
+      "tested_pairs": 3
+    },
+    "collisions": [
+      {
+        "first": "sensor",
+        "second": "battery",
+        "status": "possible",
+        "method": "envelope",
+        "volume_mm3": 910.0000000000005,
+        "message": "sensor ↔ battery: Sovrapposizione di ingombri conservativi (non prova di collisione del componente reale)."
+      }
+    ],
+    "warnings": [
+      "carrier:Main: Routing preliminare su uno o due strati, vias passanti e DRC geometrico di base. Non certificato per fabbricazione.",
+      "carrier:Main: Controller: specifiche da confermare.",
+      "carrier:Main: Controller/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: I/O: specifiche da confermare.",
+      "carrier:Main: I/O/SIG: pad stimato, esportazione produzione bloccata.",
+      "carrier:Main: 2 componenti rappresentati con ingombri semplificati.",
+      "module:sensor: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:sensor: Sensore: specifiche da confermare.",
+      "module:sensor: Nessuna rete elettrica definita.",
+      "module:sensor: 1 componenti rappresentati con ingombri semplificati.",
+      "module:battery: Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+      "module:battery: Batteria: specifiche da confermare.",
+      "module:battery: Nessuna rete elettrica definita.",
+      "module:battery: 1 componenti rappresentati con ingombri semplificati.",
+      "Sono presenti sovrapposizioni possibili: verificare gli ingombri reali.",
+      "Studio 3D: case automatico, routing inter-unità ed esportazione PCB sospesi.",
+      "1 reti inter-unità non instradate.",
+      "Porte: centri e normali trasformati; non è verificato il mating o il corridoio di inserimento. Ingombri escludono keepout e fili esterni; non sono un certificato di montabilità."
+    ]
+  }
+}

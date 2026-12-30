@@ -1,0 +1,1 @@
+STL e STEP nelle coordinate locali della mesh in mm, parti separate. REFERENCE-only.glb non stampabile. Il coperchio organico non è trattenuto. Appoggi e fori opzionali per cartuccia sono geometria nominale; viti e ritenzione non verificate. Il pannello non ha ritenzione. Nessuna certificazione di tenuta, resistenza, montabilità o stampa.

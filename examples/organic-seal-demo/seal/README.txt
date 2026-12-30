@@ -1,0 +1,1 @@
+Gola e cartuccia in mm locali. Guarnizioni CAD sono riferimenti nominali, non guarnizioni funzionali stampabili. Nessuna verifica di tenuta, pressione o serraggio. Canale idraulico opzionale sigillato; nessun collegamento esterno. Non stampare REFERENCE-only.

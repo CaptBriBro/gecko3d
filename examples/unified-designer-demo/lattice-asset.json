@@ -1,0 +1,17 @@
+{
+  "id": "32c8365c89214c65b2648ff8b2a57dda",
+  "sha256": "69061d72eb39b69abc1dbf2dcb2ac478bac3516b9c906b72397d1d7fb5ad3bee",
+  "name": "Forma organica per TPMS · lattice",
+  "size": 1324828,
+  "source": "local",
+  "stage": "processed",
+  "parent_id": "8773ba54934e4b01ad17c4e87ad6f8e4",
+  "mm_per_unit": 20.0,
+  "meshes": 1,
+  "primitives": 1,
+  "nodes": 1,
+  "skins": 0,
+  "animations": 0,
+  "materials": 2,
+  "images": 1
+}

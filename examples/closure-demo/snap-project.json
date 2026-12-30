@@ -1,0 +1,323 @@
+{
+  "id": "3041c825-106d-423e-b98a-46ec05785025",
+  "name": "01  Chiusura a scatto",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "0e89f108-e03e-5c74-bb68-d6c4011836cd",
+      "name": "Scatola · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "features": [
+          {
+            "id": "b7a4bbf3-5020-5533-9543-4fd4bc3ce7a2",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 55.2,
+            "length": 39.2,
+            "height": 22.05
+          },
+          {
+            "id": "0910a497-0221-5266-b952-c281a4db40c4",
+            "enabled": true,
+            "label": "Sede del gancio",
+            "kind": "box_cut",
+            "x": -29.525,
+            "y": 0.0,
+            "z": 11.75,
+            "width": 1.1500000000000001,
+            "length": 10.5,
+            "height": 2.1
+          },
+          {
+            "id": "a6f99f6f-3106-574a-9aa0-f637468e792f",
+            "enabled": true,
+            "label": "Sede del gancio",
+            "kind": "box_cut",
+            "x": 29.525,
+            "y": 0.0,
+            "z": 11.75,
+            "width": 1.1500000000000001,
+            "length": 10.5,
+            "height": 2.1
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "8a1574b8-9054-5f19-9aef-af3cd7e0c41a",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "snap",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "d71d104c-fca7-5cd1-b64f-0b1db537a6bb",
+      "name": "Scatola · coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 2.4,
+        "features": [
+          {
+            "id": "ea74e8f6-92ad-5d2a-9447-b778f9039a8e",
+            "enabled": true,
+            "label": "Ponte linguetta",
+            "kind": "box_add",
+            "x": -30.475,
+            "y": 0.0,
+            "z": 0.0,
+            "width": 2.55,
+            "length": 10.0,
+            "height": 2.4
+          },
+          {
+            "id": "523f521f-376a-550b-9939-9ef8adaf001b",
+            "enabled": true,
+            "label": "Linguetta flessibile",
+            "kind": "box_add",
+            "x": -31.0,
+            "y": 0.0,
+            "z": -12.0,
+            "width": 1.5,
+            "length": 10.0,
+            "height": 12.5
+          },
+          {
+            "id": "95fdbdbc-0ef0-5fda-9483-ae2747962dd1",
+            "enabled": true,
+            "label": "Gancio a rampa",
+            "kind": "prism_add",
+            "plane": "xz",
+            "points": [
+              [
+                -30.29,
+                -12.0
+              ],
+              [
+                -29.2,
+                -10.96
+              ],
+              [
+                -29.2,
+                -10.4
+              ],
+              [
+                -30.29,
+                -10.4
+              ]
+            ],
+            "z": 5.0,
+            "height": 10.0
+          },
+          {
+            "id": "9fe5a58d-a9aa-5b11-ac2c-9947b6fc337e",
+            "enabled": true,
+            "label": "Ponte linguetta",
+            "kind": "box_add",
+            "x": 30.475,
+            "y": 0.0,
+            "z": 0.0,
+            "width": 2.55,
+            "length": 10.0,
+            "height": 2.4
+          },
+          {
+            "id": "6a6b439c-e3f0-5dee-b95e-863faf2fc128",
+            "enabled": true,
+            "label": "Linguetta flessibile",
+            "kind": "box_add",
+            "x": 31.0,
+            "y": 0.0,
+            "z": -12.0,
+            "width": 1.5,
+            "length": 10.0,
+            "height": 12.5
+          },
+          {
+            "id": "416c48ad-93ee-59cd-bf8e-228fede3446f",
+            "enabled": true,
+            "label": "Gancio a rampa",
+            "kind": "prism_add",
+            "plane": "xz",
+            "points": [
+              [
+                30.29,
+                -12.0
+              ],
+              [
+                29.2,
+                -10.96
+              ],
+              [
+                29.2,
+                -10.4
+              ],
+              [
+                30.29,
+                -10.4
+              ]
+            ],
+            "z": 5.0,
+            "height": 10.0
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          24
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "8a1574b8-9054-5f19-9aef-af3cd7e0c41a",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "snap",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

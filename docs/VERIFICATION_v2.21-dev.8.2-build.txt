@@ -1,0 +1,6 @@
+
+> forma-maker-studio@2.21.0-dev.8.2 build
+> vite build
+
+sh: 1: vite: not found
+Exit code: 127

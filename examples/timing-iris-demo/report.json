@@ -1,0 +1,74 @@
+{
+  "timing": {
+    "objects": 3,
+    "printable": 2,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Passo nominale 3 mm; rapporto ideale 0.8333; lunghezza primitiva teorica 156.08 mm (52.03 passi). Profilo trapezoidale generico non GT2/HTD; cinghia rappresentata dal solo inviluppo non stampabile. Nessun accoppiamento denti o tensione validati."
+    ],
+    "exports": true
+  },
+  "trapezoid": {
+    "objects": 2,
+    "printable": 2,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Passo teorico 3 mm/giro, corsa 1.5 mm; filettatura trapezoid prototipo non ISO/ACME, nessuna guida antirotazione o supporto assiale inclusi. Posa geometrica con controlli campionati: booleane OCC possono mancare contatti tra filetti; nessuna garanzia di accoppiamento o montaggio."
+    ],
+    "exports": true
+  },
+  "iris-0": {
+    "objects": 28,
+    "printable": 28,
+    "warnings": [
+      "Iride multicomponente sperimentale: 4 anelli, lamelle su livelli assiali, perni fissi e attuatori separati, asole da traiettoria prescritta. Apertura nominale = foro degli anelli, non apertura minima/massima garantita.",
+      "Posa prescritta mediante actuation da 0 a 1: non è un solver del contatto perno/asola; collisioni durante il movimento, trattenimento, inserimento, giochi reali e resistenza non sono validati. Usare perni metallici se necessario; verificare fissaggio e montaggio fisico.",
+      "Area libera proiettata stimata: 1256.6 mm²; non equivale a diametro utile o chiusura completa."
+    ],
+    "exports": true,
+    "area_mm2": 1256.5809889141844,
+    "interference_report": {
+      "issues": [],
+      "complete": true,
+      "tested_pairs": 56,
+      "skipped": [],
+      "minimum_clearance_mm": 0.0
+    }
+  },
+  "iris-1": {
+    "objects": 28,
+    "printable": 28,
+    "warnings": [
+      "Iride multicomponente sperimentale: 4 anelli, lamelle su livelli assiali, perni fissi e attuatori separati, asole da traiettoria prescritta. Apertura nominale = foro degli anelli, non apertura minima/massima garantita.",
+      "Posa prescritta mediante actuation da 0 a 1: non è un solver del contatto perno/asola; collisioni durante il movimento, trattenimento, inserimento, giochi reali e resistenza non sono validati. Usare perni metallici se necessario; verificare fissaggio e montaggio fisico.",
+      "Area libera proiettata stimata: 1256.6 mm²; non equivale a diametro utile o chiusura completa."
+    ],
+    "exports": false,
+    "area_mm2": 1256.5809889141844,
+    "interference_report": {
+      "issues": [],
+      "complete": true,
+      "tested_pairs": 58,
+      "skipped": [],
+      "minimum_clearance_mm": 0.0
+    }
+  },
+  "iris-2": {
+    "objects": 28,
+    "printable": 28,
+    "warnings": [
+      "Iride multicomponente sperimentale: 4 anelli, lamelle su livelli assiali, perni fissi e attuatori separati, asole da traiettoria prescritta. Apertura nominale = foro degli anelli, non apertura minima/massima garantita.",
+      "Posa prescritta mediante actuation da 0 a 1: non è un solver del contatto perno/asola; collisioni durante il movimento, trattenimento, inserimento, giochi reali e resistenza non sono validati. Usare perni metallici se necessario; verificare fissaggio e montaggio fisico.",
+      "Area libera proiettata stimata: 751.2 mm²; non equivale a diametro utile o chiusura completa."
+    ],
+    "exports": false,
+    "area_mm2": 751.18051665524,
+    "interference_report": {
+      "issues": [],
+      "complete": true,
+      "tested_pairs": 58,
+      "skipped": [],
+      "minimum_clearance_mm": 0.0
+    }
+  }
+}

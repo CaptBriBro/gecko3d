@@ -1,0 +1,283 @@
+{
+  "axis": [
+    80.75000059604645,
+    0.0,
+    -30.5
+  ],
+  "pilot_holes": [
+    {
+      "side": "fixed",
+      "center_mm": [
+        75.00000059604645,
+        0.0,
+        -41.5
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 5.0,
+      "removed_mm3": 22.583162815580373
+    },
+    {
+      "side": "moving",
+      "center_mm": [
+        75.00000059604645,
+        0.0,
+        -19.75
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 5.0,
+      "removed_mm3": 22.583158583132423
+    }
+  ],
+  "bridge": {
+    "pilot_holes": [
+      {
+        "side": "lower",
+        "center_mm": [
+          75.00000059604645,
+          32.0,
+          -40.5
+        ],
+        "pilot_mm": 2.6,
+        "depth_mm": 5.0,
+        "removed_mm3": 26.503842235065633
+      },
+      {
+        "side": "upper",
+        "center_mm": [
+          75.00000059604645,
+          32.0,
+          -20.5
+        ],
+        "pilot_mm": 2.6,
+        "depth_mm": 5.0,
+        "removed_mm3": 26.503841922973947
+      }
+    ],
+    "plate_volume_mm3": 617.524783386753,
+    "through_holes_verified": true,
+    "remove_before_opening": true,
+    "retention_verified": false,
+    "note": "Ponte removibile con due viti nominali, da smontare prima della rotazione; nessuna verifica di ritenzione reale."
+  },
+  "poses": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0
+  ],
+  "trim_mm3": 348834.52880545054,
+  "gasket_squeeze_pct": 19.999999999999996,
+  "gasket_fill_pct": 78.12500000000014,
+  "port_centerline_mm": 90.84955592153875,
+  "port_fastening": {
+    "geometry_verified": true,
+    "holes": [
+      {
+        "center_mm": [
+          -18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          -18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      }
+    ],
+    "removed_mm3": 90.33251161252265,
+    "fastener_count": 4,
+    "nominal_engagement_mm": 5.0,
+    "hardware_selection_verified": false
+  },
+  "checks": {
+    "organic-body.stl": {
+      "closed": true,
+      "volume_mm3": 2171806.3019673456,
+      "faces": 22544
+    },
+    "organic-lid.stl": {
+      "closed": true,
+      "volume_mm3": 3123117.8008662495,
+      "faces": 3880
+    },
+    "organic-lid.glb": {
+      "meshes": 7,
+      "faces": 3880
+    },
+    "organic-body.glb": {
+      "meshes": 13,
+      "faces": 22544
+    },
+    "REFERENCE-only.glb": {
+      "meshes": 36,
+      "faces": 39832
+    },
+    "ports/port-1.stl": {
+      "closed": true,
+      "volume_mm3": 2212.151314454959,
+      "faces": 3368
+    },
+    "ports/port-2.stl": {
+      "closed": true,
+      "volume_mm3": 2212.1513349606516,
+      "faces": 3368
+    },
+    "ports/port-1.step": {
+      "valid": true,
+      "volume_mm3": 2213.4719359398323
+    },
+    "ports/port-2.step": {
+      "valid": true,
+      "volume_mm3": 2213.4719359398323
+    },
+    "hinge/adapter-moving.step": {
+      "valid": true,
+      "volume_mm3": 178.20852025004658
+    },
+    "hinge/fixed.step": {
+      "valid": true,
+      "volume_mm3": 1369.7671379928686
+    },
+    "hinge/adapter-moving.stl": {
+      "closed": true,
+      "volume_mm3": 178.22644416010903,
+      "faces": 436
+    },
+    "hinge/fixed.stl": {
+      "closed": true,
+      "volume_mm3": 1369.501370453637,
+      "faces": 2052
+    },
+    "hinge/pin.stl": {
+      "closed": true,
+      "volume_mm3": 482.14297424543497,
+      "faces": 836
+    },
+    "hinge/moving.step": {
+      "valid": true,
+      "volume_mm3": 812.4383232589373
+    },
+    "hinge/pin.step": {
+      "valid": true,
+      "volume_mm3": 482.4308218668868
+    },
+    "hinge/closure-bridge.stl": {
+      "closed": true,
+      "volume_mm3": 617.5572882919927,
+      "faces": 860
+    },
+    "hinge/moving.stl": {
+      "closed": true,
+      "volume_mm3": 812.2189420160115,
+      "faces": 1236
+    },
+    "hinge/adapter-fixed.step": {
+      "valid": true,
+      "volume_mm3": 178.20852025004658
+    },
+    "hinge/adapter-fixed.stl": {
+      "closed": true,
+      "volume_mm3": 178.2264493129031,
+      "faces": 436
+    },
+    "hinge/closure-bridge.step": {
+      "valid": true,
+      "volume_mm3": 617.5247833867514
+    },
+    "REFERENCE-gasket/gasket-port-1.stl": {
+      "closed": true,
+      "volume_mm3": 52.747133533606814,
+      "faces": 840
+    },
+    "REFERENCE-gasket/gasket-perimeter-free.step": {
+      "valid": true,
+      "volume_mm3": 2249.999999998936
+    },
+    "REFERENCE-gasket/gasket-port-1.step": {
+      "valid": true,
+      "volume_mm3": 52.77875658030919
+    },
+    "REFERENCE-gasket/gasket-perimeter-proxy.step": {
+      "valid": true,
+      "volume_mm3": 2249.999999998837
+    },
+    "REFERENCE-gasket/gasket-perimeter-proxy.stl": {
+      "closed": true,
+      "volume_mm3": 2250.0001541957026,
+      "faces": 32
+    },
+    "REFERENCE-gasket/gasket-port-2.stl": {
+      "closed": true,
+      "volume_mm3": 52.7471289747916,
+      "faces": 840
+    },
+    "REFERENCE-gasket/gasket-port-2.step": {
+      "valid": true,
+      "volume_mm3": 52.77875658030919
+    },
+    "REFERENCE-gasket/gasket-perimeter-free.stl": {
+      "closed": true,
+      "volume_mm3": 2250.000229670841,
+      "faces": 32
+    },
+    "cartridge/cartridge-lid.step": {
+      "valid": true,
+      "volume_mm3": 12968.287118174932
+    },
+    "cartridge/cartridge-panel.step": {
+      "valid": true,
+      "volume_mm3": 1507.999999999592
+    },
+    "cartridge/cartridge-body.step": {
+      "valid": true,
+      "volume_mm3": 53436.673153975906
+    },
+    "cartridge/cartridge-body.stl": {
+      "closed": true,
+      "volume_mm3": 53431.5477543417,
+      "faces": 8460
+    },
+    "cartridge/cartridge-panel.stl": {
+      "closed": true,
+      "volume_mm3": 1507.9999936863096,
+      "faces": 12
+    },
+    "cartridge/cartridge-lid.stl": {
+      "closed": true,
+      "volume_mm3": 12968.33052082945,
+      "faces": 4320
+    }
+  }
+}

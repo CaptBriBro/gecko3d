@@ -1,0 +1,98 @@
+{
+  "connected": {
+    "method": "connected",
+    "parts": [
+      {
+        "name": "Part_001",
+        "node": 1,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 5640,
+        "material": 0,
+        "uv": true
+      }
+    ],
+    "faces": 5640,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "materials": 1,
+    "images": 1,
+    "note": "Partizioni geometriche per primitiva, non semantiche; bordi dei tagli non chiusi. Originali UV, attributi, materiali e immagini conservati. Distanze in coordinate locali, prima delle trasformazioni del nodo."
+  },
+  "crease": {
+    "method": "crease",
+    "parts": [
+      {
+        "name": "Part_001",
+        "node": 1,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 5640,
+        "material": 0,
+        "uv": true
+      }
+    ],
+    "faces": 5640,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "materials": 1,
+    "images": 1,
+    "note": "Partizioni geometriche per primitiva, non semantiche; bordi dei tagli non chiusi. Originali UV, attributi, materiali e immagini conservati. Distanze in coordinate locali, prima delle trasformazioni del nodo."
+  },
+  "geodesic": {
+    "method": "geodesic",
+    "parts": [
+      {
+        "name": "Part_001",
+        "node": 1,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 1927,
+        "material": 0,
+        "uv": true
+      },
+      {
+        "name": "Part_002",
+        "node": 2,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 1905,
+        "material": 0,
+        "uv": true
+      },
+      {
+        "name": "Part_003",
+        "node": 3,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 633,
+        "material": 0,
+        "uv": true
+      },
+      {
+        "name": "Part_004",
+        "node": 4,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 581,
+        "material": 0,
+        "uv": true
+      },
+      {
+        "name": "Part_005",
+        "node": 5,
+        "source_node": 0,
+        "source_primitive": 0,
+        "faces": 594,
+        "material": 0,
+        "uv": true
+      }
+    ],
+    "faces": 5640,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "materials": 1,
+    "images": 1,
+    "note": "Partizioni geometriche per primitiva, non semantiche; bordi dei tagli non chiusi. Originali UV, attributi, materiali e immagini conservati. Distanze in coordinate locali, prima delle trasformazioni del nodo."
+  }
+}

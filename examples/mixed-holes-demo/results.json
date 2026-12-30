@@ -1,0 +1,108 @@
+{
+  "before": {
+    "volume_mm3": 578.053048260522,
+    "surface_mm2": 753.9822368615502,
+    "bounds_mm": [
+      20.0,
+      20.0,
+      2.0
+    ],
+    "body_id": "e5a34647-1bbd-4e45-bc6f-4aa72c2756c7",
+    "solver": {
+      "entities": [
+        {
+          "kind": "circle",
+          "id": "outer",
+          "center": [
+            0.0,
+            0.0
+          ],
+          "radius": 10.0
+        }
+      ],
+      "holes": [
+        [
+          {
+            "kind": "circle",
+            "id": "left",
+            "center": [
+              -4.0,
+              0.0
+            ],
+            "radius": 2.0
+          }
+        ],
+        [
+          {
+            "kind": "circle",
+            "id": "right",
+            "center": [
+              4.0,
+              0.0
+            ],
+            "radius": 2.0
+          }
+        ]
+      ],
+      "degrees_of_freedom": 0,
+      "rank": 9,
+      "max_residual": 0.0,
+      "fully_constrained": true
+    },
+    "step_valid": true,
+    "step_volume_mm3": 578.0530482605395
+  },
+  "after": {
+    "volume_mm3": 546.637121724624,
+    "surface_mm2": 735.1326809400114,
+    "bounds_mm": [
+      20.0,
+      20.0,
+      2.0
+    ],
+    "body_id": "e5a34647-1bbd-4e45-bc6f-4aa72c2756c7",
+    "solver": {
+      "entities": [
+        {
+          "kind": "circle",
+          "id": "outer",
+          "center": [
+            0.0,
+            0.0
+          ],
+          "radius": 10.0
+        }
+      ],
+      "holes": [
+        [
+          {
+            "kind": "circle",
+            "id": "left",
+            "center": [
+              -4.0,
+              0.0
+            ],
+            "radius": 3.0
+          }
+        ],
+        [
+          {
+            "kind": "circle",
+            "id": "right",
+            "center": [
+              4.0,
+              0.0
+            ],
+            "radius": 2.0
+          }
+        ]
+      ],
+      "degrees_of_freedom": 0,
+      "rank": 9,
+      "max_residual": 0.0,
+      "fully_constrained": true
+    },
+    "step_valid": true,
+    "step_volume_mm3": 546.6371217246422
+  }
+}

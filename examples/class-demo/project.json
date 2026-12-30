@@ -1,0 +1,293 @@
+{
+  "id": "777c9e9c-340e-4772-abfa-92f4c01ce662",
+  "name": "Reusable classes demo",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "508cd4e2-1db2-43cd-8921-7b3c6e08998c",
+      "name": "Originale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "length": 24.0
+        },
+        "height": 3.0,
+        "features": [
+          {
+            "id": "left",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -12.0,
+            "y": 0.0,
+            "diameter": 3.2,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "right",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 12.0,
+            "y": 0.0,
+            "diameter": 3.2,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "template_id": "a4b55968-9566-506b-a6d2-6287c4efe7c3"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 55.0,
+          "length": 24.0
+        },
+        "height": 3.0,
+        "features": [
+          {
+            "id": "left",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -12.0,
+            "y": 0.0,
+            "diameter": 4.0,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "right",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 12.0,
+            "y": 0.0,
+            "diameter": 4.0,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "id": "a10bd3b0-d58b-5160-98de-d3a729d667a3",
+      "name": "A",
+      "position": [
+        65.0,
+        0.0,
+        0.0
+      ],
+      "template_id": "a4b55968-9566-506b-a6d2-6287c4efe7c3"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 50.0,
+          "length": 24.0
+        },
+        "height": 5.0,
+        "features": [
+          {
+            "id": "left",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -12.0,
+            "y": 0.0,
+            "diameter": 4.0,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "right",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 12.0,
+            "y": 0.0,
+            "diameter": 4.0,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "id": "cb478c2d-b5e7-51b3-866b-703678f83d95",
+      "name": "B",
+      "position": [
+        135.0,
+        0.0,
+        0.0
+      ],
+      "template_id": "a4b55968-9566-506b-a6d2-6287c4efe7c3"
+    }
+  ],
+  "cad_templates": [
+    {
+      "id": "a4b55968-9566-506b-a6d2-6287c4efe7c3",
+      "name": "SupportoPCB",
+      "version": 1,
+      "body": {
+        "type": "parametric",
+        "params": {},
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "color": "#83b2d8",
+        "visible": true,
+        "cuts": [],
+        "timeline": {
+          "profile": {
+            "kind": "rectangle",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 40.0,
+            "length": 24.0
+          },
+          "height": 3.0,
+          "features": [
+            {
+              "id": "left",
+              "enabled": true,
+              "label": null,
+              "kind": "hole",
+              "x": -12.0,
+              "y": 0.0,
+              "diameter": 3.2,
+              "through": true,
+              "depth": 2.0
+            },
+            {
+              "id": "right",
+              "enabled": true,
+              "label": null,
+              "kind": "hole",
+              "x": 12.0,
+              "y": 0.0,
+              "diameter": 3.2,
+              "through": true,
+              "depth": 2.0
+            }
+          ]
+        }
+      },
+      "bindings": {
+        "width": [
+          "timeline.profile.width"
+        ],
+        "length": [
+          "timeline.profile.length"
+        ],
+        "height": [
+          "timeline.height"
+        ],
+        "hole_diameter": [
+          "timeline.features.left.diameter",
+          "timeline.features.right.diameter"
+        ]
+      }
+    }
+  ],
+  "assistant_history": []
+}

@@ -1,0 +1,12 @@
+# SAL — Forma Maker Studio v2.23-dev.11
+
+## Consegna corrente
+- Gestione progetti: apertura dall'elenco, nuovo progetto vuoto, avviso di modifiche non salvate, protezione del cambio asincrono, ritorno a Inizia qui. File portabile `.forma.json` con snapshot corrente e massimo tre bozze guidate salvate, formato versionato e SHA-256, lettura controllata, recupero di una attività alla volta con conferma e controllo slot. Nessuna approvazione o cronologia AI trasferita.
+- Copia progetto autonoma con ID nuovo, revisione zero, validazione Pydantic e blocco dei riferimenti esterni noti (STEP, PDF/evidenze, asset/progetto, dipendenze spaziali). Non sovrascrive l'originale. Le misure si importano in un passo separato; nessun backup integrale di asset o checkpoint, nessuna sincronizzazione. Preflight locale in sola lettura per installazione.
+- 129/129 test Node (13 nuovi + 116 regressioni), 49 backend passati (7 nuovi + 42 regressioni), 1 saltato per SQLModel mancante. 178 passati totali in esecuzioni distinte, non regressione globale. TypeScript mirato riuscito. SQLModel reale, Vite e dipendenze frontend assenti, installazione npm offline non riuscita; browser, UI Svelte e usabilità non collaudati. Demo: due bozze, una incompleta, hash verificato fra TS/Python, nuovo ID, 2 solidi coincidenti, 2 STEP e 2 STL reimportati. Nessun provider/deployment.
+
+## Stato generale
+Motori CAD/ECAD/Organic, contenitori, giunti, griglie, fluidica, reticoli TPMS, manufacturing, workflow AI persistenti, evidenze, percorsi guidati, accessi CAD e ripresa lavori: incrementi storici conservati. La nuova portabilità è limitata a progetti senza riferimenti esterni noti e misure guidate. Non è beta. Rimangono aperti backup integrale, build, browser, usabilità, import atomico, cache/revisioni, invalidazione per rami, SQLModel reale, provider/Tripo live, ngspice, slicer e prove fisiche. Nessuna percentuale globale arbitraria.
+
+## NEXT STEP — v2.23-dev.12 (gate verso v2.23)
+Priorità all'installazione con dipendenze reali, compilazione, smoke test end-to-end con DB e browser, recupero errori e verifiche con utenti non esperti. Progettare backup binario con manifest, quote/asset/checkpoint e ripristino isolato con controllo hash, spazio e dipendenze; evitare copia automatica di riferimenti non migrati. Non dichiarare v2.23 definitiva finché i gate non sono superati. Poi v2.24 stabilizzazione e sicurezza e v3.0 beta subordinata ai collaudi. Semplicità requisito permanente; tutti i residui precedenti in backlog.

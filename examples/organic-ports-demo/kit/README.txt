@@ -1,0 +1,1 @@
+Due porte nominali, raccordi non trattenuti. Guarnizioni proxy NON stampabili come tenute. Nessun uso in pressione o vicino a elettronica alimentata senza collaudi indipendenti. REFERENCE-only non stampare. Coordinate locali mm.

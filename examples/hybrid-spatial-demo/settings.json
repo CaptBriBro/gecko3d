@@ -1,0 +1,40 @@
+{
+  "diameter": 1.0,
+  "clearance": 0.5,
+  "bend_radius": 3.0,
+  "max_length": 500.0,
+  "max_candidates": 800,
+  "max_bridge_span": 3.0,
+  "bridge_diameter": 0.6,
+  "case_clearance": 3.0,
+  "wall": 2.0,
+  "floor": 2.0,
+  "lid": 2.0,
+  "max_outer": [
+    300.0,
+    300.0,
+    150.0
+  ],
+  "supports": [
+    {
+      "board": "BB",
+      "x": 21.0,
+      "y": 4.0,
+      "width": 4.0,
+      "length": 4.0,
+      "pilot_diameter": 1.6,
+      "pilot_depth": 1.0,
+      "confirmed_hole": true
+    }
+  ],
+  "openings": [
+    {
+      "side": "back",
+      "offset": 0.0,
+      "z": 8.0,
+      "width": 8.0,
+      "height": 4.0
+    }
+  ],
+  "allow_unmodeled": false
+}

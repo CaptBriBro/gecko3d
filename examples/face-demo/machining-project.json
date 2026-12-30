@@ -1,0 +1,277 @@
+{
+  "id": "508ed4e6-0501-4f8e-aa99-19bb16fe3cb6",
+  "name": "Lavorazioni orientate",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "947a9e9e-1d6f-4b2e-9f6a-757aba1b79ce",
+      "name": "Sede magnete sulla parete",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 30,
+          "length": 25
+        },
+        "height": 12,
+        "features": [
+          {
+            "style": "magnet_round",
+            "x": 0.0,
+            "y": 0.0,
+            "diameter": 5.0,
+            "length": 6.0,
+            "depth": 2.0,
+            "clearance": 0.15,
+            "bore": 3.2,
+            "backing": 0.8,
+            "boss_diameter": 10.0,
+            "boss_height": 0.0,
+            "id": "02ddce0a-8a6d-54e9-a4b3-d19973c2390a",
+            "enabled": true,
+            "label": "Sede orientata",
+            "kind": "face_fastener",
+            "reference": {
+              "fractions": [
+                1.0,
+                0.5,
+                0.5
+              ],
+              "normal": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "31317b90-3feb-4110-98d1-9d6675a6bc5f",
+      "name": "Tasca su piano inclinato",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        65.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "polygon",
+          "points": [
+            [
+              -20.0,
+              -20.0
+            ],
+            [
+              20.0,
+              -20.0
+            ],
+            [
+              20.0,
+              0.0
+            ],
+            [
+              0.0,
+              20.0
+            ],
+            [
+              -20.0,
+              20.0
+            ]
+          ]
+        },
+        "height": 20.0,
+        "features": [
+          {
+            "width": 10.0,
+            "length": 12.0,
+            "depth": 3.0,
+            "border": 1.0,
+            "through": false,
+            "id": "cc2dd534-2861-5b7c-9e26-4b3c590f3fa6",
+            "enabled": true,
+            "label": "Apertura orientata",
+            "kind": "face_opening",
+            "reference": {
+              "fractions": [
+                0.75,
+                0.75,
+                0.5
+              ],
+              "normal": [
+                0.7071067811865476,
+                0.7071067811865476,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "230151a9-e013-424c-be51-e39901046a6d",
+      "name": "Scatola con passaggio laterale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        130.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 40.0,
+          "length": 48.0
+        },
+        "height": 32.0,
+        "features": [
+          {
+            "id": "b77543a1-50b8-4ba2-ba3e-b4cb9b3b45da",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "width": 32.0,
+            "length": 40.0,
+            "height": 30.0
+          },
+          {
+            "width": 20.0,
+            "length": 14.0,
+            "depth": 4.0,
+            "border": 1.0,
+            "through": true,
+            "id": "cb4bc68c-4e1a-5526-a595-02d64eb4dec7",
+            "enabled": true,
+            "label": "Apertura orientata",
+            "kind": "face_opening",
+            "reference": {
+              "fractions": [
+                1.0,
+                0.5,
+                0.5
+              ],
+              "normal": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

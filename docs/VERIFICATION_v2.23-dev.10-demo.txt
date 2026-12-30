@@ -1,0 +1,72 @@
+{
+  "printable_ids": [
+    "18d3b0b1-733d-5189-930b-e7d0bbcdf651",
+    "1cc1fc4c-a7c6-5922-91dd-bbcff8df32e2"
+  ],
+  "dimensions_mm": [
+    67.3,
+    31.32,
+    23.0
+  ],
+  "warnings": [
+    "U1 · ESP32: specifiche da confermare.",
+    "U2 · I²C: specifiche da confermare.",
+    "U3 · Sensore I²C (modello demo): specifiche da confermare.",
+    "11 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.",
+    "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+    "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+    "U1 · ESP32 USB-C: misura porta da verificare.",
+    "Controllare antenna, cavi, tolleranze e accessibilità prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano.",
+    "Gli accessi aggiuntivi attraversano una sola parete CAD; non è verificato il passaggio completo di spine, cavi o utensili all’interno del contenitore."
+  ],
+  "ports": [
+    {
+      "component": "U1 · ESP32",
+      "name": "USB-C",
+      "side": "front",
+      "offset_mm": -20.25,
+      "bottom_mm": 1.8,
+      "width_mm": 15.5,
+      "height_mm": 9.2,
+      "gap_mm": 2.6,
+      "confirmed": false
+    }
+  ],
+  "accesses": [
+    {
+      "side": "back",
+      "shape": "rectangle",
+      "offset_mm": -8.0,
+      "bottom_mm": 7.0,
+      "width_mm": 6.0,
+      "height_mm": 4.0,
+      "margin_mm": 1.0,
+      "removed_mm3": 43.20000000000255,
+      "nominal_area_mm2": 24.0
+    },
+    {
+      "side": "back",
+      "shape": "circle",
+      "offset_mm": 8.0,
+      "bottom_mm": 7.0,
+      "width_mm": 5.0,
+      "height_mm": 5.0,
+      "margin_mm": 1.0,
+      "removed_mm3": 35.34291735288389,
+      "nominal_area_mm2": 19.634954084936208
+    }
+  ],
+  "components": 3,
+  "parts": [
+    {
+      "role": "body",
+      "volume_mm3": 9887.068282647113,
+      "triangles": 672
+    },
+    {
+      "role": "lid",
+      "volume_mm3": 6202.530399999998,
+      "triangles": 28
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+=== Test finali ===
+...............                                                          [100%]
+15 passed in 6.17s
+=== Regressione interrotta (non certificata) ===
+..................
+=== Demo: tutti gli esiti prima del timeout ===
+body verified
+lid verified
+gate_left verified
+gate_right verified
+gate_bottom verified
+panel verified
+=== TypeScript mirato: exit 0, nessun output ===

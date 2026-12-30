@@ -1,0 +1,7 @@
+{
+  "solids": 9,
+  "max_intersection_mm3": 0.0,
+  "joints_per_instance": 4,
+  "base_width_mm": 60,
+  "variant_b_width_mm": 70
+}

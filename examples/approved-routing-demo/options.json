@@ -1,0 +1,11 @@
+{
+  "max_wire_length": 250.0,
+  "max_new_wires": 200,
+  "solder_pad_capacity": 3,
+  "prefer_solder_bridges": true,
+  "suggest_strip_cuts": true,
+  "allow_wired_strip_cuts": true,
+  "max_new_cuts": 100,
+  "pair_budget": 300000,
+  "max_bridge_span": 3.0
+}

@@ -1,0 +1,11 @@
+# Verifiche e revisione mirata — v2.19-dev.15
+
+- Sessione finale: 23 test superati in 25,45 s (`test_nest_accessories.py`, `test_tower_nest.py`): 15 accessori e 8 torre. Test di validità B-rep, interferenze, guide multiple, inserimento campionato, impilamento, cartuccia, compatibilità legacy, vincoli geometrici e rigenerazione OOP.
+- Sessione precedente all'integrazione della torre: 64 test di regressione superati in 174,76 s; altri 15 accessori in 20,23 s. Non sommare le suite sovrapposte. Log recuperati dalla directory di lavoro e conservati insieme ai nuovi log.
+- Esempio tre box: 10 STL, 10 STEP reimportati, volumi concordanti; intersezione massima fra componenti 0 mm³ nel modello dimostrativo. Offset B Z=33 mm; C Y=80,25 mm.
+- Torre: 5 STL, 5 STEP reimportati, validi e volumi concordanti entro 0,0001 mm³; ripiani circolari, altezza tubo 120 mm, diametro 80 mm, 7 ripiani; top port con tappo. Immagini derivate dalle mesh STL, tubo rimosso o separato per mostrare il nucleo.
+- TypeScript mirato sui modelli e client API: exit 0 dopo integrazione torre. GUI Svelte non compilata o verificata nel browser. SQLModel non disponibile, sostituito da shim Pydantic nei test; CadQuery/OpenCascade reali. Nessun test DB reale o end-to-end.
+- Revisione mirata: validazione dimensioni passaggi e spazi fra ripiani, controllo coppie B-rep, conservazione ID con modifiche scalari, ripristino delle ricette legacy. Aggiornata anche la versione dichiarata API/frontend. La nuova torre è accessibile via servizio meccanico, Python, classi OOP e wizard nei sorgenti, ma non è stata verificata con un provider LLM.
+- Limiti: guide strutturali non combinabili con tunnel sul medesimo lato; accoppiamento calcolato esplicitamente, non rete Z persistente. Nessuna porta universale removibile nuova; supporti Z non costituiscono un passaggio. Torre a ripiani, non nucleo organico, senza attacco laterale/base o adattatore universale. Nessuna prova fisica, anti-fuga, di resistenza, di tenuta o idratazione biologica. Non utilizzare con animali vivi prima di validazione appropriata.
+
+Consegna: 1763 file; tutti i 1708 percorsi della dev.14 conservati. 23 test finali superati, 64 regressioni concluse prima della torre; 15 STL e 15 STEP dimostrativi verificati.

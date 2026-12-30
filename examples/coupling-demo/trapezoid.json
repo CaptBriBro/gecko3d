@@ -1,0 +1,193 @@
+{
+  "id": "f2f399ee-86c6-492c-ad09-b7692ebbb575",
+  "name": "Incastro trapezoidale",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "d2bb992f-c5a7-48a6-baf5-a9030e328260",
+      "name": "Box",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 30,
+          "length": 30
+        },
+        "height": 12,
+        "features": [
+          {
+            "style": "trapezoid",
+            "diameter": 4.0,
+            "width": 6.0,
+            "length": 5.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 12.0,
+            "separation": 0.0,
+            "id": "4579247d-fb91-5bca-a9cc-229ad78801e5",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                1.0,
+                0.5,
+                0.5
+              ],
+              "normal": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "coupling_id": "e0f5b387-f841-578e-8d8d-74157cd38a8e",
+            "role": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ae0aef2c-6ad9-4b7a-94b8-931263f38f7d",
+      "name": "Box",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        27.0,
+        0.0,
+        6.0
+      ],
+      "rotation": [
+        0.0,
+        -1.5707963267948966,
+        -0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 30,
+          "length": 30
+        },
+        "height": 12,
+        "features": [
+          {
+            "style": "trapezoid",
+            "diameter": 4.0,
+            "width": 6.0,
+            "length": 5.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 12.0,
+            "separation": 0.0,
+            "id": "6d686b0c-23ca-5504-a02c-ff5e0302fcd5",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.5,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "e0f5b387-f841-578e-8d8d-74157cd38a8e",
+            "role": "b"
+          }
+        ]
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

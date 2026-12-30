@@ -1,0 +1,64 @@
+# Roadmap — v2.21-dev.9
+
+| Versione | Obiettivo |
+|---|---|
+| v2.20-dev.4.2 | RLC, deck semiconduttori, ngspice adapter, fondazione MCP; residui SPICE live e non lineare |
+| v2.21-dev.1 | CLI MCP, OAuth, grant, archivio GLB e job; consegnata con residui live/GUI |
+| v2.21-dev.2 | Segmentazione geometrica locale/remota, texture e parti GLB — consegnata con residui |
+| v2.21-dev.2.1 | Taglio planare, cap/repair planari, topologia per spigoli, UV e sorgente preservati — consegnata; misure/spessori, riparazione volumetrica e autointersezioni residui |
+| v2.21-dev.3 | Skeleton & Rigging: cinematica rigida locale, proposta MST, overlay, ricetta e pose GLB consegnati; skinning locale e Tripo live residui |
+| v2.21-dev.4 | Cerniera e guida CAD, studio e overlay a pivot, STEP/STL; consegnata con residui: ancoraggi reali, altri giunti e collisioni mesh/CAD |
+| v2.21-dev.5 | Guscio organico e rinforzi locali, taglio accesso, griglia CAD piana parametrica — consegnati con residui |
+| v2.21-dev.5.1 | Surface Grid avanzato: sei pattern CAD, densità a due zone, keepout; perforazione organica proiettata voxel, API e GUI sorgenti. Non conformale geodetica, non UV sul derivato |
+| v2.21-dev.6 | Internal Cavity Designer: vani chiusi, ingombri nominali, distanziali, pilot, API e GUI sorgenti consegnati; accessi, montabilità, import ECAD e supporti in vuoti esistenti residui |
+| v2.21-dev.7 | Fluidic: tubi e distributori CAD a rete, porte aperte, canali organici sigillati e margini conservativi — consegnato primo incremento |
+| v2.21-dev.7.1 | Consegnata: tubo con curve tangenti, riduttore coassiale, condotti organici passanti a due bocche e protezione cavità/keepout voxel, API e GUI sorgenti. Residui: reti curve ramificate, diametri per ramo, raccordi di tenuta, serbatoi e simulazione |
+| v2.21-dev.8 | Primo incremento consegnato: inviluppo ECAD/CAD verificato, vano organico texturizzato, split, anteprima, snapshot e kit |
+| v2.21-dev.8.1 | Cartuccia meccanica, sede organica, appoggi integrali con piloti e passaggi allineati, controllo ingombri ECAD, API/GUI sorgenti — consegnato |
+| v2.21-dev.8.2 | Primo incremento: sedi cieche contrapposte per perni/magneti, fermapannelli CAD, API e GUI sorgenti; ritenzione fisica non verificata |
+| v2.21-dev.8.3 | Cerniera esterna +X, due piloti e adattatori, ponte a viti nominali opzionale, controllo pose campionate, kit e GUI sorgenti — consegnato |
+| v2.21-dev.8.4 | Gola perimetrale, proxy guarnizione, canale sigillato separato da ECAD, inserto a guide removibile in vano aperto — primo incremento consegnato |
+| v2.21-dev.8.5 | Primo incremento: porte inferiori a U, raccordi flangiati con sede anulare, conservazione UV sulle zone non lavorate — consegnato |
+| v2.21-dev.8.6 | Consegnato: flange con fori passanti e piloti ciechi, sedi perno/magneti combinate con gola e porte; API e GUI sorgenti |
+| v2.21-dev.8.7 | Consegnato: inserti con piloti e passanti opzionali, sportelli su aperture esistenti, operazioni successive verificate, API/GUI sorgenti |
+| v2.21-dev.8.8 | Consegnato incremento combinato cerniera/ponte, guarnizione e porte avvitabili, controlli post-foratura. Aperture nuove su superfici curve e giunti orientabili restano backlog |
+| v2.21-dev.9 | Primo incremento consegnato: TPMS Gyroid/Schwarz P sigillati, gradiente di soglia, zone protette, pelle e UV invariate, rapporti e kit |
+| v2.21-dev.9.1 | Drenaggio, densità target, controlli locali spessori e producibilità, 3MF, prove materiali e fisiche |
+| v2.22 | Unified AI Designer, provider agnostici |
+| v2.23 | Interfaccia completa, browser e UI provider |
+| v2.24 | Stabilizzazione, sicurezza, backup, SQLModel, migrazioni e regressione integrale |
+| v3.0 | Beta solo a gate superati |
+
+Criteri in ORGANIC_FUNCTIONAL_CAD_REQUIREMENTS.md. Conservare tutti i residui storici. Validare OAuth e SDK reali, upload/download effettivi con account autorizzato, nessun job a pagamento senza consenso; UI sessione e revoca, quote e backup asset. REST developer alternativa non ancora implementata. Nessuna falsa equivalenza fra rig e giunti meccanici o geometria e tenuta idraulica.
+
+Requisito aggiunto: scelta locale/Tripo MCP e texture visibile su originali e derivati. Valutare CGAL SDF e segmentazione semantica locale, decoder compressioni; nessun costo remoto senza consenso.
+
+Requisito aggiunto: cornice, spessore nervature, passo/densità, pattern, spessore parete, orientamento, volume risparmiato. Reticoli interni e pelle impermeabile separati dalle griglie passanti.
+
+Residui specifici: mappatura conformale vera e misura geodetica delle nervature, trasferimento UV su derivati volumetrici, reticoli gyroid/TPMS con pelle continua, gradiente densità continuo e analisi strutturale; mantenerli in backlog della dev.8/dev.9 senza bloccare camere e fluidica.
+
+Dev.7: iniziare da canali parametrici in materiale pieno, tubi separati e raccordi; controllo separazione fra rete acqua e vano elettronico, porte esplicite; tenuta e pressione richiedono collaudo fisico.
+
+Residui fluidici: nessuna portata o tenuta certificata; rete ad albero a diametro uniforme, giunzioni locali, canali organici sigillati. Prima di dichiarare assemblaggio idraulico funzionale occorrono porte, guarnizioni, verifiche di montaggio e collaudo fisico.
+
+Dev.7.1: mantenere distinti il canale organico sigillato con UV (dev.7) e la sottrazione passante voxel con derivato neutro. Rimangono da sviluppare aperture associative su vecchi canali, trasferimento UV, booleane mesh esatte, raccordi con guarnizioni e ritenzione, componenti idraulici e verifica fisica. Dev.8: collegare componenti ECAD e CAD agli asset organici mediante riferimenti e trasformazioni persistenti, protezione delle camere, supporti, accessi e ancoraggio reale dei giunti.
+
+Dev.8: il vano è comune e rettangolare, non ottimizzato; le due metà sono separate ma non trattenute. I CAD sono indipendenti, non fissati. La prossima fase deve introdurre appoggi e attacchi verificati, preservare canali e camere, integrare componenti idraulici, verificare accessibilità e collegamenti.
+
+Dev.8.1: la cartuccia è removibile, può poggiare su appoggi integrali organici con passaggi per viti. Ritenzione e resistenza fisica non verificate; coperchio organico non fissato; pannello senza clip. ECAD controllato per inviluppi nominali, non per contatti PCB reali. Completare dev.8.2 prima di dichiarare assemblaggio organico funzionale.
+
+Dev.8.2: sedi geometricamente verificate ma hardware non fissato/certificato; le clip sono kit CAD separato. Non dichiarare chiusura funzionale o resistenza senza prove. Dev.8.3 continua i residui dell’assemblaggio prima di manufacturing.
+
+Dev.8.3: cerniera esterna ancorabile con ferramenta nominale, ponte da smontare prima dell’apertura. Nessuna verifica fisica; taglio +X può rimuovere molto materiale. Dev.8.4 mantiene guarnizioni, altri giunti, accessi, integrazione idraulica e supporti nei vuoti.
+
+Dev.8.4: la gola è rettangolare a due profondità, non una guarnizione qualificata; il canale resta chiuso, il supporto è removibile e non ancorato. Le verifiche fisiche, gli accessi e la combinazione con la cerniera rimangono aperti.
+
+Dev.8.5: il fondo piano apre due porte dal nuovo lume a U; il raccordo è indipendente e non trattenuto. Il vecchio canale sigillato non viene aperto direttamente. Non dichiarare tenuta o idoneità a uso idraulico. Prossimo incremento dev.8.6: chiusure combinate e fissaggi, poi Print & Manufacturing con griglie e reticoli.
+
+Dev.8.6: predisposizione geometrica al serraggio, non ritenzione fisica. Sedi perno/magneti combinate con guarnizione e porte; cerniera, ponte e clip non ancora combinate. Dev.8.7 completa residui meccanici prima della fase dev.9 manufacturing e reticoli.
+
+Dev.8.7: sportello non crea una nuova apertura e non garantisce tenuta; fissaggio inserto nominale con gioco 0,05 mm e senza hardware. Demo sequenziale su un corpo aperto, non sul circuito idraulico. Prossimo: dev.8.8 per consolidare le chiusure combinate e accessi; poi dev.9 Print & Manufacturing, gyroid/TPMS, densità e griglie.
+
+Dev.8.8: cerniera +X e ponte combinati con gola e porte inferiori; proxy guarnizione solo chiuso, nessuna verifica cinematica elastomero/tenuta. Nuove aperture arbitrarie e giunti orientabili, magneti combinati con cerniera, sportelli e ferramenta reale restano in backlog. Passare alla dev.9 per reticoli volumetrici, mantenendo i residui meccanici e fluidici espliciti.
+
+Dev.9: nuovo reticolo volumetrico sigillato, distinto dalla griglia superficiale. La soglia non è una percentuale esatta di densità; i risultati dipendono dalla forma. Drenaggio, pareti/nervature esatte, mappatura conformale, FEA e prove fisiche ancora aperti.

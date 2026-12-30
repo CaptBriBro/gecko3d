@@ -1,0 +1,408 @@
+{
+  "id": "c9fa268d-459e-4a2e-8e06-3b2b1740108b",
+  "name": "Griglia con cornice",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "29e5ed9a-bcd3-5c53-badf-b5bf6d2cca9f",
+      "name": "Griglia con sede rete",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 50.0,
+          "length": 30.0
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "1028a918-c0bb-50cf-aab0-c290b60e0e99",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -13.222222222222221,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "34f63036-fc05-509c-bd06-b4a174340a08",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -9.444444444444443,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "46e1b6bb-044c-5ed7-9f3d-ab18dbbb0133",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -5.666666666666666,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "10bc462e-877e-50ee-aec5-d122ac0a0662",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -1.8888888888888893,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "50998576-fb54-50eb-a740-afb04cf8137b",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 1.8888888888888893,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "53094ab6-d814-5d50-a3d3-133b071eb8dc",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 5.666666666666668,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "61f0ae85-a431-5344-a199-7260b53831b0",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 9.444444444444443,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "d255318c-116e-5c17-950a-8776f6f2848c",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 13.222222222222221,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "2f34b67e-baf0-5571-a7b8-fabcdfab5e2a",
+            "enabled": true,
+            "label": "Sede rete",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "width": 35.0,
+            "length": 15.0,
+            "height": 1.02
+          },
+          {
+            "id": "640396d1-7ced-53b3-b579-6fcf3ff11df8",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "cef3452e-07c5-5432-b5c7-db124d762c34",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "11cee557-34d3-5f38-8199-07bc55ce890e",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "5a52c7f6-15b7-5464-9a58-83513dcc8af7",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          }
+        ]
+      },
+      "mechanical_role": "vent_grille",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "1fe04c49-d5ad-5f3c-8cca-18d9a2570761",
+      "mechanical_recipe": {
+        "kind": "vent_grille",
+        "retainer_thickness": 3.0,
+        "width": 50.0,
+        "length": 30.0,
+        "thickness": 4.0,
+        "rim": 9.0,
+        "slot_count": 8,
+        "slot_width": 2.0,
+        "mesh_depth": 1.0,
+        "mesh_overlap": 1.5,
+        "mount_diameter": 3.2
+      }
+    },
+    {
+      "id": "f731ec98-c82f-5d6a-a702-431a5e44798b",
+      "name": "Cornice di ritenzione",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 50.0,
+          "length": 30.0
+        },
+        "height": 3.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "950dea25-f4b8-5126-81c1-06aee34c9d24",
+            "enabled": true,
+            "label": "Apertura cornice",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 32.0,
+            "length": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "5d543877-7eff-52db-9769-8d06d41e4061",
+            "enabled": true,
+            "label": "Foro di ritenzione",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "794640ca-529d-5670-8924-ed35fa5ac2f8",
+            "enabled": true,
+            "label": "Foro di ritenzione",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "dfb2db28-971e-5dc2-a2f0-c8bd81c89e77",
+            "enabled": true,
+            "label": "Foro di ritenzione",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "75b79ba6-37b5-513f-9e16-b6e586bee9a6",
+            "enabled": true,
+            "label": "Foro di ritenzione",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "retaining_frame",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "1fe04c49-d5ad-5f3c-8cca-18d9a2570761",
+      "mechanical_recipe": {
+        "kind": "vent_grille",
+        "retainer_thickness": 3.0,
+        "width": 50.0,
+        "length": 30.0,
+        "thickness": 4.0,
+        "rim": 9.0,
+        "slot_count": 8,
+        "slot_width": 2.0,
+        "mesh_depth": 1.0,
+        "mesh_overlap": 1.5,
+        "mount_diameter": 3.2
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

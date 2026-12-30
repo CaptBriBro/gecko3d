@@ -1,0 +1,186 @@
+{
+  "id": "2a79be4f-93ff-4384-aae8-7f5a4e157f3e",
+  "name": "Connettori e percorso geometrico",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": true,
+  "package_poses": {
+    "module:b": {
+      "pivot": [
+        45.0,
+        0.0,
+        3.0
+      ],
+      "rotation": [
+        -3.2631542465123393e-15,
+        1.1275634494676367e-15,
+        180.0
+      ],
+      "translation": [
+        -27.0,
+        -7.771561172376096e-16,
+        0.0
+      ]
+    }
+  },
+  "spatial_cables": [
+    {
+      "name": "Cavo 1",
+      "points": [
+        [
+          -16.0,
+          0.0,
+          5.0
+        ],
+        [
+          -16.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "diameter": 1.0,
+      "clearance": 0.5
+    }
+  ],
+  "components": [
+    {
+      "id": "a",
+      "name": "Presa dimostrativa",
+      "width": 20.0,
+      "length": 16.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [
+        {
+          "name": "P",
+          "side": "right",
+          "offset": 0.0,
+          "width": 4.0,
+          "height": 3.0,
+          "bottom": 1.0,
+          "confirmed": true,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "b",
+      "name": "Spina dimostrativa",
+      "width": 12.0,
+      "length": 10.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [
+        {
+          "name": "Q",
+          "side": "right",
+          "offset": 0.0,
+          "width": 4.0,
+          "height": 3.0,
+          "bottom": 1.0,
+          "confirmed": true,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "a",
+      "component_id": "a",
+      "label": "A",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "b",
+      "component_id": "b",
+      "label": "B",
+      "x": 45.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

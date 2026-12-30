@@ -1,0 +1,5 @@
+#pragma once
+#include "Preferences.h"
+class EEPROMClass { std::vector<uint8_t> d_; public: bool begin(size_t n) { d_.assign(n, 0xff); Preferences p; p.begin("eeprom"); std::vector<uint8_t> o(p.getBytesLength("eeprom")); p.getBytes("eeprom", o.data(), o.size()); std::copy(o.begin(), o.begin() + std::min(o.size(), n), d_.begin()); return true; } uint8_t read(int a) { return a >= 0 && a < (int)d_.size() ? d_[a] : 0; } void write(int a, uint8_t v) { if (a >= 0 && a < (int)d_.size()) d_[a] = v; } void update(int a, uint8_t v) { write(a, v); } bool commit() { Preferences p; p.begin("eeprom"); p.putBytes("eeprom", d_.data(), d_.size()); return true; } void end() { commit(); } size_t length() { return d_.size(); }
+  template <class T> T &get(int a, T &t) { if (a >= 0 && a + sizeof(T) <= d_.size()) memcpy(&t, &d_[a], sizeof(T)); return t; } template <class T> const T &put(int a, const T &t) { if (a >= 0 && a + sizeof(T) <= d_.size()) memcpy(&d_[a], &t, sizeof(T)); return t; } };
+extern EEPROMClass EEPROM;

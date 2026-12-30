@@ -1,0 +1,89 @@
+{
+  "kit/organic-body.glb": {
+    "meshes": 6,
+    "faces": 21072
+  },
+  "kit/organic-lid.stl": {
+    "volume_mm3": 3310126.475599403,
+    "faces": 3430
+  },
+  "kit/organic-body.stl": {
+    "volume_mm3": 2333820.674847119,
+    "faces": 21072
+  },
+  "kit/organic-lid.glb": {
+    "meshes": 4,
+    "faces": 3430
+  },
+  "kit/REFERENCE-only.glb": {
+    "meshes": 23,
+    "faces": 33784
+  },
+  "kit/REFERENCE-gasket/gasket-1.step": {
+    "volume_mm3": 52.77875658030919
+  },
+  "kit/REFERENCE-gasket/gasket-2.stl": {
+    "volume_mm3": 52.7471289747916,
+    "faces": 840
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-free.stl": {
+    "volume_mm3": 2250.000229670841,
+    "faces": 32
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-proxy.step": {
+    "volume_mm3": 2249.999999998837
+  },
+  "kit/REFERENCE-gasket/gasket-1.stl": {
+    "volume_mm3": 52.747133533606814,
+    "faces": 840
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-proxy.stl": {
+    "volume_mm3": 2250.0001541957026,
+    "faces": 32
+  },
+  "kit/REFERENCE-gasket/gasket-2.step": {
+    "volume_mm3": 52.77875658030919
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-free.step": {
+    "volume_mm3": 2249.999999998936
+  },
+  "kit/parts/port-2.step": {
+    "volume_mm3": 958.3428389775867
+  },
+  "kit/parts/cartridge-body.step": {
+    "volume_mm3": 53436.673153975906
+  },
+  "kit/parts/cartridge-panel.step": {
+    "volume_mm3": 1507.999999999592
+  },
+  "kit/parts/port-1.step": {
+    "volume_mm3": 958.3428389775868
+  },
+  "kit/parts/port-1.stl": {
+    "volume_mm3": 957.7711371968245,
+    "faces": 2520
+  },
+  "kit/parts/cartridge-body.stl": {
+    "volume_mm3": 53431.5477543417,
+    "faces": 8460
+  },
+  "kit/parts/cartridge-panel.stl": {
+    "volume_mm3": 1507.9999936863096,
+    "faces": 12
+  },
+  "kit/parts/cartridge-lid.stl": {
+    "volume_mm3": 12968.33052082945,
+    "faces": 4320
+  },
+  "kit/parts/cartridge-lid.step": {
+    "volume_mm3": 12968.287118174932
+  },
+  "kit/parts/port-2.stl": {
+    "volume_mm3": 957.7711736213747,
+    "faces": 2520
+  },
+  "channel-section.glb": {
+    "meshes": 7,
+    "faces": 11568
+  }
+}

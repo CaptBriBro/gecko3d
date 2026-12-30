@@ -1,0 +1,21 @@
+# Prossime fasi — dopo dev.17.1
+
+Numerazione indicativa, subordinata alle verifiche. La libreria delle giunzioni è generale; formicai sono un caso d'uso.
+
+| Fase | Risultato atteso | Criteri di accettazione |
+|---|---|---|
+| dev.17.2 | Cartuccia-porta universale, tappo cieco, blocco rapido senza attrezzi, applicazione su facce CAD arbitrarie e case ECAD | Montaggio/smontaggio campionato, apertura/chiusura, sedi senza interferenze, ID e rollback, compatibilità legacy, test fisici separati |
+| dev.18 | Attacchi passanti top/bottom in Z e adattatori circolari tubo/torre/box | Posizione X/Y e diametri, aperture coordinate nei pannelli; passaggio geometrico e collisioni |
+| dev.19 | Torre organica tridimensionale, livelli indipendenti, accessi laterali | Validità B-rep, camere e percorsi connessi |
+| dev.20 | Arena esterna modulare (outworld) | Pannelli, sedi e fissaggi, accesso removibile, collegamento ad almeno un box |
+| dev.21 | Ventilazione, idratazione e sensori | Griglie, reti, serbatoi, display e passaggi cavi; validazione fisica separata |
+| dev.22 | Rete persistente XYZ e rotazioni | Riallineamento, controllo cicli e interferenze, rollback, liste geometriche per istanza |
+| dev.23 | Fissaggi e chiusure universali | Guarnizioni, sedi dadi, inserti, svasature e raccordi 3D, integrazione nei case ECAD |
+| v2.20 | Advanced Electronics & PCB | DRC, netlist, routing, PCB, export produzione, SPICE |
+| v2.21 | Print & Manufacturing Studio | Materiali, orientamento, tolleranze, sezionamento, montaggio e provini |
+| v2.22 | Unified AI Designer | Operazioni strutturate, approvazione, provider e isolamento script |
+| v2.23 | GUI completa | Editor CAD/ECAD e manipolazione verificati in browser |
+| v2.24 | Stabilizzazione e qualità | Regressione integrale, API HTTP, persistenza reale, sicurezza, backup e prestazioni |
+| v3.0 | Beta installabile | Solo dopo gate di accettazione, nessun difetto bloccante, test end-to-end |
+
+Gate paralleli critici: installazione riproducibile, build SvelteKit, SQLModel reale, migrazioni DB, sicurezza console Python, autenticazione e isolamento utenti, backup, performance e prove fisiche/anti-fuga. Non esporre pubblicamente il prototipo non protetto; non utilizzare con animali senza validazione fisica.

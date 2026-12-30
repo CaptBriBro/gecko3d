@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "name": "Due moduli con cavo e contenitore",
+    "assets": 0,
+    "unique_blobs": 0,
+    "step_files": 0,
+    "pdf_files": 0,
+    "spatial_plans": 2,
+    "workflows": 1,
+    "measurements": 0,
+    "approvals_to_recheck": 0,
+    "sha256": "be9172141554ca0da6c1f7cf418a2a526eb4dc1a3176bf701946e5b5de0bc0bc"
+  },
+  "source_and_copy_identical_cad": true,
+  "source_and_copy_identical_cables": true,
+  "source_id": "8592ffea-2dd6-4a92-b57a-71235aa27c6b",
+  "copy_id": "f365df0a-473f-48b8-9cd7-e9de75952e60",
+  "fingerprint_changed": true,
+  "restored_stale": false,
+  "moved_stale": false,
+  "restored_cable_end": [
+    56.0,
+    0.0,
+    5.3
+  ],
+  "moved_cable_end": [
+    56.0,
+    18.0,
+    5.3
+  ],
+  "parts": [
+    {
+      "file": "restored-part-1.step",
+      "volume_mm3": 9613.435999999998,
+      "stl_watertight": true,
+      "stl_volume_mm3": 9613.436538777352
+    },
+    {
+      "file": "restored-part-2.step",
+      "volume_mm3": 4004.0,
+      "stl_watertight": true,
+      "stl_volume_mm3": 4004.0
+    },
+    {
+      "file": "moved-part-1.step",
+      "volume_mm3": 11874.439999999999,
+      "stl_watertight": true,
+      "stl_volume_mm3": 11874.440225017664
+    },
+    {
+      "file": "moved-part-2.step",
+      "volume_mm3": 6313.999999999999,
+      "stl_watertight": true,
+      "stl_volume_mm3": 6314.0
+    }
+  ],
+  "notes": "SQLite diretto di prova, non SQLModel. Geometria CAD reale, nessuna prova fisica."
+}

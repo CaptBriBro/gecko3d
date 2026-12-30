@@ -1,0 +1,277 @@
+{
+  "rest": {
+    "joints": [
+      {
+        "node": 1,
+        "parent": null,
+        "position": [
+          0.21184122562408447,
+          -0.004482865333557129,
+          0.9560722708702087
+        ],
+        "angle": 0.0
+      },
+      {
+        "node": 3,
+        "parent": 1,
+        "position": [
+          0.217315673828125,
+          0.21690097451210022,
+          0.45675966143608093
+        ],
+        "angle": 0.0
+      },
+      {
+        "node": 5,
+        "parent": 3,
+        "position": [
+          -0.1561569795012474,
+          0.22223982214927673,
+          0.022228091955184937
+        ],
+        "angle": 0.0
+      },
+      {
+        "node": 4,
+        "parent": 5,
+        "position": [
+          -0.1904919072985649,
+          -0.2489714566618204,
+          0.0
+        ],
+        "angle": 0.0
+      },
+      {
+        "node": 2,
+        "parent": 3,
+        "position": [
+          0.16636407375335693,
+          0.24159210920333862,
+          -0.524804100394249
+        ],
+        "angle": 0.0
+      }
+    ],
+    "parts": 5,
+    "note": "Cinematica rigida, nessun peso di skin n\u00e9 verifica collisioni. Coordinate di scena in unit\u00e0 GLB."
+  },
+  "pose": {
+    "joints": [
+      {
+        "node": 1,
+        "parent": null,
+        "position": [
+          0.21184122562408447,
+          -0.004482865333557129,
+          0.9560722708702087
+        ],
+        "angle": 0.0
+      },
+      {
+        "node": 3,
+        "parent": 1,
+        "position": [
+          0.217315673828125,
+          0.21690097451210022,
+          0.45675966143608093
+        ],
+        "angle": 32.0
+      },
+      {
+        "node": 5,
+        "parent": 3,
+        "position": [
+          -0.3296737483797543,
+          0.22223982214927673,
+          0.2861663448814672
+        ],
+        "angle": -38.0
+      },
+      {
+        "node": 4,
+        "parent": 5,
+        "position": [
+          -0.21434037887219431,
+          -0.16276471266144665,
+          0.5355310710774868
+        ],
+        "angle": 30.0
+      },
+      {
+        "node": 2,
+        "parent": 3,
+        "position": [
+          -0.3460432800785108,
+          0.24159210920333862,
+          -0.34865338361714426
+        ],
+        "angle": -25.0
+      }
+    ],
+    "parts": 5,
+    "note": "Cinematica rigida, nessun peso di skin n\u00e9 verifica collisioni. Coordinate di scena in unit\u00e0 GLB."
+  },
+  "inspection": {
+    "bones": [
+      {
+        "node": 0,
+        "parent": null,
+        "name": "Joint_001",
+        "position": [
+          0.21184122562408447,
+          -0.004482865333557129,
+          0.9560722708702087
+        ]
+      },
+      {
+        "node": 2,
+        "parent": 0,
+        "name": "Joint_003",
+        "position": [
+          0.217315673828125,
+          0.21690097451210022,
+          0.45675966143608093
+        ]
+      },
+      {
+        "node": 4,
+        "parent": 2,
+        "name": "Joint_005",
+        "position": [
+          -0.3296737483797543,
+          0.22223982214927673,
+          0.2861663448814672
+        ]
+      },
+      {
+        "node": 6,
+        "parent": 4,
+        "name": "Joint_004",
+        "position": [
+          -0.21434037887219431,
+          -0.16276471266144665,
+          0.5355310710774868
+        ]
+      },
+      {
+        "node": 8,
+        "parent": 2,
+        "name": "Joint_002",
+        "position": [
+          -0.3460432800785108,
+          0.24159210920333862,
+          -0.34865338361714426
+        ]
+      }
+    ],
+    "skins": 0,
+    "animations": 0,
+    "recipe": {
+      "source_sha256": "7e5425f4c07b02d66d56ba4e6f2e8845070a725d9eac714bb249be194a6eb7db",
+      "joints": [
+        {
+          "node": 1,
+          "parent": null,
+          "pivot": [
+            0.21184122562408447,
+            -0.004482865333557129,
+            0.9560722708702087
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "minimum": -90.0,
+          "maximum": 90.0,
+          "angle": 0.0
+        },
+        {
+          "node": 3,
+          "parent": 1,
+          "pivot": [
+            0.217315673828125,
+            0.21690097451210022,
+            0.45675966143608093
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "minimum": -90.0,
+          "maximum": 90.0,
+          "angle": 32.0
+        },
+        {
+          "node": 5,
+          "parent": 3,
+          "pivot": [
+            -0.1561569795012474,
+            0.22223982214927673,
+            0.022228091955184937
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "minimum": -90.0,
+          "maximum": 90.0,
+          "angle": -38.0
+        },
+        {
+          "node": 4,
+          "parent": 5,
+          "pivot": [
+            -0.1904919072985649,
+            -0.2489714566618204,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "minimum": -90.0,
+          "maximum": 90.0,
+          "angle": 30.0
+        },
+        {
+          "node": 2,
+          "parent": 3,
+          "pivot": [
+            0.16636407375335693,
+            0.24159210920333862,
+            -0.524804100394249
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "minimum": -90.0,
+          "maximum": 90.0,
+          "angle": -25.0
+        }
+      ]
+    },
+    "note": "Ispezione posa di riferimento; nessuna modifica a skin o animazioni importate."
+  },
+  "checks": {
+    "rest": {
+      "faces": 5640,
+      "mesh_nodes": 5,
+      "textured_meshes": 5,
+      "original_buffer_equal": true,
+      "material_equal": true
+    },
+    "pose": {
+      "faces": 5640,
+      "mesh_nodes": 5,
+      "textured_meshes": 5,
+      "original_buffer_equal": true,
+      "material_equal": true
+    }
+  }
+}

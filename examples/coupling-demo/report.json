@@ -1,0 +1,30 @@
+{
+  "peg": {
+    "intersection_mm3": 0.0,
+    "solids": 2
+  },
+  "tongue": {
+    "intersection_mm3": 0.0,
+    "solids": 2
+  },
+  "trapezoid": {
+    "intersection_mm3": 0.0,
+    "solids": 2
+  },
+  "magnet": {
+    "intersection_mm3": 0.0,
+    "solids": 2
+  },
+  "screw": {
+    "intersection_mm3": 0.0,
+    "solids": 2
+  },
+  "portal": {
+    "intersection_mm3": 0.0,
+    "solids": 2,
+    "opening_mm": [
+      16,
+      12
+    ]
+  }
+}

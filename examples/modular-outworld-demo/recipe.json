@@ -1,0 +1,60 @@
+{
+  "arena": {
+    "kind": "modular_outworld",
+    "width": 120,
+    "length": 100,
+    "height": 80,
+    "side_ports": [
+      {
+        "side": "bottom",
+        "offset": 0,
+        "z": 12,
+        "diameter": 10
+      }
+    ],
+    "side_rails": [
+      {
+        "side": "right",
+        "role": "male",
+        "width": 10,
+        "depth": 4,
+        "flare": 2,
+        "height": 12,
+        "z": 3
+      }
+    ],
+    "vertical_ports": [
+      {
+        "face": "lower",
+        "diameter": 16
+      }
+    ]
+  },
+  "nest": {
+    "kind": "modular_nest",
+    "width": 100,
+    "length": 80,
+    "height": 30,
+    "wall": 4,
+    "floor": 3,
+    "lid": 3,
+    "chambers": 1,
+    "left_enabled": false,
+    "right_enabled": false,
+    "layout": "assembly",
+    "vertical_ports": [
+      {
+        "face": "upper",
+        "diameter": 14
+      }
+    ]
+  },
+  "adapter": {
+    "lower_diameter": 14,
+    "upper_diameter": 16,
+    "bore": 9,
+    "lower_insert": 2,
+    "upper_insert": 2,
+    "bridge_height": 5
+  }
+}

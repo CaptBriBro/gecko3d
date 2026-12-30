@@ -1,0 +1,16 @@
+# Workflow Graph Editor — v2.23-dev.1
+
+Nel workbench Unified AI, sotto i controlli checkpoint e le evidenze, è disponibile un editor a nodi. Usa lo stesso piano JSON e lo stesso backend della dev.4, senza un secondo formato persistente.
+
+## Uso
+1. Aprire Unified AI; caricare un checkpoint, un piano AI o l'esempio manuale. Un nuovo workflow può anche essere iniziato da un nodo vuoto. Selezionare il progetto e l'asset radice, se richiesto.
+2. Il grafo mostra la radice e fino a otto nodi in ordine topologico. I collegamenti azzurri passano lo snapshot progetto; quelli verdi la mesh; quelli gialli tratteggiati esprimono soltanto ordine (`after`). Selezionare un nodo per vedere proprietà e ricetta.
+3. Modificare titolo, ID, ingressi, dipendenze di ordine e ricetta JSON; confermare esplicitamente le modifiche testuali. I selettori propongono soltanto nodi precedenti con output compatibile. La rinomina aggiorna tutti i riferimenti; il riordino è limitato a uno scambio adiacente valido. Rimuovere prima i collegamenti di un nodo referenziato. È possibile aggiungere uno dei dodici tipi di lavorazione; la ricetta iniziale è uno scheletro da completare.
+4. Ogni modifica riuscita aggiorna il piano JSON e azzera approvazioni, anteprime e ricevuta evidenze, usando `invalidate()` nel pannello esistente. Nessun aggiornamento automatico del checkpoint salvato: usare Salva nuovo oppure Aggiorna checkpoint. Le approvazioni sono associate all'intero piano, non ai singoli rami.
+5. Calcolare la revisione backend, ispezionare rapporti e anteprima, approvare nodo per nodo e salvare o esportare. Gli stati sul grafo riflettono soltanto una revisione corrente. Un piano con domande non è eseguibile; un JSON non valido resta disponibile per correzione manuale. Non vengono fatte chiamate remote dal grafo.
+
+## Implementazione
+`frontend/src/lib/workflow/graph.ts`: funzioni pure parseGraph, graphErrors, inputChoices, editGraph, graphEdges e descendants. Controlli strutturali client e operazioni immutabili. La validazione Pydantic resta autorevole per parametri, schema completo, stato del progetto, geometria e approvazioni; il grafo non certifica la validità della ricetta. `WorkflowGraphEditor.svelte` integra canvas SVG, pulsanti dei nodi e ispettore responsive. Nessuna libreria aggiuntiva. Non sono ancora previsti drag-and-drop, zoom/pan, editing a porte grafiche o campi parametrici tipizzati per ogni azione. Non avviene invalidazione selettiva dei rami.
+
+## Verifica
+`cd frontend && npm run test:workflow`: 16 test Node del motore TypeScript; 9 test backend preesistenti di schema DAG rieseguiti. Demo in `examples/workflow-graph-demo`: rinomina di un nodo del piano esistente con aggiornamento dei riferimenti, due piani validati da Pydantic, rapporto con archi e discendenti. Non rigenera la geometria. TypeScript mirato riuscito. Build SvelteKit non eseguita con successo per assenza di Vite; UI non collaudata nel browser. Nessun deployment live eseguito. Per installazione locale usare i comandi e prerequisiti del README originale; per il collaudo eseguire npm install, npm run test:workflow, npm run check e npm run build. La pipeline CI è stata estesa per includere i test del grafo, non è stata eseguita remotamente.

@@ -1,0 +1,61 @@
+--- focused ---
+..............                                                           [100%]
+14 passed in 19.95s
+
+--- reg ---
+.............................................................            [100%]
+61 passed in 26.16s
+
+--- tests ---
+.................................
+--- ts ---
+
+--- svelte ---
+
+> forma-maker-studio@2.19.0-dev.6 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found
+
+--- demo ---
+{
+  "offset_mm": [
+    110.25,
+    5.0,
+    0
+  ],
+  "parts": {
+    "A-body": {
+      "volume_mm3": 50849.77860738238,
+      "step_volume_mm3": 50849.77860738241
+    },
+    "A-lid": {
+      "volume_mm3": 15741.325228068103,
+      "step_volume_mm3": 15741.325228068103
+    },
+    "A-gate_left": {
+      "volume_mm3": 728.9999999999989,
+      "step_volume_mm3": 728.9999999999987
+    },
+    "A-gate_right": {
+      "volume_mm3": 728.9999999999989,
+      "step_volume_mm3": 729.0000000000016
+    },
+    "B-body": {
+      "volume_mm3": 54834.105007382466,
+      "step_volume_mm3": 54834.105007382495
+    },
+    "B-lid": {
+      "volume_mm3": 18941.325228068104,
+      "step_volume_mm3": 18941.3252280681
+    },
+    "B-gate_left": {
+      "volume_mm3": 729.0000000000045,
+      "step_volume_mm3": 729.0000000000047
+    },
+    "B-gate_right": {
+      "volume_mm3": 729.0000000000047,
+      "step_volume_mm3": 729.0000000000047
+    }
+  }
+}

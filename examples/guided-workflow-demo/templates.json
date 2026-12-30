@@ -1,0 +1,111 @@
+{
+  "shell": {
+    "instruction": "Esempio: guscio con parete 3 mm, risoluzione 1 mm, analisi e preparazione stampa. Verificare scala, quote e piatto.",
+    "plan": {
+      "message": "Guscio, controllo e stampa",
+      "steps": [
+        {
+          "id": "shell",
+          "title": "Svuota il modello",
+          "asset_from": "root",
+          "action": {
+            "kind": "shell",
+            "options": {
+              "wall_mm": 3,
+              "pitch_mm": 1
+            }
+          }
+        },
+        {
+          "id": "analysis",
+          "title": "Controlla il guscio",
+          "asset_from": "shell",
+          "action": {
+            "kind": "manufacturing_analysis",
+            "options": {
+              "voxel_mm": 1,
+              "minimum_thickness_mm": 3
+            }
+          }
+        },
+        {
+          "id": "print",
+          "title": "Prepara il file di stampa",
+          "asset_from": "shell",
+          "after": [
+            "analysis"
+          ],
+          "action": {
+            "kind": "print_job",
+            "options": {
+              "bed_mm": [
+                220,
+                220,
+                250
+              ],
+              "build_axis": "+z"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "tube": {
+    "instruction": "Esempio di tubo curvo: diametro interno 4 mm, parete 2 mm, raggio 10 mm. Verificare quote.",
+    "plan": {
+      "message": "Tubazione curva",
+      "steps": [
+        {
+          "id": "tube",
+          "title": "Crea il tubo",
+          "action": {
+            "kind": "bent_tube",
+            "options": {
+              "points_mm": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  30,
+                  0,
+                  0
+                ],
+                [
+                  30,
+                  30,
+                  0
+                ]
+              ],
+              "inner_diameter_mm": 4,
+              "wall_mm": 2,
+              "bend_radius_mm": 10,
+              "separation_mm": 2
+            }
+          }
+        }
+      ]
+    }
+  },
+  "analysis": {
+    "instruction": "Esempio: controllo spessori e supporti, risoluzione 1 mm e spessore richiesto 3 mm. Adattare al processo.",
+    "plan": {
+      "message": "Controllo di producibilità",
+      "steps": [
+        {
+          "id": "analysis",
+          "title": "Controlla il modello",
+          "asset_from": "root",
+          "action": {
+            "kind": "manufacturing_analysis",
+            "options": {
+              "voxel_mm": 1,
+              "minimum_thickness_mm": 3
+            }
+          }
+        }
+      ]
+    }
+  }
+}

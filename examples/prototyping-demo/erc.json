@@ -1,0 +1,30 @@
+{
+  "issues": [
+    {
+      "code": "UNVERIFIED_COMPONENT",
+      "message": "PS1: specifiche non confermate.",
+      "severity": "warning",
+      "net_id": null,
+      "pins": []
+    },
+    {
+      "code": "UNVERIFIED_COMPONENT",
+      "message": "R1: specifiche non confermate.",
+      "severity": "warning",
+      "net_id": null,
+      "pins": []
+    },
+    {
+      "code": "UNVERIFIED_COMPONENT",
+      "message": "D1: specifiche non confermate.",
+      "severity": "warning",
+      "net_id": null,
+      "pins": []
+    }
+  ],
+  "net_count": 3,
+  "pin_count": 6,
+  "error_count": 0,
+  "warning_count": 3,
+  "note": "ERC nominale, non simulazione: nessun modello di corrente, limiti assoluti o comportamento dinamico."
+}

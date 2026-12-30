@@ -1,0 +1,692 @@
+{
+  "id": "524cbd46-7f5f-41f8-a471-21d49933bb6b",
+  "name": "Accessori universali",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "fe7521b0-6c09-5b06-8c51-dcea9744c23c",
+      "name": "vent_grille / Griglia con sede rete",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -60.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 50.0,
+          "length": 30.0
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "fe89de15-455c-50e7-97b0-348211106c84",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -13.222222222222221,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "b8da0c14-c313-5af5-8083-6cfe2c3e9c3b",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -9.444444444444443,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "29b51eea-9510-5634-aa46-555a993b8888",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -5.666666666666666,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "38a5248b-74ed-5a5a-a0b5-3e61c3e59a53",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": -1.8888888888888893,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "42e55ee9-e7ac-52c8-ad8d-a545520166e5",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 1.8888888888888893,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "a22f6581-c89c-592c-bfc4-ca4923dde22f",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 5.666666666666668,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "82720fe8-d8a0-529b-83e6-2b8216a4a7c5",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 9.444444444444443,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "d7bd7c8b-e7a1-59e9-bce8-c15a51cb95c7",
+            "enabled": true,
+            "label": "Feritoia",
+            "kind": "box_cut",
+            "x": 13.222222222222221,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.0,
+            "length": 12.0,
+            "height": 4.04
+          },
+          {
+            "id": "c501062a-76eb-5a9e-b029-f05e1f751e69",
+            "enabled": true,
+            "label": "Sede rete",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "width": 35.0,
+            "length": 15.0,
+            "height": 1.02
+          },
+          {
+            "id": "69515e46-3ce9-5552-86fb-ab924cf3517f",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "04ee40ce-c7f6-59fe-b1bf-2964b3fa4d41",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "d00a3015-3978-5362-af56-5dfc37623c6e",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": -10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "72d0c1d1-bcf0-5ac9-b523-78921a12ac11",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 20.5,
+            "y": 10.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          }
+        ]
+      },
+      "mechanical_role": "vent_grille",
+      "assembly_pose": {
+        "position": [
+          -60.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "219bc80c-e106-5239-ba0b-7f6f53a00924"
+    },
+    {
+      "id": "f9d796a2-67ae-5287-b9ac-5b9827e5a4eb",
+      "name": "test_tube_holder / Portaprovetta verticale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 39.5,
+          "length": 39.5
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "d1803d40-0bd4-589c-857b-f503763f7d40",
+            "enabled": true,
+            "label": "Collare portaprovetta",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.98,
+            "diameter": 21.5,
+            "height": 20.02
+          },
+          {
+            "id": "d50a32f6-46b8-51a7-92cb-48dd6e16fa48",
+            "enabled": true,
+            "label": "Sede provetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "diameter": 16.5,
+            "height": 20.02
+          },
+          {
+            "id": "73920a1a-3c64-5550-aa6b-9858fab119fc",
+            "enabled": true,
+            "label": "Uscita inferiore",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 8.0,
+            "height": 4.04
+          },
+          {
+            "id": "2dbe459f-bc2a-588b-a46f-7d91aec5a471",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -15.25,
+            "y": -15.25,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "a9df0fd9-714d-5111-8726-37fff7b1034e",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -15.25,
+            "y": 15.25,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "43d4e08e-7333-5276-80ab-d01f0b68049c",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 15.25,
+            "y": -15.25,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "3d7658b5-554d-5c3e-9f8f-a3bc1efd04cb",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 15.25,
+            "y": 15.25,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          }
+        ]
+      },
+      "mechanical_role": "test_tube_holder",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "382883fb-04e2-5eb5-b73c-8de4d5ca1dba"
+    },
+    {
+      "id": "7fc71506-c34c-57bf-8737-9bfe9f8dd209",
+      "name": "sensor_bezel / Cornice sensore/display",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 59.5,
+          "length": 40.5
+        },
+        "height": 6.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "ce28daf6-65d3-54f7-bde1-dda5f7ec7b90",
+            "enabled": true,
+            "label": "Finestra display",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 36.0,
+            "length": 18.0,
+            "height": 6.04
+          },
+          {
+            "id": "a7198032-1068-5fe5-8f46-5179746c3173",
+            "enabled": true,
+            "label": "Sede posteriore sensore",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 45.5,
+            "length": 26.5,
+            "height": 3.02
+          },
+          {
+            "id": "8266456f-06ef-5942-aa32-a9984cf80ce0",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.25,
+            "y": -16.75,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 6.04
+          },
+          {
+            "id": "8254c2ad-2727-5680-9b97-bc21cf73e7ba",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.25,
+            "y": 16.75,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 6.04
+          },
+          {
+            "id": "69f856e9-e824-55e0-893a-6787c0ddc484",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.25,
+            "y": -16.75,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 6.04
+          },
+          {
+            "id": "de9dd342-163c-590c-9c69-dbdd90f77dfd",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.25,
+            "y": 16.75,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 6.04
+          }
+        ]
+      },
+      "mechanical_role": "sensor_bezel",
+      "assembly_pose": {
+        "position": [
+          60.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "a0debdfe-5c1a-5935-875d-ed0084cc501a"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "7c50b4fc-929d-57a9-b33b-4bfdb4f34b40",
+      "name": "Vent_grille",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "vent_grille",
+        "width": 50.0,
+        "length": 30.0,
+        "thickness": 4.0,
+        "rim": 9.0,
+        "slot_count": 8,
+        "slot_width": 2.0,
+        "mesh_depth": 1.0,
+        "mesh_overlap": 1.5,
+        "mount_diameter": 3.2
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "5837aa69-94a1-5218-b5f8-661f36c184c3",
+      "name": "Test_tube_holder",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "test_tube_holder",
+        "tube_diameter": 16.0,
+        "clearance": 0.25,
+        "wall": 2.5,
+        "height": 24.0,
+        "base_thickness": 4.0,
+        "flange_margin": 9.0,
+        "outlet_diameter": 8.0,
+        "mount_diameter": 3.2
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "13ecbf86-c5aa-5dcc-b1ca-ef4291ae6304",
+      "name": "Sensor_bezel",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "sensor_bezel",
+        "device_width": 45.0,
+        "device_length": 26.0,
+        "window_width": 36.0,
+        "window_length": 18.0,
+        "thickness": 6.0,
+        "seat_depth": 3.0,
+        "clearance": 0.25,
+        "rim": 7.0,
+        "mount_diameter": 3.2
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "219bc80c-e106-5239-ba0b-7f6f53a00924",
+      "template_id": "7c50b4fc-929d-57a9-b33b-4bfdb4f34b40",
+      "name": "vent_grille",
+      "values": {
+        "width": 50.0,
+        "length": 30.0,
+        "thickness": 4.0,
+        "rim": 9.0,
+        "slot_count": 8,
+        "slot_width": 2.0,
+        "mesh_depth": 1.0,
+        "mesh_overlap": 1.5,
+        "mount_diameter": 3.2
+      },
+      "location": [
+        -60.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "fe7521b0-6c09-5b06-8c51-dcea9744c23c"
+      ],
+      "fingerprint": "891e980d23f387d0005e8c42b32e7f6f89adfd9ebe69544304df6da4adad1adc",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "382883fb-04e2-5eb5-b73c-8de4d5ca1dba",
+      "template_id": "5837aa69-94a1-5218-b5f8-661f36c184c3",
+      "name": "test_tube_holder",
+      "values": {
+        "tube_diameter": 16.0,
+        "clearance": 0.25,
+        "wall": 2.5,
+        "height": 24.0,
+        "base_thickness": 4.0,
+        "flange_margin": 9.0,
+        "outlet_diameter": 8.0,
+        "mount_diameter": 3.2
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "f9d796a2-67ae-5287-b9ac-5b9827e5a4eb"
+      ],
+      "fingerprint": "2d3ef1c8d46ed8a7cfc4104816ad314f15c0f17bfa705ce663e9a5d43754138d",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "a0debdfe-5c1a-5935-875d-ed0084cc501a",
+      "template_id": "13ecbf86-c5aa-5dcc-b1ca-ef4291ae6304",
+      "name": "sensor_bezel",
+      "values": {
+        "device_width": 45.0,
+        "device_length": 26.0,
+        "window_width": 36.0,
+        "window_length": 18.0,
+        "thickness": 6.0,
+        "seat_depth": 3.0,
+        "clearance": 0.25,
+        "rim": 7.0,
+        "mount_diameter": 3.2
+      },
+      "location": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "7fc71506-c34c-57bf-8737-9bfe9f8dd209"
+      ],
+      "fingerprint": "ca49d49bc21830c85f0214866a565292021d01aea589b4f8bffeaef172e6f0a6",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

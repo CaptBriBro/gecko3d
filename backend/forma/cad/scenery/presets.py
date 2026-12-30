@@ -1,0 +1,62 @@
+"""Ready scenes: only what differs from the defaults of ``domain.scenery``."""
+PRESETS = [
+    dict(id='gentle', label='Collina dolce', hint='Prato, un sentiero e qualche albero',
+         command=dict(element='hill', hill=dict(width=200, depth=170, height=42, steepness=.2, path=dict(enabled=True, width=11, start=290, sweep=170)),
+                      grove=dict(count=9, height=30, distance=20))),
+    dict(id='hill_cave', label='Collina con grotta', hint='Ingresso di roccia e camera interna',
+         command=dict(element='hill', hill=dict(width=210, depth=190, height=64, steepness=.45, seed=4),
+                      cave=dict(enabled=True, width=32, height=32, depth=95, chamber=56, wall=5, stalagmites=4), grove=dict(count=5, height=30, distance=20))),
+    dict(id='train_tunnel', label='Galleria per il treno', hint='Il trenino ci passa sotto, sul suo binario',
+         command=dict(element='hill', hill=dict(width=210, depth=150, height=110, steepness=.7, surface='rock', roughness=.6, irregularity=.35, seed=3),
+                      cave=dict(enabled=True, through=True, fits_for='train', floor=0, wall=5))),
+    dict(id='wood', label='Boschetto', hint='Tanti alberi su una collinetta bassa',
+         command=dict(element='hill', hill=dict(width=190, depth=160, height=18, steepness=.5, peaks=2, roughness=.3, edge=5),
+                      grove=dict(count=16, height=42, variation=.35, distance=20, kinds=['broadleaf', 'conifer', 'bush']))),
+    dict(id='hide', label='Tana per terrario', hint='Liscia dentro, con il tetto che si toglie per pulire',
+         command=dict(element='cave', hill=dict(surface='rock', roughness=.45, irregularity=.4, seed=7),
+                      cave=dict(enabled=True, width=60, height=45, depth=100, chamber=86, smooth=True, lid=True, wall=8, floor=3))),
+    dict(id='castle_hill', label='Collina del castello', hint='Cima piana per il castello e strada che sale',
+         command=dict(element='hill', hill=dict(width=300, depth=280, height=55, steepness=.3, surface='rock', roughness=.5, top=150, top_shape='rect', hollow=True, seed=2,
+                                                path=dict(enabled=True, width=18, start=300, sweep=230)))),
+    dict(id='terraced', label='Colline a terrazze', hint='Gradoni come risaie o vigneti',
+         command=dict(element='hill', hill=dict(width=200, depth=170, height=48, surface='terraces', terrace_height=6, peaks=2, steepness=.15, roughness=.4, seed=5))),
+    dict(id='rock_cave', label='Grotta di roccia', hint='Pezzo a sé, con stalagmiti',
+         command=dict(element='cave', hill=dict(surface='rock', roughness=.7, seed=9), cave=dict(enabled=True, width=44, height=42, depth=80, stalagmites=6))),
+    dict(id='village', label='Villaggio', hint='Piazza con fontana, panchine, lampioni e alberi',
+         command=dict(element='village', village=dict(roads=0), fountain=dict(style='tiered', sides=8, water=True), tree=dict(height=58, kind='broadleaf'))),
+    dict(id='crossroads', label='Piazza con le strade', hint='Quattro strade che arrivano alla fontana',
+         command=dict(element='village', village=dict(roads=4, pattern='herringbone', trees=4, seed=3), fountain=dict(style='round', water=True), tree=dict(height=50, kind='cypress'))),
+    dict(id='small_square', label='Piazzetta tonda', hint='Un albero, due panchine e due lampioni',
+         command=dict(element='village', village=dict(plaza='round', pattern='fan', fountain=False, benches=2, lamps=2, trees=1), bench=dict(style='backless'), tree=dict(height=62))),
+    # trees: the first is what the panel opens with
+    dict(id='tree_crown', label='Con la chioma', hint='Tronco e una chioma grande, i due pezzi classici', command=dict(element='tree')),
+    dict(id='oak', label='Quercia', hint='Tronco grosso, radici e tanti ciuffi',
+         command=dict(element='tree', tree=dict(leaves='tufts', custom=True, height=80, crown=95, trunk=11, density=.7, tuft_flat=.35, seed=5,
+                                                wood=dict(clear=.2, taper=.25, bend=.15, twist=.4, roots=.8, levels=2, forks=4, angle=60, length=.75, thin=.74, wild=.45)))),
+    dict(id='umbrella', label='Acacia a ombrello', hint='Rami larghi e nuvole piatte in cima',
+         command=dict(element='tree', tree=dict(leaves='tufts', custom=True, height=80, crown=100, trunk=7, tuft_flat=1, seed=3,
+                                                wood=dict(clear=.35, taper=.3, bend=.25, twist=.1, roots=.3, levels=2, forks=4, angle=60, length=.6, thin=.75, wild=.2)))),
+    dict(id='sea_pine', label='Pino marittimo', hint='Tronco alto e piegato dal vento',
+         command=dict(element='tree', tree=dict(kind='conifer', leaves='tufts', custom=True, height=95, crown=80, trunk=8, density=.8, tuft_flat=.8, seed=4,
+                                                wood=dict(clear=.5, taper=.35, bend=.35, roots=.4, levels=1, forks=5, angle=55, thin=.7, wild=.3)))),
+    dict(id='bonsai', label='Contorto', hint='Tronco che gira su sé stesso, come un bonsai',
+         command=dict(element='tree', tree=dict(leaves='tufts', custom=True, height=60, crown=75, trunk=11, density=.5, tuft_flat=.9, seed=8,
+                                                wood=dict(clear=.35, taper=.45, bend=.9, twist=1, roots=1, levels=2, forks=2, angle=55, length=.8, thin=.72, wild=.7)))),
+    dict(id='winter', label='D’inverno', hint='Solo tronco e rami, quattro divisioni',
+         command=dict(element='tree', tree=dict(kind='bare', custom=True, height=85, crown=80, trunk=9, seed=3,
+                                                wood=dict(clear=.24, taper=.3, twist=.3, roots=.7, levels=4, forks=3, angle=46, length=.72)))),
+    dict(id='dead', label='Tronco secco', hint='Pochi monconi, per scene tristi o paludi',
+         command=dict(element='tree', tree=dict(kind='bare', custom=True, height=70, crown=45, trunk=12, seed=6,
+                                                wood=dict(clear=.55, taper=.35, bend=.3, twist=.9, roots=1, levels=1, forks=3, angle=40, length=.5, thin=.5, wild=.9)))),
+    dict(id='brothers', label='Sei alberi diversi', hint='Dallo stesso disegno, ognuno un po’ diverso',
+         command=dict(element='tree', tree=dict(leaves='tufts', height=60, copies=6, variation=.6, seed=2))),
+]
+TREE_HINTS = {
+    'broadleaf': 'Chioma tonda, da parco o da bosco', 'conifer': 'Abete a palchi, si stampa senza supporti', 'cypress': 'Alto e stretto',
+    'palm': 'Foglie ricadenti: la chioma si stampa capovolta', 'bare': 'Solo tronco e rami, in un pezzo', 'bush': 'Basso, si appoggia a terra',
+}
+PATTERNS = {'cobble': 'Ciottoli', 'slabs': 'Lastre quadrate', 'herringbone': 'Mattoni a spina di pesce', 'flagstone': 'Pietre irregolari', 'fan': 'Ventagli', 'rings': 'Cerchi'}
+SHAPES = {'square': 'Rettangolo', 'round': 'Tondo', 'road': 'Strada dritta', 'curve': 'Curva', 'cross': 'Incrocio', 'tee': 'Incrocio a T'}
+BENCHES = {'slats': 'Doghe con schienale', 'backless': 'Senza schienale', 'stone': 'Di pietra'}
+LAMPS = {'single': 'Una lanterna', 'double': 'Due bracci', 'wall': 'Da muro'}
+FOUNTAINS = {'round': 'Vasca con colonna', 'tiered': 'A piani', 'wall': 'Da muro'}

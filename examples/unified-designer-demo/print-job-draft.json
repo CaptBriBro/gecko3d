@@ -1,0 +1,20 @@
+{
+  "message": "Orienta il derivato su -X, piatto 220 x 220 x 250 mm, margine 5 mm, ugello .4, strato .2, PETG.",
+  "questions": [],
+  "warnings": [],
+  "action": {
+    "kind": "print_job",
+    "options": {
+      "build_axis": "-x",
+      "bed_mm": [
+        220.0,
+        220.0,
+        250.0
+      ],
+      "edge_margin_mm": 5.0,
+      "nozzle_mm": 0.4,
+      "layer_mm": 0.2,
+      "material": "PETG"
+    }
+  }
+}

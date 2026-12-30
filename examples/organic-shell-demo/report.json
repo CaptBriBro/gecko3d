@@ -1,0 +1,152 @@
+{
+  "uniform": {
+    "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+    "options": {
+      "wall_mm": 3.0,
+      "pitch_mm": 0.6,
+      "reinforcements": []
+    },
+    "mm_per_unit": 20,
+    "grid": [
+      78,
+      81,
+      115
+    ],
+    "samples": 92652,
+    "outer_faces": 5640,
+    "inner_faces": 24552,
+    "outer_volume_mm3": 37440.865533683056,
+    "material_volume_mm3": 26191.86597866893,
+    "cavity_volume_mm3": 11248.999555014127,
+    "sampled_vertex_min_mm": 5.417919344446375,
+    "conditional_clearance_lower_mm": 3.7925282042584234,
+    "topology": {
+      "faces": 30192,
+      "vertices": 15100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.2739832473336166
+    },
+    "closed_cavity": true,
+    "winding_samples": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0000000000000002,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "note": "Cavit\u00e0 voxel approssimata, superficie esterna GLB invariata. Margine conservativo dipendente dal passo; non garantisce spessore esatto, assenza di autointersezioni, tenuta o stampabilit\u00e0. Tagliare il guscio per accedere alla cavit\u00e0."
+  },
+  "reinforced": {
+    "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+    "options": {
+      "wall_mm": 3.0,
+      "pitch_mm": 0.6,
+      "reinforcements": [
+        {
+          "center_mm": [
+            13.0,
+            0.0,
+            -12.0
+          ],
+          "radius_mm": 12.0,
+          "extra_mm": 3.0
+        }
+      ]
+    },
+    "mm_per_unit": 20,
+    "grid": [
+      78,
+      81,
+      115
+    ],
+    "samples": 92652,
+    "outer_faces": 5640,
+    "inner_faces": 24004,
+    "outer_volume_mm3": 37440.865533683056,
+    "material_volume_mm3": 26589.935965575023,
+    "cavity_volume_mm3": 10850.929568108038,
+    "sampled_vertex_min_mm": 5.417919344446375,
+    "conditional_clearance_lower_mm": 3.7887454338834727,
+    "topology": {
+      "faces": 29644,
+      "vertices": 14826,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.323741995696878
+    },
+    "closed_cavity": true,
+    "winding_samples": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0000000000000002,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "note": "Cavit\u00e0 voxel approssimata, superficie esterna GLB invariata. Margine conservativo dipendente dal passo; non garantisce spessore esatto, assenza di autointersezioni, tenuta o stampabilit\u00e0. Tagliare il guscio per accedere alla cavit\u00e0."
+  },
+  "cut": {
+    "before": {
+      "faces": 29644,
+      "vertices": 14826,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.323741995696878
+    },
+    "positive": {
+      "faces": 10844,
+      "vertices": 5424,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 1.2365244393380386,
+      "cap_faces": 481,
+      "contours": 2,
+      "reimport_stl_volume_mm3": 9892.195361687433
+    },
+    "negative": {
+      "faces": 20724,
+      "vertices": 10364,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 2.0872175568107436,
+      "cap_faces": 481,
+      "contours": 2,
+      "reimport_stl_volume_mm3": 16697.740725902488
+    },
+    "volume_error_local3": 4.51904291765004e-10,
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "offset": 0.031
+  }
+}

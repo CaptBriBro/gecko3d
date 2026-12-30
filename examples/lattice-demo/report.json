@@ -1,0 +1,158 @@
+{
+  "reports": {
+    "gyroid": {
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "options": {
+        "pattern": "gyroid",
+        "period_mm": 12.0,
+        "voxel_mm": 0.75,
+        "skin_mm": 2.5,
+        "threshold_low": 0.35,
+        "threshold_high": 0.35,
+        "gradient_axis": "z",
+        "keepouts": []
+      },
+      "mm_per_unit": 20,
+      "grid": [
+        65,
+        66,
+        93
+      ],
+      "source_volume_mm3": 37440.865533683056,
+      "material_volume_mm3": 30679.51003837169,
+      "removed_mm3": 6761.355495311378,
+      "removed_fraction": 0.18058758522098364,
+      "eligible_voxels": 24834,
+      "removed_voxels": 16303,
+      "voxelization_error_fraction": 0.0003123234069612018,
+      "closed_void_components": 3,
+      "omitted_small_components": 25,
+      "retained_material_voxel_connected": true,
+      "conditional_clearance_lower_mm": 3.9136387241068356,
+      "texture_preserved": true,
+      "bands": [
+        {
+          "eligible_voxels": 6031,
+          "removed_voxels": 3925,
+          "retained_fraction": 0.34919582158845963
+        },
+        {
+          "eligible_voxels": 18616,
+          "removed_voxels": 12271,
+          "retained_fraction": 0.3408358401375161
+        },
+        {
+          "eligible_voxels": 187,
+          "removed_voxels": 107,
+          "retained_fraction": 0.4278074866310161
+        }
+      ],
+      "topology": {
+        "faces": 42268,
+        "vertices": 20966,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 3.834938754796461
+      },
+      "note": "TPMS a foglio, soglia normalizzata non spessore esatto. Vuoti nuovi sigillati, senza drenaggio. Superfici sorgente e UV invariate; topologia voxel e margine campionato condizionati alla validit\u00e0 della sorgente. Nessuna verifica strutturale, tenuta o stampabilit\u00e0; non usare con resina/polvere intrappolabile senza drenaggio verificato."
+    },
+    "schwarz-p": {
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "options": {
+        "pattern": "schwarz_p",
+        "period_mm": 12.0,
+        "voxel_mm": 0.75,
+        "skin_mm": 2.5,
+        "threshold_low": 0.25,
+        "threshold_high": 0.55,
+        "gradient_axis": "z",
+        "keepouts": []
+      },
+      "mm_per_unit": 20,
+      "grid": [
+        65,
+        66,
+        93
+      ],
+      "source_volume_mm3": 37440.865533683056,
+      "material_volume_mm3": 33698.81669508994,
+      "removed_mm3": 3742.048838593126,
+      "removed_fraction": 0.09994557511568887,
+      "eligible_voxels": 24834,
+      "removed_voxels": 9142,
+      "voxelization_error_fraction": 0.0003123234069612018,
+      "closed_void_components": 25,
+      "omitted_small_components": 6,
+      "retained_material_voxel_connected": true,
+      "conditional_clearance_lower_mm": 3.9420470362407753,
+      "texture_preserved": true,
+      "bands": [
+        {
+          "eligible_voxels": 6031,
+          "removed_voxels": 2555,
+          "retained_fraction": 0.5763554966008954
+        },
+        {
+          "eligible_voxels": 18616,
+          "removed_voxels": 6406,
+          "retained_fraction": 0.6558874086807047
+        },
+        {
+          "eligible_voxels": 187,
+          "removed_voxels": 181,
+          "retained_fraction": 0.03208556149732622
+        }
+      ],
+      "topology": {
+        "faces": 27742,
+        "vertices": 13871,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 4.212352086886242
+      },
+      "note": "TPMS a foglio, soglia normalizzata non spessore esatto. Vuoti nuovi sigillati, senza drenaggio. Superfici sorgente e UV invariate; topologia voxel e margine campionato condizionati alla validit\u00e0 della sorgente. Nessuna verifica strutturale, tenuta o stampabilit\u00e0; non usare con resina/polvere intrappolabile senza drenaggio verificato."
+    }
+  },
+  "reimport": {
+    "gyroid.stl": {
+      "faces": 42268,
+      "volume_mm3": 30679.51012986554
+    },
+    "gyroid-section.stl": {
+      "faces": 24854,
+      "volume_mm3": 15707.275118335378
+    },
+    "gyroid.glb": {
+      "meshes": 2,
+      "faces": 42268
+    },
+    "gyroid-section.glb": {
+      "meshes": 3,
+      "faces": 24854
+    },
+    "schwarz-p.stl": {
+      "faces": 27742,
+      "volume_mm3": 33698.816818657484
+    },
+    "schwarz-p-section.stl": {
+      "faces": 16634,
+      "volume_mm3": 17288.27789156719
+    },
+    "schwarz-p.glb": {
+      "meshes": 2,
+      "faces": 27742
+    },
+    "schwarz-p-section.glb": {
+      "meshes": 3,
+      "faces": 16634
+    }
+  }
+}

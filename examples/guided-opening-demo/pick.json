@@ -1,0 +1,21 @@
+{
+  "pick": {
+    "point": [
+      1,
+      1,
+      2
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "x_dir": [
+      1,
+      0,
+      0
+    ]
+  },
+  "mm_per_unit": 20,
+  "simulated": true
+}

@@ -1,0 +1,6 @@
+Build SvelteKit: exit 127
+
+> forma-maker-studio@2.20.0-dev.3 build
+> vite build
+
+sh: 1: vite: not found

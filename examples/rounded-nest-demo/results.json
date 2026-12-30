@@ -1,0 +1,216 @@
+{
+  "settings": {
+    "A": {
+      "width": 174,
+      "length": 87,
+      "height": 26,
+      "wall": 4.5,
+      "chamber_mode": "grid",
+      "grid_columns": 3,
+      "grid_rows": 2,
+      "top_enabled": false,
+      "bottom_enabled": true,
+      "left_offset": 18,
+      "right_offset": -18,
+      "screw_count": 4,
+      "opening_width": 11,
+      "passage_width": 9.5,
+      "passage_height": 6.5,
+      "right_open": true,
+      "screw_style": "boss",
+      "screw_boss_diameter": 8,
+      "screw_pilot_depth": 6,
+      "corner_radius": 8,
+      "grid_edges": [
+        [
+          "x",
+          0,
+          0,
+          9,
+          7,
+          5
+        ],
+        [
+          "x",
+          1,
+          0,
+          -5,
+          8,
+          6
+        ],
+        [
+          "y",
+          2,
+          0,
+          12,
+          9,
+          6
+        ]
+      ]
+    },
+    "B": {
+      "width": 174,
+      "length": 87,
+      "height": 26,
+      "wall": 4.5,
+      "chamber_mode": "grid",
+      "grid_columns": 3,
+      "grid_rows": 2,
+      "top_enabled": false,
+      "bottom_enabled": true,
+      "left_offset": 18,
+      "right_offset": -18,
+      "screw_count": 4,
+      "opening_width": 11,
+      "passage_width": 9.5,
+      "passage_height": 6.5,
+      "right_open": true,
+      "screw_style": "boss",
+      "screw_boss_diameter": 8,
+      "screw_pilot_depth": 6,
+      "corner_radius": 12,
+      "grid_edges": [
+        [
+          "x",
+          0,
+          0,
+          9,
+          7,
+          5
+        ],
+        [
+          "x",
+          1,
+          0,
+          -5,
+          8,
+          6
+        ],
+        [
+          "y",
+          2,
+          0,
+          12,
+          9,
+          6
+        ]
+      ]
+    },
+    "C": {
+      "width": 120,
+      "length": 90,
+      "height": 26,
+      "wall": 3,
+      "corner_radius": 8,
+      "chamber_mode": "free",
+      "left_enabled": false,
+      "right_enabled": false,
+      "screw_style": "boss",
+      "screw_count": 2,
+      "free_walls": [
+        [
+          -57,
+          -30,
+          57,
+          30,
+          2,
+          27,
+          8,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          42,
+          2,
+          23,
+          9,
+          6
+        ],
+        [
+          0,
+          -42,
+          0,
+          0,
+          2,
+          17,
+          7,
+          6
+        ]
+      ]
+    },
+    "D": {
+      "corner_radius": 0
+    },
+    "E": {
+      "corner_radius": 10
+    }
+  },
+  "parts": {
+    "A-body": {
+      "volume_mm3": 113373.06280361417,
+      "step_volume_mm3": 113373.06280359351
+    },
+    "A-lid": {
+      "volume_mm3": 37296.680280710556,
+      "step_volume_mm3": 37296.68028071074
+    },
+    "A-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "A-gate_right": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.399999999999
+    },
+    "A-gate_bottom": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.4000000000003
+    },
+    "B-body": {
+      "volume_mm3": 111821.92081469465,
+      "step_volume_mm3": 111821.92081467986
+    },
+    "B-lid": {
+      "volume_mm3": 37124.99881142852,
+      "step_volume_mm3": 37124.99881142879
+    },
+    "B-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "B-gate_right": {
+      "volume_mm3": 680.3999999999828,
+      "step_volume_mm3": 680.3999999999828
+    },
+    "B-gate_bottom": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.4000000000003
+    },
+    "C-body": {
+      "volume_mm3": 64470.20285252635,
+      "step_volume_mm3": 64470.20285246107
+    },
+    "C-lid": {
+      "volume_mm3": 26782.23005264248,
+      "step_volume_mm3": 26782.230052642615
+    },
+    "D-body": {
+      "volume_mm3": 21352.094350160307,
+      "step_volume_mm3": 21352.09435016029
+    },
+    "D-lid": {
+      "volume_mm3": 10813.259480128203,
+      "step_volume_mm3": 10813.259480128196
+    },
+    "E-body": {
+      "volume_mm3": 20382.712102006153,
+      "step_volume_mm3": 20382.712102006473
+    },
+    "E-lid": {
+      "volume_mm3": 10607.241716989753,
+      "step_volume_mm3": 10607.24171698986
+    }
+  }
+}

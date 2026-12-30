@@ -1,0 +1,2 @@
+
+tsc -p targeted config: exit 0

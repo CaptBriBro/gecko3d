@@ -1,0 +1,16 @@
+{
+  "message": "Analizza la mesh derivata a voxel 1 mm, spessore soglia 3 mm, orientamento +Z.",
+  "questions": [],
+  "warnings": [],
+  "action": {
+    "kind": "manufacturing_analysis",
+    "options": {
+      "voxel_mm": 1.0,
+      "minimum_thickness_mm": 3.0,
+      "build_axis": "+z",
+      "overhang_deg": 45.0,
+      "section_axis": "z",
+      "section_mm": null
+    }
+  }
+}

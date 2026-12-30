@@ -1,0 +1,40 @@
+{
+  "offset": [
+    100.25,
+    0.0,
+    0
+  ],
+  "keys": [
+    {
+      "settings": {
+        "style": "dovetail",
+        "width": 10.0,
+        "depth": 9.0,
+        "flare": 2.0,
+        "height": 20.0,
+        "clearance": 0.25,
+        "grip_height": 3.0,
+        "grip_overhang": 7.0,
+        "retainer_diameter": 4.0,
+        "retainer_pilot": 1.8,
+        "retainer_depth": 3.0,
+        "retainer_mode": "bayonet",
+        "retainer_lug": 0.65,
+        "retainer_cover": 2.5
+      },
+      "position": [
+        50.125,
+        0.0,
+        10.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "insertion": "top"
+    }
+  ],
+  "insertion_samples": 9,
+  "structural_only": true
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Originale",
+    "width": 40.0,
+    "height": 3.0,
+    "volume": 2831.745,
+    "valid": true
+  },
+  {
+    "name": "A",
+    "width": 55.0,
+    "height": 3.0,
+    "volume": 3884.602,
+    "valid": true
+  },
+  {
+    "name": "B",
+    "width": 50.0,
+    "height": 5.0,
+    "volume": 5874.336,
+    "valid": true
+  }
+]

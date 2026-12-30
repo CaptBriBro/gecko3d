@@ -1,0 +1,209 @@
+{
+  "boards": [
+    {
+      "id": "BB",
+      "kind": "breadboard",
+      "rows": 4,
+      "columns": 10,
+      "pitch": 2.54,
+      "origin": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "x_positions": null,
+      "y_positions": null,
+      "rotation": 0,
+      "margin": 2.0,
+      "thickness": 8.0,
+      "hole_diameter": null,
+      "split": 5,
+      "groups": null,
+      "cuts": [],
+      "terminal_positions": null,
+      "terminal_modes": null,
+      "terminal_rect": null,
+      "terminal_height": 0.0
+    },
+    {
+      "id": "MF",
+      "kind": "perfboard",
+      "rows": 3,
+      "columns": 4,
+      "pitch": 2.54,
+      "origin": [
+        56.0,
+        0.0,
+        0.0
+      ],
+      "x_positions": null,
+      "y_positions": null,
+      "rotation": 0,
+      "margin": 2.0,
+      "thickness": 1.6,
+      "hole_diameter": null,
+      "split": null,
+      "groups": null,
+      "cuts": [],
+      "terminal_positions": null,
+      "terminal_modes": null,
+      "terminal_rect": null,
+      "terminal_height": 0.0
+    }
+  ],
+  "carriers": [
+    {
+      "id": "PCB",
+      "kind": "pcb",
+      "instances": [
+        "s",
+        "t"
+      ],
+      "terminals": [
+        {
+          "endpoint": {
+            "instance_id": "s",
+            "pin": "1"
+          },
+          "mode": "internal"
+        },
+        {
+          "endpoint": {
+            "instance_id": "t",
+            "pin": "1"
+          },
+          "mode": "solder"
+        }
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": 0
+    },
+    {
+      "id": "MOD",
+      "kind": "module",
+      "instances": [
+        "m"
+      ],
+      "terminals": [
+        {
+          "endpoint": {
+            "instance_id": "m",
+            "pin": "1"
+          },
+          "mode": "plug"
+        }
+      ],
+      "origin": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "rotation": 0
+    }
+  ],
+  "placements": [],
+  "mounts": [
+    {
+      "instance_id": "a",
+      "anchor": {
+        "board": "BB",
+        "row": 0,
+        "column": 0
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "top",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    },
+    {
+      "instance_id": "b",
+      "anchor": {
+        "board": "BB",
+        "row": 2,
+        "column": 0
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "top",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    },
+    {
+      "instance_id": "c",
+      "anchor": {
+        "board": "MF",
+        "row": 0,
+        "column": 0
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "top",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    }
+  ],
+  "wires": [
+    {
+      "first": {
+        "board": "BB",
+        "row": 0,
+        "column": 1
+      },
+      "second": {
+        "board": "PCB",
+        "row": 0,
+        "column": 1
+      },
+      "kind": "hybrid_wire",
+      "first_terminal": null,
+      "second_terminal": {
+        "instance_id": "t",
+        "pin": "1"
+      }
+    },
+    {
+      "first": {
+        "board": "BB",
+        "row": 2,
+        "column": 4
+      },
+      "second": {
+        "board": "MOD",
+        "row": 0,
+        "column": 0
+      },
+      "kind": "jumper",
+      "first_terminal": null,
+      "second_terminal": {
+        "instance_id": "m",
+        "pin": "1"
+      }
+    },
+    {
+      "first": {
+        "board": "BB",
+        "row": 2,
+        "column": 3
+      },
+      "second": {
+        "board": "MF",
+        "row": 0,
+        "column": 0
+      },
+      "kind": "hybrid_wire",
+      "first_terminal": null,
+      "second_terminal": null
+    }
+  ]
+}

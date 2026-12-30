@@ -1,0 +1,8 @@
+# Revisione mirata dev.21
+
+- 21 test dedicati superati (`backend/tests/test_accessories.py`, 13.53 s); 19 regressioni arena superate (`test_outworld.py`, 29.07 s), suite disgiunte. CadQuery/OpenCascade reali; shim SQLModel=Pydantic BaseModel solo nell'ambiente di test, non incluso nel progetto. Nessuna verifica DB o HTTP.
+- Tre accessori autonomi più sette parti arena ventilata, 10 STL e 10 STEP. Reimportazione di tutti gli STEP: validità, singolo solido, errore volume relativo <1e-5. Compenetrazioni finali massime 0 mm³ nei due esempi; l'esempio accessori è una disposizione separata, non un montaggio sul box.
+- Test di volume feritoie, libero passaggio, sede provetta con battuta, scasso display, parametri incompatibili, discriminatore comando e aggiornamento OOP con ID invariati. Controlli arena su nervature, bordo, presa e porte superiori. Default `vent_count=0` preserva la geometria precedente.
+- TypeScript mirato al modello `mechanical.ts` superato. `npm run check` e `npm run build` bloccati per assenza di SvelteKit/Vite; wizard non verificato. Regressione integrale non eseguita.
+- Scelte: griglia rettangolare a passo uniforme con scasso rete, collare provetta senza serraggio, cornice display con inserimento dal retro. Nessun dispositivo fisico o materiale assorbente incluso. Nessun flusso aria/acqua simulato. Nessuna validazione strutturale, tenuta, resistenza, anti-fuga o idoneità animale.
+- Residui dev.21: fermo della rete, serraggio provetta, dosatore, montaggio associativo degli accessori su box, fori cavi e integrazione reale dei sensori. La cartuccia di idratazione preesistente non è modificata. Prossimo dev.22; i residui restano in backlog.

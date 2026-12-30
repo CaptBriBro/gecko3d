@@ -1,0 +1,168 @@
+{
+  "boards": [
+    {
+      "id": "BB1",
+      "kind": "breadboard",
+      "rows": 6,
+      "columns": 10,
+      "pitch": 2.54,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "split": 5,
+      "groups": null
+    },
+    {
+      "id": "MF1",
+      "kind": "perfboard",
+      "rows": 5,
+      "columns": 8,
+      "pitch": 2.54,
+      "origin": [
+        35.0,
+        0.0,
+        0.0
+      ],
+      "split": null,
+      "groups": null
+    },
+    {
+      "id": "BB2",
+      "kind": "breadboard",
+      "rows": 8,
+      "columns": 6,
+      "pitch": 2.54,
+      "origin": [
+        65.0,
+        0.0,
+        0.0
+      ],
+      "split": 3,
+      "groups": null
+    }
+  ],
+  "placements": [
+    {
+      "endpoint": {
+        "instance_id": "PS",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "BB1",
+        "row": 0,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "PS",
+        "pin": "2"
+      },
+      "hole": {
+        "board": "BB1",
+        "row": 1,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "R",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 1,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "R",
+        "pin": "2"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 1,
+        "column": 3
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "D",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "BB2",
+        "row": 0,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "D",
+        "pin": "2"
+      },
+      "hole": {
+        "board": "BB2",
+        "row": 1,
+        "column": 0
+      }
+    }
+  ],
+  "wires": [
+    {
+      "first": {
+        "board": "BB1",
+        "row": 0,
+        "column": 1
+      },
+      "second": {
+        "board": "MF1",
+        "row": 1,
+        "column": 1
+      },
+      "kind": "jumper"
+    },
+    {
+      "first": {
+        "board": "MF1",
+        "row": 1,
+        "column": 1
+      },
+      "second": {
+        "board": "MF1",
+        "row": 1,
+        "column": 0
+      },
+      "kind": "solder_bridge"
+    },
+    {
+      "first": {
+        "board": "MF1",
+        "row": 1,
+        "column": 3
+      },
+      "second": {
+        "board": "BB2",
+        "row": 0,
+        "column": 1
+      },
+      "kind": "jumper"
+    },
+    {
+      "first": {
+        "board": "BB1",
+        "row": 1,
+        "column": 1
+      },
+      "second": {
+        "board": "BB2",
+        "row": 1,
+        "column": 1
+      },
+      "kind": "jumper"
+    }
+  ]
+}

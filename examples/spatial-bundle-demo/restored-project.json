@@ -1,0 +1,384 @@
+{
+  "id": "f365df0a-473f-48b8-9cd7-e9de75952e60",
+  "name": "Copia recuperata",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": true,
+  "package_poses": {
+    "module:b": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "spatial_cables": [
+    {
+      "name": "link",
+      "points": [
+        [
+          15.0,
+          0.0,
+          5.3
+        ],
+        [
+          15.0,
+          0.0,
+          1.799
+        ],
+        [
+          56.0,
+          0.0,
+          1.799
+        ],
+        [
+          56.0,
+          0.0,
+          5.3
+        ]
+      ],
+      "diameter": 1.0,
+      "clearance": 0.5,
+      "min_bend_radius": 0.0
+    }
+  ],
+  "spatial_dependencies": {
+    "plan": {
+      "mates": [],
+      "cables": [
+        {
+          "name": "link",
+          "start": {
+            "port": {
+              "instance_id": "a",
+              "name": "P"
+            },
+            "offset": 5.0
+          },
+          "end": {
+            "port": {
+              "instance_id": "b",
+              "name": "Q"
+            },
+            "offset": 5.0
+          },
+          "diameter": 1.0,
+          "clearance": 0.5,
+          "min_bend_radius": 0.0,
+          "margin": 5.0
+        }
+      ],
+      "case": {
+        "seal_width": 0.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "clearance": 3.0,
+        "wall": 2.0,
+        "floor": 2.0,
+        "lid": 2.0,
+        "floor_supports": false,
+        "support_width": 2.0,
+        "vertical_guides": false,
+        "guide_clearance": 0.3,
+        "guide_height": 4.0,
+        "port_openings": false,
+        "port_clearance": 0.4,
+        "cable_saddles": true,
+        "saddle_width": 3.0,
+        "saddle_wall": 1.5,
+        "check_extraction": false,
+        "cable_paths": []
+      }
+    },
+    "fingerprint": "1988f34b20b8af3e77b254a752374ea4cdbd824ca129545d2dddf1b041e6cec9",
+    "case_hashes": {
+      "3911f4e4-108e-5c42-b8a9-416d4c196c33": "b7c0fa766954cd9f3eebb8f07f7a9b4bd799e0ad3f3ef2bb9fdb89db60094527",
+      "4f5007f5-145d-5949-ac4d-cc5cc09f1396": "dda370a121fa5b0d3b324eca182b1348c0f20f251317ff0f156d3e168b25afc6"
+    }
+  },
+  "components": [
+    {
+      "id": "a",
+      "name": "Socket",
+      "width": 20.0,
+      "length": 16.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [
+        {
+          "name": "P",
+          "side": "right",
+          "offset": 0.0,
+          "width": 4.0,
+          "height": 3.0,
+          "bottom": 1.0,
+          "confirmed": true,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "b",
+      "name": "Plug",
+      "width": 12.0,
+      "length": 10.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [
+        {
+          "name": "Q",
+          "side": "right",
+          "offset": 0.0,
+          "width": 4.0,
+          "height": 3.0,
+          "bottom": 1.0,
+          "confirmed": true,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "a",
+      "component_id": "a",
+      "label": "A",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "b",
+      "component_id": "b",
+      "label": "B",
+      "x": 45.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "min_annular_ring": 0.1,
+    "min_drill_clearance": 0.2,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "color": "#759cb7",
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "body",
+      "id": "3911f4e4-108e-5c42-b8a9-416d4c196c33",
+      "name": "Case spaziale · corpo",
+      "params": {},
+      "position": [
+        23.5,
+        0,
+        -4.2010000000000005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "spatial_managed_case": true,
+      "timeline": {
+        "features": [
+          {
+            "enabled": true,
+            "height": 14.101,
+            "id": "auto-c18aedc9-1457-5b32-949d-a3578c71752b",
+            "kind": "box_cut",
+            "label": "Cavità studio 3D",
+            "length": 22,
+            "width": 73,
+            "x": 0,
+            "y": 0,
+            "z": 2
+          },
+          {
+            "enabled": true,
+            "height": 2.95,
+            "id": "auto-ba9460c3-8ff3-56c8-93ca-0b65f78b6444",
+            "kind": "box_add",
+            "label": "Guida cavo link 1",
+            "length": 5.2,
+            "width": 3,
+            "x": 12,
+            "y": 0,
+            "z": 1.9500000000000002
+          },
+          {
+            "enabled": true,
+            "height": 2.25,
+            "id": "auto-6a5a2cad-df35-5342-9fd3-d642afcc5bb9",
+            "kind": "box_add",
+            "label": "Guida cavo link 2",
+            "length": 1.5,
+            "width": 3,
+            "x": 12,
+            "y": -1.85,
+            "z": 4.8500000000000005
+          },
+          {
+            "enabled": true,
+            "height": 2.25,
+            "id": "auto-ede4f43b-c7f1-558f-b546-9a38de03743d",
+            "kind": "box_add",
+            "label": "Guida cavo link 3",
+            "length": 1.5,
+            "width": 3,
+            "x": 12,
+            "y": 1.85,
+            "z": 4.8500000000000005
+          }
+        ],
+        "height": 16.001,
+        "profile": {
+          "kind": "rectangle",
+          "length": 26,
+          "width": 77,
+          "x": 0,
+          "y": 0
+        },
+        "top_scale": 1,
+        "twist_degrees": 0
+      },
+      "type": "parametric",
+      "visible": true
+    },
+    {
+      "color": "#a6c5d9",
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "lid",
+      "id": "4f5007f5-145d-5949-ac4d-cc5cc09f1396",
+      "name": "Case spaziale · coperchio piano",
+      "params": {},
+      "position": [
+        23.5,
+        0,
+        11.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "spatial_managed_case": true,
+      "timeline": {
+        "features": [],
+        "height": 2,
+        "profile": {
+          "kind": "rectangle",
+          "length": 26,
+          "width": 77,
+          "x": 0,
+          "y": 0
+        },
+        "top_scale": 1,
+        "twist_degrees": 0
+      },
+      "type": "parametric",
+      "visible": true
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

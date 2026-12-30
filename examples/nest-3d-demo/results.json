@@ -1,0 +1,114 @@
+{
+  "offset_B": [
+    0,
+    0,
+    33.0
+  ],
+  "offset_C": [
+    0,
+    80.25,
+    0
+  ],
+  "parts": {
+    "A-body": {
+      "volume_mm3": 87088.42276873233,
+      "step_volume_mm3": 87088.42276873726,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "A-lid": {
+      "volume_mm3": 10109.147282845453,
+      "step_volume_mm3": 10109.147282845524,
+      "position": [
+        0.0,
+        0.0,
+        27.5
+      ]
+    },
+    "A-panel": {
+      "volume_mm3": 9600.0,
+      "step_volume_mm3": 9600.0,
+      "position": [
+        0.0,
+        0.0,
+        25.5
+      ]
+    },
+    "A-hydration_cup": {
+      "volume_mm3": 1320.0,
+      "step_volume_mm3": 1320.0,
+      "position": [
+        -30.0,
+        0.0,
+        2.0
+      ]
+    },
+    "A-hydration_cap": {
+      "volume_mm3": 624.0530995059227,
+      "step_volume_mm3": 624.0530995059219,
+      "position": [
+        -30.0,
+        0.0,
+        12.0
+      ]
+    },
+    "B-body": {
+      "volume_mm3": 83329.47155679208,
+      "step_volume_mm3": 83329.47155679672,
+      "position": [
+        0.0,
+        0.0,
+        33.0
+      ]
+    },
+    "B-lid": {
+      "volume_mm3": 10109.147282845453,
+      "step_volume_mm3": 10109.147282845524,
+      "position": [
+        0.0,
+        0.0,
+        60.5
+      ]
+    },
+    "B-panel": {
+      "volume_mm3": 9600.0,
+      "step_volume_mm3": 9600.0,
+      "position": [
+        0.0,
+        0.0,
+        58.5
+      ]
+    },
+    "C-body": {
+      "volume_mm3": 71754.482799345,
+      "step_volume_mm3": 71754.48279934526,
+      "position": [
+        0.0,
+        80.25,
+        0.0
+      ]
+    },
+    "C-lid": {
+      "volume_mm3": 10109.147282845455,
+      "step_volume_mm3": 10109.147282845524,
+      "position": [
+        0.0,
+        80.25,
+        27.5
+      ]
+    },
+    "C-panel": {
+      "volume_mm3": 9600.0,
+      "step_volume_mm3": 9600.0,
+      "position": [
+        0.0,
+        80.25,
+        25.5
+      ]
+    }
+  },
+  "max_pair_intersection_mm3": 0
+}

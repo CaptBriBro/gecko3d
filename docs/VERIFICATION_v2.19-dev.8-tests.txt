@@ -1,0 +1,92 @@
+=== Formicai ===
+.........................                                                [100%]
+25 passed in 48.85s
+=== Accessori, scatole, classi ===
+...........................                                              [100%]
+27 passed in 43.06s
+=== TypeScript mirato (exit 0) ===
+=== SvelteKit (non verificato) ===
+
+> forma-maker-studio@2.19.0-dev.7 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found
+=== Demo ===
+{
+  "settings": {
+    "A": {
+      "width": 102,
+      "length": 64,
+      "height": 26,
+      "wall": 4,
+      "chambers": 5,
+      "opening_width": 11,
+      "left_offset": 3,
+      "right_offset": 3,
+      "screw_count": 4,
+      "right_open": true,
+      "chamber_mode": "maze",
+      "maze_offset": 14,
+      "chamber_widths": [
+        17,
+        15,
+        20,
+        16,
+        18
+      ]
+    },
+    "B": {
+      "width": 120,
+      "length": 70,
+      "height": 26,
+      "wall": 3,
+      "chambers": 4,
+      "opening_width": 11,
+      "left_offset": -2,
+      "left_open": true,
+      "chamber_mode": "maze",
+      "maze_offset": -15,
+      "passage_width": 10,
+      "screw_count": 3
+    }
+  },
+  "offset_mm": [
+    111.25,
+    5.0,
+    0
+  ],
+  "parts": {
+    "A-body": {
+      "volume_mm3": 63072.05315847955,
+      "step_volume_mm3": 63072.053158479684
+    },
+    "A-lid": {
+      "volume_mm3": 15992.400456136198,
+      "step_volume_mm3": 15992.400456136205
+    },
+    "A-gate_left": {
+      "volume_mm3": 680.399999999999,
+      "step_volume_mm3": 680.399999999999
+    },
+    "A-gate_right": {
+      "volume_mm3": 680.399999999999,
+      "step_volume_mm3": 680.4000000000017
+    },
+    "B-body": {
+      "volume_mm3": 62919.65291584262,
+      "step_volume_mm3": 62919.652915843595
+    },
+    "B-lid": {
+      "volume_mm3": 20712.61284210216,
+      "step_volume_mm3": 20712.612842102153
+    },
+    "B-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "B-gate_right": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    }
+  }
+}

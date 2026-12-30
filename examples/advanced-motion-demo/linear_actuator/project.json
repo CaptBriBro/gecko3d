@@ -1,0 +1,220 @@
+{
+  "id": "df6684d3-fe7d-4186-afb6-3e3fe5bde602",
+  "name": "Advanced Motion — linear_actuator",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "441b57e1-4335-5ae1-ac6f-f841122d4fd0",
+      "name": "Corpo attuatore",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729fc4",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 4.75
+        },
+        "height": 36.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "0acc4797-0769-5a2d-894b-9461a828bf95",
+            "enabled": true,
+            "label": null,
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "diameter": 5.5,
+            "height": 34.0
+          }
+        ]
+      },
+      "mechanical_role": "housing",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "0c68807e-5b5a-5f10-bd28-23aa76e9f0a6",
+      "mechanical_recipe": {
+        "kind": "drive",
+        "style": "linear_actuator",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 5.0,
+        "backlash": 0.25,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 42.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "0248e0d8-da73-5256-b751-6e8c5b34105c",
+      "name": "Stelo scorrevole",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#c6a06b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 2.5
+        },
+        "height": 38.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "rod",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          13
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "0c68807e-5b5a-5f10-bd28-23aa76e9f0a6",
+      "mechanical_recipe": {
+        "kind": "drive",
+        "style": "linear_actuator",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 5.0,
+        "backlash": 0.25,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 42.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

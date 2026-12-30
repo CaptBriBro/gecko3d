@@ -1,0 +1,8 @@
+# Forma Maker Studio v1.8 — verification
+
+- Regression: 115 pytest tests passed, process exit 0 (50.46 s). `backend/tests/test_api.py` excluded: SQLModel is not installed; isolated model tests use a temporary external Pydantic compatibility shim. The shim is not included in the repository or release.
+- After finalizing the callable preset API, reran eight focused joint tests (all passed). The documented console script was executed using the actual `CadService.script` subprocess.
+- 50 Svelte source components individually compiled using a bundled Svelte compiler, zero source warnings/errors. This is not a full SvelteKit build or TypeScript type check.
+- `examples/joint-demo/project.json`: eight autonomous printable B-reps (four pairs), each valid and single-solid. Nominal assembly interference volumes were exactly 0 mm³ for all pairs. Actual local-coordinate STL and STEP exports, eight each, and two tessellation renders are included. `report.json` lists geometry measurements and recipe IDs.
+- Tests cover primitive conversion preserving geometry, paired regeneration without changing another joint, persistence via JSON, insufficient material rejection, target-ID mismatch rejection, auto positioning, and GUI/service/Python/structured assistant equivalence at the shared service level.
+- Real SQLModel/SQLite persistence, FastAPI integration, full SvelteKit build, actual browser workflow, real provider requests, physical print/assembly, strength, thread engagement, continuous insertion path and snap retention remain unverified. These are prototype geometries, not certified mechanical joints.

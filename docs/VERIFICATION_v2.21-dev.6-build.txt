@@ -1,0 +1,5 @@
+
+> forma-maker-studio@2.21.0-dev.6 build
+> vite build
+
+sh: 1: vite: not found

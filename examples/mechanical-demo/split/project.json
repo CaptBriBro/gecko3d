@@ -1,0 +1,285 @@
+{
+  "id": "fbae74dc-861f-4033-a360-ccca4bf13f4f",
+  "name": "Nuovo progetto",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+      "name": "Corpo 280 mm",
+      "type": "box",
+      "params": {
+        "width": 280,
+        "depth": 65,
+        "height": 24
+      },
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": false,
+      "cuts": []
+    },
+    {
+      "id": "70ce97bf-e6f9-5ed5-a28f-561c2c545b00",
+      "name": "Sezione 1-1-1",
+      "type": "split_piece",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "split_recipe": {
+        "source_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "source_hash": "56fd05880c986fb964d14d11c03f094e6c30a1baa909b62cdc4c6e92821b575e",
+        "bounds": [
+          -140.0,
+          -32.5,
+          0.0,
+          0.0,
+          32.5,
+          24.0
+        ],
+        "holes": [
+          [
+            0,
+            0.0,
+            -16.25,
+            6.0,
+            4.5,
+            10.5
+          ],
+          [
+            0,
+            0.0,
+            -16.25,
+            18.0,
+            4.5,
+            10.5
+          ]
+        ]
+      },
+      "mechanical_group": "e7e9439e-a1cd-59f5-92ab-db33d99da5f3",
+      "mechanical_recipe": {
+        "kind": "split",
+        "object_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "bed_x": 220.0,
+        "bed_y": 220.0,
+        "bed_z": 250.0,
+        "margin": 2.0,
+        "pin_diameter": 4.0,
+        "pin_depth": 5.0,
+        "clearance": 0.25,
+        "pins_per_seam": 2
+      }
+    },
+    {
+      "id": "46c45690-c772-54ef-9776-c9a1f15e686b",
+      "name": "Sezione 2-1-1",
+      "type": "split_piece",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "split_recipe": {
+        "source_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "source_hash": "56fd05880c986fb964d14d11c03f094e6c30a1baa909b62cdc4c6e92821b575e",
+        "bounds": [
+          0.0,
+          -32.5,
+          0.0,
+          140.0,
+          32.5,
+          24.0
+        ],
+        "holes": [
+          [
+            0,
+            0.0,
+            -16.25,
+            6.0,
+            4.5,
+            10.5
+          ],
+          [
+            0,
+            0.0,
+            -16.25,
+            18.0,
+            4.5,
+            10.5
+          ]
+        ]
+      },
+      "mechanical_group": "e7e9439e-a1cd-59f5-92ab-db33d99da5f3",
+      "mechanical_recipe": {
+        "kind": "split",
+        "object_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "bed_x": 220.0,
+        "bed_y": 220.0,
+        "bed_z": 250.0,
+        "margin": 2.0,
+        "pin_diameter": 4.0,
+        "pin_depth": 5.0,
+        "clearance": 0.25,
+        "pins_per_seam": 2
+      }
+    },
+    {
+      "id": "22a3982b-d26f-5c6c-9d79-2f21c25ea1d1",
+      "name": "Perno separato 1",
+      "type": "cylinder",
+      "params": {
+        "radius": 2.0,
+        "height": 10
+      },
+      "position": [
+        145.0,
+        -32.5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "mechanical_group": "e7e9439e-a1cd-59f5-92ab-db33d99da5f3",
+      "mechanical_recipe": {
+        "kind": "split",
+        "object_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "bed_x": 220.0,
+        "bed_y": 220.0,
+        "bed_z": 250.0,
+        "margin": 2.0,
+        "pin_diameter": 4.0,
+        "pin_depth": 5.0,
+        "clearance": 0.25,
+        "pins_per_seam": 2
+      }
+    },
+    {
+      "id": "79234b2d-2fc8-5591-a946-91cf3abedb8d",
+      "name": "Perno separato 2",
+      "type": "cylinder",
+      "params": {
+        "radius": 2.0,
+        "height": 10
+      },
+      "position": [
+        151.0,
+        -32.5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "mechanical_group": "e7e9439e-a1cd-59f5-92ab-db33d99da5f3",
+      "mechanical_recipe": {
+        "kind": "split",
+        "object_id": "2cca4e94-5159-407e-b952-74bdd24c00c8",
+        "bed_x": 220.0,
+        "bed_y": 220.0,
+        "bed_z": 250.0,
+        "margin": 2.0,
+        "pin_diameter": 4.0,
+        "pin_depth": 5.0,
+        "clearance": 0.25,
+        "pins_per_seam": 2
+      }
+    }
+  ],
+  "assistant_history": []
+}

@@ -1,0 +1,62 @@
+{
+  "samples": [
+    {
+      "travel": -60.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      },
+      "error": null
+    },
+    {
+      "travel": -30.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      },
+      "error": null
+    },
+    {
+      "travel": 0.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      },
+      "error": null
+    },
+    {
+      "travel": 30.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      },
+      "error": null
+    },
+    {
+      "travel": 60.0,
+      "report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 1,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      },
+      "error": null
+    }
+  ],
+  "unit": "deg",
+  "continuous": false,
+  "complete": true
+}

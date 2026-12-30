@@ -1,0 +1,370 @@
+{
+  "id": "e835c723-0d6c-4b47-9d58-4b3611651617",
+  "name": "02  Cerniera con perno",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "ac618c1c-135c-5d1d-8124-914d2dddc308",
+      "name": "Scatola · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "features": [
+          {
+            "id": "dc870f63-82f9-5802-a348-2f50234453ab",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 55.2,
+            "length": 39.2,
+            "height": 22.05
+          },
+          {
+            "id": "3f85778c-1a7a-53c9-9e44-0278f2135ab9",
+            "enabled": true,
+            "label": "Ponte cerniera",
+            "kind": "box_add",
+            "x": -14.48333333333333,
+            "y": 23.45,
+            "z": 21.4,
+            "width": 14.233333333333333,
+            "length": 4.1800000000000015,
+            "height": 2.6
+          },
+          {
+            "id": "f70b1137-66b3-500d-bd9e-feb6b6802df3",
+            "enabled": true,
+            "label": "Nocca cerniera",
+            "kind": "cylinder_add",
+            "axis": "x",
+            "x": -21.599999999999998,
+            "y": 25.5,
+            "z": 24.0,
+            "diameter": 6.5,
+            "height": 14.233333333333333
+          },
+          {
+            "id": "15d6545b-fc7d-5fee-9382-9802c7d8aa44",
+            "enabled": true,
+            "label": "Foro assiale",
+            "kind": "cylinder_cut",
+            "axis": "x",
+            "x": -21.63,
+            "y": 25.5,
+            "z": 24.0,
+            "diameter": 3.5,
+            "height": 14.293333333333333
+          },
+          {
+            "id": "40d06b14-3105-5a36-9f7c-673c8a659953",
+            "enabled": true,
+            "label": "Ponte cerniera",
+            "kind": "box_add",
+            "x": 14.483333333333334,
+            "y": 23.45,
+            "z": 21.4,
+            "width": 14.233333333333333,
+            "length": 4.1800000000000015,
+            "height": 2.6
+          },
+          {
+            "id": "7543084a-fe2c-5995-affc-5b09301173e4",
+            "enabled": true,
+            "label": "Nocca cerniera",
+            "kind": "cylinder_add",
+            "axis": "x",
+            "x": 7.366666666666667,
+            "y": 25.5,
+            "z": 24.0,
+            "diameter": 6.5,
+            "height": 14.233333333333333
+          },
+          {
+            "id": "a0edc74d-62e6-5ee7-b9f5-b51bf042ff6d",
+            "enabled": true,
+            "label": "Foro assiale",
+            "kind": "cylinder_cut",
+            "axis": "x",
+            "x": 7.336666666666667,
+            "y": 25.5,
+            "z": 24.0,
+            "diameter": 3.5,
+            "height": 14.293333333333333
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "7fbd8834-6443-567e-a3ce-41d534f27568",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "hinge",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "888d6425-0e39-5923-a37c-e82714d7283f",
+      "name": "Scatola · coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 2.4,
+        "features": [
+          {
+            "id": "f9b44c4f-d55f-5d91-9eeb-3c1b57b22d82",
+            "enabled": true,
+            "label": "Ponte cerniera",
+            "kind": "box_add",
+            "x": 8.881784197001252e-16,
+            "y": 23.45,
+            "z": 0.0,
+            "width": 14.233333333333333,
+            "length": 4.1800000000000015,
+            "height": 2.4
+          },
+          {
+            "id": "dc59d4bd-d21b-50ba-81f2-9a3e1d0fb56f",
+            "enabled": true,
+            "label": "Nocca cerniera",
+            "kind": "cylinder_add",
+            "axis": "x",
+            "x": -7.116666666666665,
+            "y": 25.5,
+            "z": 0.0,
+            "diameter": 6.5,
+            "height": 14.233333333333333
+          },
+          {
+            "id": "a1c47407-ba7a-5a4b-8925-111ed181a713",
+            "enabled": true,
+            "label": "Foro assiale",
+            "kind": "cylinder_cut",
+            "axis": "x",
+            "x": -7.146666666666666,
+            "y": 25.5,
+            "z": 0.0,
+            "diameter": 3.5,
+            "height": 14.293333333333333
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          24
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "7fbd8834-6443-567e-a3ce-41d534f27568",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "hinge",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "b5f2c04d-4c7f-595c-9fe9-42c6cc7f89e9",
+      "name": "Perno cerniera",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -22.599999999999998,
+        25.5,
+        24
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 1.5
+        },
+        "height": 45.199999999999996,
+        "features": []
+      },
+      "mechanical_role": "pin",
+      "assembly_pose": {
+        "position": [
+          -22.599999999999998,
+          25.5,
+          24
+        ],
+        "rotation": [
+          0,
+          1.5707963267948966,
+          0
+        ]
+      },
+      "mechanical_group": "7fbd8834-6443-567e-a3ce-41d534f27568",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "hinge",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

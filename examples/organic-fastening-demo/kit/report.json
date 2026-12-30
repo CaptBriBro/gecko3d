@@ -1,0 +1,3638 @@
+{
+  "snapshot": "31cd9e1e31b45fb28f9ee7ee48a869a5f59d7bd5d9269d5cb9070d19f4ca2652",
+  "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+  "recipe": {
+    "seal": {
+      "mounting": {
+        "cartridge": {
+          "width_mm": 94.0,
+          "depth_mm": 58.0,
+          "height_mm": 45.0,
+          "wall_mm": 2.5,
+          "floor_mm": 3.0,
+          "corner_mm": 4.0,
+          "lid_mm": 3.0,
+          "lip_depth_mm": 2.5,
+          "lip_wall_mm": 1.2,
+          "fit_clearance_mm": 0.35,
+          "screw_xy_mm": [
+            [
+              -38.0,
+              -20.0
+            ],
+            [
+              38.0,
+              -20.0
+            ],
+            [
+              -38.0,
+              20.0
+            ],
+            [
+              38.0,
+              20.0
+            ]
+          ],
+          "boss_diameter_mm": 7.0,
+          "screw_clearance_mm": 3.4,
+          "screw_pilot_mm": 2.6,
+          "screw_depth_mm": 8.0,
+          "head_diameter_mm": 6.0,
+          "head_depth_mm": 1.5,
+          "posts": [
+            {
+              "xy_mm": [
+                -19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                -19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            }
+          ],
+          "frame_opening_mm": [
+            48.0,
+            25.0
+          ],
+          "panel_overlap_mm": 2.0,
+          "panel_thickness_mm": 1.0,
+          "panel_clearance_mm": 0.25
+        },
+        "center_mm": [
+          0.0,
+          0.0,
+          -55.0
+        ],
+        "angle_deg": 15.0,
+        "installation_clearance_mm": 1.0,
+        "organic_wall_mm": 2.0,
+        "anchor_height_mm": 5.0,
+        "anchors": [
+          {
+            "xy_mm": [
+              0.0,
+              -20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          },
+          {
+            "xy_mm": [
+              0.0,
+              20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          }
+        ],
+        "electronics": {
+          "project": {
+            "id": "f6980e9b-370a-445a-8ea3-8d7cfe54a764",
+            "name": "Nuovo progetto",
+            "revision": 0,
+            "method": "jumper",
+            "package_mode": false,
+            "package_poses": {},
+            "spatial_cables": [],
+            "spatial_dependencies": null,
+            "components": [
+              {
+                "id": "SMD",
+                "name": "SMD",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "SMD",
+                  "filename": "SMD.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "smd",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [],
+                      "layers": [
+                        "F.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "THT",
+                "name": "THT",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "THT",
+                  "filename": "THT.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "thru_hole",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [
+                        0.8
+                      ],
+                      "layers": [
+                        "*.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "external",
+                "name": "external",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "module",
+                "name": "module",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              }
+            ],
+            "instances": [
+              {
+                "id": "s",
+                "component_id": "SMD",
+                "label": "s",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "t",
+                "component_id": "THT",
+                "label": "t",
+                "x": 10.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "a",
+                "component_id": "external",
+                "label": "a",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "b",
+                "component_id": "external",
+                "label": "b",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "m",
+                "component_id": "module",
+                "label": "m",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "c",
+                "component_id": "external",
+                "label": "c",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              }
+            ],
+            "nets": [
+              {
+                "id": "n1",
+                "name": "SIG",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "s",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "t",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "a",
+                    "pin": "1"
+                  }
+                ]
+              },
+              {
+                "id": "n2",
+                "name": "GND",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "b",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "m",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "c",
+                    "pin": "1"
+                  }
+                ]
+              }
+            ],
+            "enclosure": {
+              "seal_width": 0.0,
+              "seal_inset": 3.0,
+              "seal_depth": 1.0,
+              "seal_clearance": 0.1,
+              "lid_countersink_diameter": 0.0,
+              "lid_countersink_depth": 1.0,
+              "corner_radius": 0.0,
+              "inner_corner_radius": -1.0,
+              "clearance": 0.4,
+              "wall": 1.8,
+              "floor": 1.6,
+              "headroom": 3.0,
+              "support": 1.2,
+              "retention": false,
+              "retention_clearance": 0.25,
+              "retention_width": 1.2,
+              "lid": 1.8,
+              "lid_style": "lip",
+              "lip_height": 1.4,
+              "lid_clearance": 0.25,
+              "screw_diameter": 3.0,
+              "snap_beam_length": 12.0,
+              "snap_beam_thickness": 1.5,
+              "snap_beam_width": 10.0,
+              "snap_hook_depth": 0.8,
+              "hinge_pin_diameter": 3.0,
+              "cable_opening": null
+            },
+            "layout": {
+              "pcb_layers": 2,
+              "via_diameter": 0.8,
+              "via_drill": 0.4,
+              "min_annular_ring": 0.1,
+              "min_drill_clearance": 0.2,
+              "board_margin": 3.0,
+              "board_thickness": 1.6,
+              "track_width": 0.4,
+              "clearance": 0.35,
+              "pad_diameter": 1.3,
+              "wire_diameter": 1.2,
+              "wire_slack": 0.15,
+              "perf_pitch": 2.54,
+              "perf_tolerance": 0.25
+            },
+            "cad_objects": [
+              {
+                "id": "spacer-demo",
+                "name": "Distanziatore CAD indipendente",
+                "type": "cylinder",
+                "params": {
+                  "radius": 3,
+                  "height": 5
+                },
+                "position": [
+                  30,
+                  16,
+                  5
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ],
+                "color": "#83b2d8",
+                "visible": true,
+                "cuts": []
+              }
+            ],
+            "cad_templates": [],
+            "cad_assembly_templates": [],
+            "cad_assembly_instances": [],
+            "assistant_history": []
+          },
+          "recipe": {
+            "boards": [
+              {
+                "id": "BB",
+                "kind": "breadboard",
+                "rows": 4,
+                "columns": 10,
+                "pitch": 2.54,
+                "origin": [
+                  0.0,
+                  0.0,
+                  18.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 8.0,
+                "hole_diameter": null,
+                "split": 5,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              },
+              {
+                "id": "MF",
+                "kind": "perfboard",
+                "rows": 3,
+                "columns": 4,
+                "pitch": 2.54,
+                "origin": [
+                  56.0,
+                  0.0,
+                  0.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 1.6,
+                "hole_diameter": null,
+                "split": null,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              }
+            ],
+            "carriers": [
+              {
+                "id": "PCB",
+                "kind": "pcb",
+                "instances": [
+                  "s",
+                  "t"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "s",
+                      "pin": "1"
+                    },
+                    "mode": "internal"
+                  },
+                  {
+                    "endpoint": {
+                      "instance_id": "t",
+                      "pin": "1"
+                    },
+                    "mode": "solder"
+                  }
+                ],
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              },
+              {
+                "id": "MOD",
+                "kind": "module",
+                "instances": [
+                  "m"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "m",
+                      "pin": "1"
+                    },
+                    "mode": "plug"
+                  }
+                ],
+                "origin": [
+                  38.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              }
+            ],
+            "placements": [],
+            "mounts": [
+              {
+                "instance_id": "a",
+                "anchor": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "b",
+                "anchor": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "c",
+                "anchor": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              }
+            ],
+            "wires": [
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 1
+                },
+                "second": {
+                  "board": "PCB",
+                  "row": 0,
+                  "column": 1
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "t",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 4
+                },
+                "second": {
+                  "board": "MOD",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "jumper",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "m",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 3
+                },
+                "second": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": null
+              }
+            ]
+          },
+          "settings": {
+            "diameter": 1.0,
+            "clearance": 0.5,
+            "bend_radius": 3.0,
+            "max_length": 500.0,
+            "max_candidates": 800,
+            "max_bridge_span": 3.0,
+            "bridge_diameter": 0.6,
+            "case_clearance": 3.0,
+            "wall": 2.0,
+            "floor": 2.0,
+            "lid": 2.0,
+            "max_outer": [
+              300.0,
+              300.0,
+              150.0
+            ],
+            "supports": [],
+            "openings": [],
+            "allow_unmodeled": false
+          },
+          "placement": {
+            "center_mm": [
+              0.0,
+              0.0,
+              -35.0
+            ],
+            "angle_deg": 15.0,
+            "clearance_mm": 1.0,
+            "wall_mm": 2.0,
+            "cad_ids": [
+              "spacer-demo"
+            ],
+            "split": true
+          }
+        },
+        "electronics_center_mm": [
+          0.0,
+          0.0,
+          24.0
+        ]
+      },
+      "gasket": {
+        "centerline_mm": [
+          108.0,
+          72.0
+        ],
+        "groove_width_mm": 4.0,
+        "lower_depth_mm": 1.8,
+        "upper_depth_mm": 0.2,
+        "free_width_mm": 2.5,
+        "free_height_mm": 2.5,
+        "land_mm": 2.0
+      },
+      "hydraulic": null,
+      "closure_seats": [
+        {
+          "xy_mm": [
+            -80.0,
+            0.0
+          ],
+          "kind": "magnet",
+          "diameter_mm": 6.0,
+          "lower_depth_mm": 5.0,
+          "upper_depth_mm": 5.0,
+          "radial_clearance_mm": 0.25,
+          "axial_clearance_mm": 0.3
+        },
+        {
+          "xy_mm": [
+            80.0,
+            0.0
+          ],
+          "kind": "pin",
+          "diameter_mm": 6.0,
+          "lower_depth_mm": 5.0,
+          "upper_depth_mm": 5.0,
+          "radial_clearance_mm": 0.25,
+          "axial_clearance_mm": 0.3
+        }
+      ]
+    },
+    "ports": {
+      "spacing_mm": 36.0,
+      "center_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "bottom_z_mm": -130.0,
+      "crown_z_mm": -100.0,
+      "tail_mm": 8.0,
+      "diameter_mm": 4.0,
+      "bend_radius_mm": 6.0,
+      "land_mm": 2.0,
+      "spigot_length_mm": 4.0,
+      "radial_clearance_mm": 0.25,
+      "bore_mm": 2.0,
+      "flange_diameter_mm": 26.0,
+      "flange_thickness_mm": 4.0,
+      "nozzle_length_mm": 8.0,
+      "nozzle_diameter_mm": 6.0,
+      "gland_width_mm": 2.0,
+      "gland_depth_mm": 1.2,
+      "gasket_height_mm": 1.5,
+      "gasket_width_mm": 1.4
+    },
+    "fastening": {
+      "pitch_radius_mm": 8.5,
+      "clearance_mm": 3.2,
+      "pilot_mm": 2.4,
+      "pilot_depth_mm": 5.0,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0,
+      "land_mm": 1.0
+    }
+  },
+  "mm_per_unit": 110,
+  "ports": [
+    {
+      "center_mm": [
+        -18.0,
+        0.0,
+        -130.0
+      ],
+      "nominal_diameter_mm": 4.0,
+      "bore_mm": 2.0
+    },
+    {
+      "center_mm": [
+        18.0,
+        0.0,
+        -130.0
+      ],
+      "nominal_diameter_mm": 4.0,
+      "bore_mm": 2.0
+    }
+  ],
+  "open_ports": true,
+  "flange_footprint_verified": true,
+  "centerline_probes_verified": true,
+  "seal_verified": false,
+  "retention_verified": false,
+  "fastening": {
+    "geometry_verified": true,
+    "holes": [
+      {
+        "center_mm": [
+          -18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          -18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      }
+    ],
+    "removed_mm3": 90.33251161222711,
+    "fastener_count": 4,
+    "nominal_engagement_mm": 5.0,
+    "hardware_selection_verified": false
+  },
+  "texture_preserved_on_unmodified_skin": true,
+  "seal": {
+    "snapshot": "127a187989f1505b8ab9ad7e8683fb2d27fc30bf6fee40957f2b42c71d9ecace",
+    "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+    "recipe": {
+      "mounting": {
+        "cartridge": {
+          "width_mm": 94.0,
+          "depth_mm": 58.0,
+          "height_mm": 45.0,
+          "wall_mm": 2.5,
+          "floor_mm": 3.0,
+          "corner_mm": 4.0,
+          "lid_mm": 3.0,
+          "lip_depth_mm": 2.5,
+          "lip_wall_mm": 1.2,
+          "fit_clearance_mm": 0.35,
+          "screw_xy_mm": [
+            [
+              -38.0,
+              -20.0
+            ],
+            [
+              38.0,
+              -20.0
+            ],
+            [
+              -38.0,
+              20.0
+            ],
+            [
+              38.0,
+              20.0
+            ]
+          ],
+          "boss_diameter_mm": 7.0,
+          "screw_clearance_mm": 3.4,
+          "screw_pilot_mm": 2.6,
+          "screw_depth_mm": 8.0,
+          "head_diameter_mm": 6.0,
+          "head_depth_mm": 1.5,
+          "posts": [
+            {
+              "xy_mm": [
+                -19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                -19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            }
+          ],
+          "frame_opening_mm": [
+            48.0,
+            25.0
+          ],
+          "panel_overlap_mm": 2.0,
+          "panel_thickness_mm": 1.0,
+          "panel_clearance_mm": 0.25
+        },
+        "center_mm": [
+          0.0,
+          0.0,
+          -55.0
+        ],
+        "angle_deg": 15.0,
+        "installation_clearance_mm": 1.0,
+        "organic_wall_mm": 2.0,
+        "anchor_height_mm": 5.0,
+        "anchors": [
+          {
+            "xy_mm": [
+              0.0,
+              -20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          },
+          {
+            "xy_mm": [
+              0.0,
+              20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          }
+        ],
+        "electronics": {
+          "project": {
+            "id": "f6980e9b-370a-445a-8ea3-8d7cfe54a764",
+            "name": "Nuovo progetto",
+            "revision": 0,
+            "method": "jumper",
+            "package_mode": false,
+            "package_poses": {},
+            "spatial_cables": [],
+            "spatial_dependencies": null,
+            "components": [
+              {
+                "id": "SMD",
+                "name": "SMD",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "SMD",
+                  "filename": "SMD.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "smd",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [],
+                      "layers": [
+                        "F.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "THT",
+                "name": "THT",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "THT",
+                  "filename": "THT.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "thru_hole",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [
+                        0.8
+                      ],
+                      "layers": [
+                        "*.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "external",
+                "name": "external",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "module",
+                "name": "module",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              }
+            ],
+            "instances": [
+              {
+                "id": "s",
+                "component_id": "SMD",
+                "label": "s",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "t",
+                "component_id": "THT",
+                "label": "t",
+                "x": 10.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "a",
+                "component_id": "external",
+                "label": "a",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "b",
+                "component_id": "external",
+                "label": "b",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "m",
+                "component_id": "module",
+                "label": "m",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "c",
+                "component_id": "external",
+                "label": "c",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              }
+            ],
+            "nets": [
+              {
+                "id": "n1",
+                "name": "SIG",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "s",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "t",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "a",
+                    "pin": "1"
+                  }
+                ]
+              },
+              {
+                "id": "n2",
+                "name": "GND",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "b",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "m",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "c",
+                    "pin": "1"
+                  }
+                ]
+              }
+            ],
+            "enclosure": {
+              "seal_width": 0.0,
+              "seal_inset": 3.0,
+              "seal_depth": 1.0,
+              "seal_clearance": 0.1,
+              "lid_countersink_diameter": 0.0,
+              "lid_countersink_depth": 1.0,
+              "corner_radius": 0.0,
+              "inner_corner_radius": -1.0,
+              "clearance": 0.4,
+              "wall": 1.8,
+              "floor": 1.6,
+              "headroom": 3.0,
+              "support": 1.2,
+              "retention": false,
+              "retention_clearance": 0.25,
+              "retention_width": 1.2,
+              "lid": 1.8,
+              "lid_style": "lip",
+              "lip_height": 1.4,
+              "lid_clearance": 0.25,
+              "screw_diameter": 3.0,
+              "snap_beam_length": 12.0,
+              "snap_beam_thickness": 1.5,
+              "snap_beam_width": 10.0,
+              "snap_hook_depth": 0.8,
+              "hinge_pin_diameter": 3.0,
+              "cable_opening": null
+            },
+            "layout": {
+              "pcb_layers": 2,
+              "via_diameter": 0.8,
+              "via_drill": 0.4,
+              "min_annular_ring": 0.1,
+              "min_drill_clearance": 0.2,
+              "board_margin": 3.0,
+              "board_thickness": 1.6,
+              "track_width": 0.4,
+              "clearance": 0.35,
+              "pad_diameter": 1.3,
+              "wire_diameter": 1.2,
+              "wire_slack": 0.15,
+              "perf_pitch": 2.54,
+              "perf_tolerance": 0.25
+            },
+            "cad_objects": [
+              {
+                "id": "spacer-demo",
+                "name": "Distanziatore CAD indipendente",
+                "type": "cylinder",
+                "params": {
+                  "radius": 3,
+                  "height": 5
+                },
+                "position": [
+                  30,
+                  16,
+                  5
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ],
+                "color": "#83b2d8",
+                "visible": true,
+                "cuts": []
+              }
+            ],
+            "cad_templates": [],
+            "cad_assembly_templates": [],
+            "cad_assembly_instances": [],
+            "assistant_history": []
+          },
+          "recipe": {
+            "boards": [
+              {
+                "id": "BB",
+                "kind": "breadboard",
+                "rows": 4,
+                "columns": 10,
+                "pitch": 2.54,
+                "origin": [
+                  0.0,
+                  0.0,
+                  18.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 8.0,
+                "hole_diameter": null,
+                "split": 5,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              },
+              {
+                "id": "MF",
+                "kind": "perfboard",
+                "rows": 3,
+                "columns": 4,
+                "pitch": 2.54,
+                "origin": [
+                  56.0,
+                  0.0,
+                  0.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 1.6,
+                "hole_diameter": null,
+                "split": null,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              }
+            ],
+            "carriers": [
+              {
+                "id": "PCB",
+                "kind": "pcb",
+                "instances": [
+                  "s",
+                  "t"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "s",
+                      "pin": "1"
+                    },
+                    "mode": "internal"
+                  },
+                  {
+                    "endpoint": {
+                      "instance_id": "t",
+                      "pin": "1"
+                    },
+                    "mode": "solder"
+                  }
+                ],
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              },
+              {
+                "id": "MOD",
+                "kind": "module",
+                "instances": [
+                  "m"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "m",
+                      "pin": "1"
+                    },
+                    "mode": "plug"
+                  }
+                ],
+                "origin": [
+                  38.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              }
+            ],
+            "placements": [],
+            "mounts": [
+              {
+                "instance_id": "a",
+                "anchor": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "b",
+                "anchor": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "c",
+                "anchor": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              }
+            ],
+            "wires": [
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 1
+                },
+                "second": {
+                  "board": "PCB",
+                  "row": 0,
+                  "column": 1
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "t",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 4
+                },
+                "second": {
+                  "board": "MOD",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "jumper",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "m",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 3
+                },
+                "second": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": null
+              }
+            ]
+          },
+          "settings": {
+            "diameter": 1.0,
+            "clearance": 0.5,
+            "bend_radius": 3.0,
+            "max_length": 500.0,
+            "max_candidates": 800,
+            "max_bridge_span": 3.0,
+            "bridge_diameter": 0.6,
+            "case_clearance": 3.0,
+            "wall": 2.0,
+            "floor": 2.0,
+            "lid": 2.0,
+            "max_outer": [
+              300.0,
+              300.0,
+              150.0
+            ],
+            "supports": [],
+            "openings": [],
+            "allow_unmodeled": false
+          },
+          "placement": {
+            "center_mm": [
+              0.0,
+              0.0,
+              -35.0
+            ],
+            "angle_deg": 15.0,
+            "clearance_mm": 1.0,
+            "wall_mm": 2.0,
+            "cad_ids": [
+              "spacer-demo"
+            ],
+            "split": true
+          }
+        },
+        "electronics_center_mm": [
+          0.0,
+          0.0,
+          24.0
+        ]
+      },
+      "gasket": {
+        "centerline_mm": [
+          108.0,
+          72.0
+        ],
+        "groove_width_mm": 4.0,
+        "lower_depth_mm": 1.8,
+        "upper_depth_mm": 0.2,
+        "free_width_mm": 2.5,
+        "free_height_mm": 2.5,
+        "land_mm": 2.0
+      },
+      "hydraulic": null,
+      "closure_seats": [
+        {
+          "xy_mm": [
+            -80.0,
+            0.0
+          ],
+          "kind": "magnet",
+          "diameter_mm": 6.0,
+          "lower_depth_mm": 5.0,
+          "upper_depth_mm": 5.0,
+          "radial_clearance_mm": 0.25,
+          "axial_clearance_mm": 0.3
+        },
+        {
+          "xy_mm": [
+            80.0,
+            0.0
+          ],
+          "kind": "pin",
+          "diameter_mm": 6.0,
+          "lower_depth_mm": 5.0,
+          "upper_depth_mm": 5.0,
+          "radial_clearance_mm": 0.25,
+          "axial_clearance_mm": 0.3
+        }
+      ]
+    },
+    "mm_per_unit": 110,
+    "split_mm": -30.5,
+    "mounting": {
+      "snapshot": "6e3825515a4bee932651a5a5bbd7a70988dc48f4828d778ace38d25bc66fa536",
+      "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+      "mm_per_unit": 110,
+      "recipe": {
+        "cartridge": {
+          "width_mm": 94.0,
+          "depth_mm": 58.0,
+          "height_mm": 45.0,
+          "wall_mm": 2.5,
+          "floor_mm": 3.0,
+          "corner_mm": 4.0,
+          "lid_mm": 3.0,
+          "lip_depth_mm": 2.5,
+          "lip_wall_mm": 1.2,
+          "fit_clearance_mm": 0.35,
+          "screw_xy_mm": [
+            [
+              -38.0,
+              -20.0
+            ],
+            [
+              38.0,
+              -20.0
+            ],
+            [
+              -38.0,
+              20.0
+            ],
+            [
+              38.0,
+              20.0
+            ]
+          ],
+          "boss_diameter_mm": 7.0,
+          "screw_clearance_mm": 3.4,
+          "screw_pilot_mm": 2.6,
+          "screw_depth_mm": 8.0,
+          "head_diameter_mm": 6.0,
+          "head_depth_mm": 1.5,
+          "posts": [
+            {
+              "xy_mm": [
+                -19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                -19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            }
+          ],
+          "frame_opening_mm": [
+            48.0,
+            25.0
+          ],
+          "panel_overlap_mm": 2.0,
+          "panel_thickness_mm": 1.0,
+          "panel_clearance_mm": 0.25
+        },
+        "center_mm": [
+          0.0,
+          0.0,
+          -55.0
+        ],
+        "angle_deg": 15.0,
+        "installation_clearance_mm": 1.0,
+        "organic_wall_mm": 2.0,
+        "anchor_height_mm": 5.0,
+        "anchors": [
+          {
+            "xy_mm": [
+              0.0,
+              -20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          },
+          {
+            "xy_mm": [
+              0.0,
+              20.0
+            ],
+            "diameter_mm": 7.0,
+            "pilot_mm": 2.6,
+            "pilot_depth_mm": 3.0,
+            "clearance_mm": 3.4,
+            "head_diameter_mm": 6.0,
+            "head_height_mm": 3.0
+          }
+        ],
+        "electronics": {
+          "project": {
+            "id": "f6980e9b-370a-445a-8ea3-8d7cfe54a764",
+            "name": "Nuovo progetto",
+            "revision": 0,
+            "method": "jumper",
+            "package_mode": false,
+            "package_poses": {},
+            "spatial_cables": [],
+            "spatial_dependencies": null,
+            "components": [
+              {
+                "id": "SMD",
+                "name": "SMD",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "SMD",
+                  "filename": "SMD.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "smd",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [],
+                      "layers": [
+                        "F.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "THT",
+                "name": "THT",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": {
+                  "name": "THT",
+                  "filename": "THT.kicad_mod",
+                  "width": 2.0,
+                  "length": 2.0,
+                  "origin": [
+                    0.0,
+                    0.0
+                  ],
+                  "pads": [
+                    {
+                      "number": "1",
+                      "kind": "thru_hole",
+                      "shape": "circle",
+                      "x": 0.0,
+                      "y": 0.0,
+                      "width": 1.6,
+                      "length": 1.6,
+                      "rotation": 0.0,
+                      "drill": [
+                        0.8
+                      ],
+                      "layers": [
+                        "*.Cu"
+                      ]
+                    }
+                  ],
+                  "warnings": [],
+                  "provisional": false
+                },
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "external",
+                "name": "external",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              },
+              {
+                "id": "module",
+                "name": "module",
+                "width": 2.0,
+                "length": 2.0,
+                "height": 2.0,
+                "pcb_thickness": 1.0,
+                "source": "",
+                "verified": true,
+                "evidence": [],
+                "pins": [
+                  {
+                    "number": "1",
+                    "name": "1",
+                    "kind": "passive",
+                    "voltage": null,
+                    "x": 0.0,
+                    "y": 0.0,
+                    "evidence": null,
+                    "pad_evidence": null
+                  }
+                ],
+                "ports": [],
+                "footprint": null,
+                "step_model": null,
+                "datasheet_ids": [],
+                "keepouts": [],
+                "package_recipe": null
+              }
+            ],
+            "instances": [
+              {
+                "id": "s",
+                "component_id": "SMD",
+                "label": "s",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "t",
+                "component_id": "THT",
+                "label": "t",
+                "x": 10.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "a",
+                "component_id": "external",
+                "label": "a",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "b",
+                "component_id": "external",
+                "label": "b",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "m",
+                "component_id": "module",
+                "label": "m",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              },
+              {
+                "id": "c",
+                "component_id": "external",
+                "label": "c",
+                "x": 0.0,
+                "y": 0.0,
+                "rotation": 0,
+                "carrier": null,
+                "carrier_method": "pcb",
+                "cable_pins": [],
+                "internal_ports": [],
+                "placement_locked": false,
+                "elevation": 0.0
+              }
+            ],
+            "nets": [
+              {
+                "id": "n1",
+                "name": "SIG",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "s",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "t",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "a",
+                    "pin": "1"
+                  }
+                ]
+              },
+              {
+                "id": "n2",
+                "name": "GND",
+                "color": "#64b9e8",
+                "endpoints": [
+                  {
+                    "instance_id": "b",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "m",
+                    "pin": "1"
+                  },
+                  {
+                    "instance_id": "c",
+                    "pin": "1"
+                  }
+                ]
+              }
+            ],
+            "enclosure": {
+              "seal_width": 0.0,
+              "seal_inset": 3.0,
+              "seal_depth": 1.0,
+              "seal_clearance": 0.1,
+              "lid_countersink_diameter": 0.0,
+              "lid_countersink_depth": 1.0,
+              "corner_radius": 0.0,
+              "inner_corner_radius": -1.0,
+              "clearance": 0.4,
+              "wall": 1.8,
+              "floor": 1.6,
+              "headroom": 3.0,
+              "support": 1.2,
+              "retention": false,
+              "retention_clearance": 0.25,
+              "retention_width": 1.2,
+              "lid": 1.8,
+              "lid_style": "lip",
+              "lip_height": 1.4,
+              "lid_clearance": 0.25,
+              "screw_diameter": 3.0,
+              "snap_beam_length": 12.0,
+              "snap_beam_thickness": 1.5,
+              "snap_beam_width": 10.0,
+              "snap_hook_depth": 0.8,
+              "hinge_pin_diameter": 3.0,
+              "cable_opening": null
+            },
+            "layout": {
+              "pcb_layers": 2,
+              "via_diameter": 0.8,
+              "via_drill": 0.4,
+              "min_annular_ring": 0.1,
+              "min_drill_clearance": 0.2,
+              "board_margin": 3.0,
+              "board_thickness": 1.6,
+              "track_width": 0.4,
+              "clearance": 0.35,
+              "pad_diameter": 1.3,
+              "wire_diameter": 1.2,
+              "wire_slack": 0.15,
+              "perf_pitch": 2.54,
+              "perf_tolerance": 0.25
+            },
+            "cad_objects": [
+              {
+                "id": "spacer-demo",
+                "name": "Distanziatore CAD indipendente",
+                "type": "cylinder",
+                "params": {
+                  "radius": 3,
+                  "height": 5
+                },
+                "position": [
+                  30,
+                  16,
+                  5
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ],
+                "color": "#83b2d8",
+                "visible": true,
+                "cuts": []
+              }
+            ],
+            "cad_templates": [],
+            "cad_assembly_templates": [],
+            "cad_assembly_instances": [],
+            "assistant_history": []
+          },
+          "recipe": {
+            "boards": [
+              {
+                "id": "BB",
+                "kind": "breadboard",
+                "rows": 4,
+                "columns": 10,
+                "pitch": 2.54,
+                "origin": [
+                  0.0,
+                  0.0,
+                  18.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 8.0,
+                "hole_diameter": null,
+                "split": 5,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              },
+              {
+                "id": "MF",
+                "kind": "perfboard",
+                "rows": 3,
+                "columns": 4,
+                "pitch": 2.54,
+                "origin": [
+                  56.0,
+                  0.0,
+                  0.0
+                ],
+                "x_positions": null,
+                "y_positions": null,
+                "rotation": 0,
+                "margin": 2.0,
+                "thickness": 1.6,
+                "hole_diameter": null,
+                "split": null,
+                "groups": null,
+                "cuts": [],
+                "terminal_positions": null,
+                "terminal_modes": null,
+                "terminal_rect": null,
+                "terminal_height": 0.0
+              }
+            ],
+            "carriers": [
+              {
+                "id": "PCB",
+                "kind": "pcb",
+                "instances": [
+                  "s",
+                  "t"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "s",
+                      "pin": "1"
+                    },
+                    "mode": "internal"
+                  },
+                  {
+                    "endpoint": {
+                      "instance_id": "t",
+                      "pin": "1"
+                    },
+                    "mode": "solder"
+                  }
+                ],
+                "origin": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              },
+              {
+                "id": "MOD",
+                "kind": "module",
+                "instances": [
+                  "m"
+                ],
+                "terminals": [
+                  {
+                    "endpoint": {
+                      "instance_id": "m",
+                      "pin": "1"
+                    },
+                    "mode": "plug"
+                  }
+                ],
+                "origin": [
+                  38.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": 0
+              }
+            ],
+            "placements": [],
+            "mounts": [
+              {
+                "instance_id": "a",
+                "anchor": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "b",
+                "anchor": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              },
+              {
+                "instance_id": "c",
+                "anchor": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "anchor_pin": "1",
+                "source": "pins",
+                "rotation": 0,
+                "side": "top",
+                "tolerance": 0.15,
+                "lead_diameter": 0.6,
+                "standoff": 0.0
+              }
+            ],
+            "wires": [
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 0,
+                  "column": 1
+                },
+                "second": {
+                  "board": "PCB",
+                  "row": 0,
+                  "column": 1
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "t",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 4
+                },
+                "second": {
+                  "board": "MOD",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "jumper",
+                "first_terminal": null,
+                "second_terminal": {
+                  "instance_id": "m",
+                  "pin": "1"
+                }
+              },
+              {
+                "first": {
+                  "board": "BB",
+                  "row": 2,
+                  "column": 3
+                },
+                "second": {
+                  "board": "MF",
+                  "row": 0,
+                  "column": 0
+                },
+                "kind": "hybrid_wire",
+                "first_terminal": null,
+                "second_terminal": null
+              }
+            ]
+          },
+          "settings": {
+            "diameter": 1.0,
+            "clearance": 0.5,
+            "bend_radius": 3.0,
+            "max_length": 500.0,
+            "max_candidates": 800,
+            "max_bridge_span": 3.0,
+            "bridge_diameter": 0.6,
+            "case_clearance": 3.0,
+            "wall": 2.0,
+            "floor": 2.0,
+            "lid": 2.0,
+            "max_outer": [
+              300.0,
+              300.0,
+              150.0
+            ],
+            "supports": [],
+            "openings": [],
+            "allow_unmodeled": false
+          },
+          "placement": {
+            "center_mm": [
+              0.0,
+              0.0,
+              -35.0
+            ],
+            "angle_deg": 15.0,
+            "clearance_mm": 1.0,
+            "wall_mm": 2.0,
+            "cad_ids": [
+              "spacer-demo"
+            ],
+            "split": true
+          }
+        },
+        "electronics_center_mm": [
+          0.0,
+          0.0,
+          24.0
+        ]
+      },
+      "cartridge": {
+        "recipe": {
+          "width_mm": 94.0,
+          "depth_mm": 58.0,
+          "height_mm": 45.0,
+          "wall_mm": 2.5,
+          "floor_mm": 3.0,
+          "corner_mm": 4.0,
+          "lid_mm": 3.0,
+          "lip_depth_mm": 2.5,
+          "lip_wall_mm": 1.2,
+          "fit_clearance_mm": 0.35,
+          "screw_xy_mm": [
+            [
+              -38.0,
+              -20.0
+            ],
+            [
+              38.0,
+              -20.0
+            ],
+            [
+              -38.0,
+              20.0
+            ],
+            [
+              38.0,
+              20.0
+            ]
+          ],
+          "boss_diameter_mm": 7.0,
+          "screw_clearance_mm": 3.4,
+          "screw_pilot_mm": 2.6,
+          "screw_depth_mm": 8.0,
+          "head_diameter_mm": 6.0,
+          "head_depth_mm": 1.5,
+          "posts": [
+            {
+              "xy_mm": [
+                -19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                -19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                -20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            },
+            {
+              "xy_mm": [
+                19.0,
+                20.0
+              ],
+              "diameter_mm": 6.0,
+              "height_mm": 5.0,
+              "pilot_mm": 2.5,
+              "pilot_depth_mm": 3.0
+            }
+          ],
+          "frame_opening_mm": [
+            48.0,
+            25.0
+          ],
+          "panel_overlap_mm": 2.0,
+          "panel_thickness_mm": 1.0,
+          "panel_clearance_mm": 0.25
+        },
+        "outer_size_mm": [
+          94.0,
+          58.0,
+          48.0
+        ],
+        "internal_size_mm": [
+          89.0,
+          53.0,
+          42.0
+        ],
+        "screw_count": 4,
+        "post_count": 4,
+        "volumes_mm3": {
+          "body": 53436.6731539802,
+          "lid": 12968.287118176162,
+          "panel": 1507.9999999999998
+        },
+        "nominal_assembly_interference_mm3": 0.0,
+        "screw_probes_verified": true,
+        "organic_attachment_verified": false,
+        "note": "Cartuccia CAD indipendente; fori pilota non filettati, pannello opzionale senza ritenzione, non verifica resistenza, tenuta o montaggio reale.",
+        "anchor_floor_holes": 2
+      },
+      "pocket_mm": [
+        96.0,
+        60.0,
+        54.0
+      ],
+      "rotation": [
+        [
+          0.9659258262890683,
+          -0.25881904510252074,
+          0.0
+        ],
+        [
+          0.25881904510252074,
+          0.9659258262890683,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translation_mm": [
+        0.0,
+        0.0,
+        -79.0
+      ],
+      "split_mm": -30.5,
+      "split": {
+        "before": {
+          "faces": 7332,
+          "vertices": 3670,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_edges": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "closed_edge_manifold": true,
+          "signed_volume_local3": 4.44668430021846
+        },
+        "positive": {
+          "faces": 3382,
+          "vertices": 1693,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_edges": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "closed_edge_manifold": true,
+          "signed_volume_local3": 2.4871634139119823,
+          "cap_faces": 128,
+          "contours": 2
+        },
+        "negative": {
+          "faces": 4462,
+          "vertices": 2233,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_edges": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "closed_edge_manifold": true,
+          "signed_volume_local3": 1.9595208862064133,
+          "cap_faces": 128,
+          "contours": 2
+        },
+        "volume_error_local3": 1.0006484529867521e-10,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset": -0.2772727272727273
+      },
+      "cavity": {
+        "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+        "options": {
+          "wall_mm": 2.0,
+          "partition_mm": 2.0,
+          "cavities": [
+            {
+              "id": "mounting-cartridge",
+              "name": "Sede cartuccia removibile",
+              "kind": "box",
+              "center_mm": [
+                0.0,
+                0.0,
+                -55.0
+              ],
+              "size_mm": [
+                94.0,
+                58.0,
+                48.0
+              ],
+              "clearance_mm": 1.0,
+              "angle_deg": 15.0,
+              "support_height_mm": 5.0,
+              "posts": [
+                {
+                  "xy_mm": [
+                    0.0,
+                    -20.0
+                  ],
+                  "diameter_mm": 7.0,
+                  "pilot_mm": 2.6,
+                  "pilot_depth_mm": 3.0
+                },
+                {
+                  "xy_mm": [
+                    0.0,
+                    20.0
+                  ],
+                  "diameter_mm": 7.0,
+                  "pilot_mm": 2.6,
+                  "pilot_depth_mm": 3.0
+                }
+              ]
+            }
+          ]
+        },
+        "mm_per_unit": 110,
+        "cavities": [
+          {
+            "id": "mounting-cartridge",
+            "name": "Sede cartuccia removibile",
+            "component_center_mm": [
+              0.0,
+              0.0,
+              -55.0
+            ],
+            "component_size_mm": [
+              94.0,
+              58.0,
+              48.0
+            ],
+            "support_height_mm": 5.0,
+            "bounds_mm": [
+              [
+                -54.129011014950905,
+                -41.401088953593046,
+                -84.0
+              ],
+              [
+                54.129011014950905,
+                41.401088953593046,
+                -30.0
+              ]
+            ],
+            "removed_mm3": 310687.19957574946,
+            "cad_void_mm3": 310687.01064944273,
+            "posts": 2,
+            "pilot_holes": 2,
+            "winding": 1.0
+          }
+        ],
+        "source_volume_mm3": 6229224.003166519,
+        "material_volume_mm3": 5918536.803590771,
+        "removed_mm3": 310687.19957574946,
+        "topology": {
+          "faces": 7332,
+          "vertices": 3670,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_edges": 0,
+          "degenerate_faces": 0,
+          "duplicate_faces": 0,
+          "closed_edge_manifold": true,
+          "signed_volume_local3": 4.44668430021846
+        },
+        "texture_preserved": true,
+        "note": "Vani sigillati CAD tessellati; geometria esterna e UV invariate. Margini AABB conservativi, non certificazione globale. Apertura per montaggio con taglio separato; fori pilota nominali, non filettati. Nessun controllo di montabilit\u00e0, tenuta o resistenza."
+      },
+      "electronics": {
+        "spatial_snapshot": "dc9aed0a3f230eaa360747f5b9c582acc2a31a023a14e9584d0e368b8eced315",
+        "project_id": "f6980e9b-370a-445a-8ea3-8d7cfe54a764",
+        "project_revision": 0,
+        "assembly_size_mm": [
+          69.62,
+          26.075665415878568,
+          30.15133083175714
+        ],
+        "translation_in_cartridge_mm": [
+          -30.810000000000002,
+          -5.962167292060715,
+          15.799999999999999
+        ],
+        "entries": [
+          {
+            "id": "board:BB",
+            "kind": "board",
+            "bounds": [
+              -32.81,
+              -7.962167292060715,
+              25.799999999999997,
+              -5.950000000000003,
+              3.657832707939286,
+              33.8
+            ]
+          },
+          {
+            "id": "board:MF",
+            "kind": "board",
+            "bounds": [
+              23.189999999999998,
+              -7.962167292060715,
+              14.2,
+              34.81,
+              1.117832707939285,
+              15.799999999999999
+            ]
+          },
+          {
+            "id": "board:PCB",
+            "kind": "board",
+            "bounds": [
+              -34.81,
+              -9.962167292060716,
+              14.2,
+              -16.810000000000002,
+              -1.9621672920607152,
+              17.799999999999997
+            ]
+          },
+          {
+            "id": "board:MOD",
+            "kind": "board",
+            "bounds": [
+              6.189999999999998,
+              -6.962167292060715,
+              13.799999999999999,
+              8.189999999999998,
+              -4.962167292060715,
+              15.799999999999999
+            ]
+          },
+          {
+            "id": "body:a",
+            "kind": "body",
+            "bounds": [
+              -31.810000000000002,
+              -6.962167292060715,
+              33.8,
+              -29.810000000000002,
+              -4.962167292060715,
+              35.8
+            ]
+          },
+          {
+            "id": "body:b",
+            "kind": "body",
+            "bounds": [
+              -31.810000000000002,
+              -1.882167292060715,
+              33.8,
+              -29.810000000000002,
+              0.11783270793928491,
+              35.8
+            ]
+          },
+          {
+            "id": "body:c",
+            "kind": "body",
+            "bounds": [
+              24.189999999999998,
+              -6.962167292060715,
+              15.799999999999999,
+              26.189999999999998,
+              -4.962167292060715,
+              17.799999999999997
+            ]
+          },
+          {
+            "id": "wire:0",
+            "kind": "wire",
+            "bounds": [
+              -29.29566541587857,
+              -13.037832707939284,
+              8.92433458412143,
+              -19.78433458412143,
+              -4.936501876182145,
+              39.07566541587857
+            ],
+            "centerline": [
+              [
+                -28.270000000000003,
+                -5.962167292060715,
+                33.8
+              ],
+              [
+                -28.270000000000003,
+                -5.962167292060715,
+                35.05
+              ],
+              [
+                -28.270000000000003,
+                -6.06438981319351,
+                35.826457135307564
+              ],
+              [
+                -28.270000000000003,
+                -6.364091080707399,
+                36.55
+              ],
+              [
+                -28.270000000000003,
+                -6.840846948501072,
+                37.17132034355964
+              ],
+              [
+                -28.270000000000003,
+                -7.462167292060714,
+                37.64807621135331
+              ],
+              [
+                -28.270000000000003,
+                -8.185710156753153,
+                37.9477774788672
+              ],
+              [
+                -28.270000000000003,
+                -8.962167292060716,
+                38.05
+              ],
+              [
+                -28.270000000000003,
+                -9.012167292060715,
+                38.05
+              ],
+              [
+                -28.270000000000003,
+                -9.788624427368278,
+                37.9477774788672
+              ],
+              [
+                -28.270000000000003,
+                -10.512167292060717,
+                37.64807621135331
+              ],
+              [
+                -28.270000000000003,
+                -11.133487635620359,
+                37.17132034355964
+              ],
+              [
+                -28.270000000000003,
+                -11.610243503414033,
+                36.55
+              ],
+              [
+                -28.270000000000003,
+                -11.909944770927922,
+                35.826457135307564
+              ],
+              [
+                -28.270000000000003,
+                -12.012167292060717,
+                35.05
+              ],
+              [
+                -28.270000000000003,
+                -12.012167292060715,
+                12.95
+              ],
+              [
+                -28.270000000000003,
+                -11.90994477092792,
+                12.173542864692436
+              ],
+              [
+                -28.270000000000003,
+                -11.610243503414031,
+                11.45
+              ],
+              [
+                -28.270000000000003,
+                -11.133487635620359,
+                10.828679656440357
+              ],
+              [
+                -28.270000000000003,
+                -10.512167292060717,
+                10.351923788646683
+              ],
+              [
+                -28.270000000000003,
+                -9.788624427368276,
+                10.052222521132794
+              ],
+              [
+                -28.270000000000003,
+                -9.012167292060715,
+                9.95
+              ],
+              [
+                -28.270000000000003,
+                -8.962167292060714,
+                9.95
+              ],
+              [
+                -28.167777478867208,
+                -8.185710156753153,
+                9.95
+              ],
+              [
+                -27.86807621135332,
+                -7.462167292060714,
+                9.95
+              ],
+              [
+                -27.391320343559645,
+                -6.840846948501072,
+                9.95
+              ],
+              [
+                -26.770000000000003,
+                -6.364091080707398,
+                9.95
+              ],
+              [
+                -26.046457135307563,
+                -6.064389813193509,
+                9.95
+              ],
+              [
+                -25.270000000000003,
+                -5.962167292060714,
+                9.95
+              ],
+              [
+                -23.810000000000002,
+                -5.962167292060715,
+                9.95
+              ],
+              [
+                -23.03354286469244,
+                -5.962167292060715,
+                10.052222521132794
+              ],
+              [
+                -22.310000000000002,
+                -5.962167292060715,
+                10.351923788646683
+              ],
+              [
+                -21.68867965644036,
+                -5.962167292060715,
+                10.828679656440357
+              ],
+              [
+                -21.211923788646686,
+                -5.962167292060715,
+                11.45
+              ],
+              [
+                -20.912222521132797,
+                -5.962167292060715,
+                12.173542864692436
+              ],
+              [
+                -20.810000000000002,
+                -5.962167292060715,
+                12.95
+              ],
+              [
+                -20.810000000000002,
+                -5.962167292060715,
+                14.2
+              ]
+            ],
+            "diameter": 1.0,
+            "length_mm": 49.72194490192345
+          },
+          {
+            "id": "wire:1",
+            "kind": "wire",
+            "bounds": [
+              -21.67566541587857,
+              -13.037832707939284,
+              14.77433458412143,
+              8.215665415878568,
+              0.14349812381785387,
+              39.07566541587857
+            ],
+            "centerline": [
+              [
+                -20.650000000000002,
+                -0.8821672920607151,
+                33.8
+              ],
+              [
+                -20.650000000000002,
+                -0.8821672920607151,
+                35.05
+              ],
+              [
+                -20.650000000000002,
+                -0.98438981319351,
+                35.826457135307564
+              ],
+              [
+                -20.650000000000002,
+                -1.284091080707399,
+                36.55
+              ],
+              [
+                -20.650000000000002,
+                -1.7608469485010723,
+                37.17132034355964
+              ],
+              [
+                -20.650000000000002,
+                -2.3821672920607146,
+                37.64807621135331
+              ],
+              [
+                -20.650000000000002,
+                -3.105710156753153,
+                37.9477774788672
+              ],
+              [
+                -20.650000000000002,
+                -3.882167292060715,
+                38.05
+              ],
+              [
+                -20.650000000000002,
+                -9.012167292060715,
+                38.05
+              ],
+              [
+                -20.547777478867207,
+                -9.788624427368278,
+                38.05
+              ],
+              [
+                -20.248076211353318,
+                -10.512167292060717,
+                38.05
+              ],
+              [
+                -19.771320343559644,
+                -11.133487635620359,
+                38.05
+              ],
+              [
+                -19.150000000000002,
+                -11.610243503414033,
+                38.05
+              ],
+              [
+                -18.426457135307565,
+                -11.909944770927922,
+                38.05
+              ],
+              [
+                -17.650000000000002,
+                -12.012167292060717,
+                38.05
+              ],
+              [
+                4.189999999999998,
+                -12.012167292060715,
+                38.05
+              ],
+              [
+                4.966457135307557,
+                -11.90994477092792,
+                38.05
+              ],
+              [
+                5.689999999999998,
+                -11.610243503414031,
+                38.05
+              ],
+              [
+                6.311320343559643,
+                -11.133487635620359,
+                38.05
+              ],
+              [
+                6.788076211353314,
+                -10.512167292060717,
+                38.05
+              ],
+              [
+                7.087777478867203,
+                -9.788624427368276,
+                38.05
+              ],
+              [
+                7.189999999999998,
+                -9.012167292060715,
+                38.05
+              ],
+              [
+                7.189999999999998,
+                -8.962167292060714,
+                38.05
+              ],
+              [
+                7.189999999999998,
+                -8.185710156753153,
+                37.9477774788672
+              ],
+              [
+                7.189999999999998,
+                -7.462167292060714,
+                37.64807621135331
+              ],
+              [
+                7.189999999999998,
+                -6.840846948501072,
+                37.17132034355964
+              ],
+              [
+                7.189999999999998,
+                -6.364091080707398,
+                36.55
+              ],
+              [
+                7.189999999999998,
+                -6.064389813193509,
+                35.826457135307564
+              ],
+              [
+                7.189999999999998,
+                -5.962167292060714,
+                35.05
+              ],
+              [
+                7.189999999999998,
+                -5.962167292060715,
+                15.799999999999999
+              ]
+            ],
+            "diameter": 1.0,
+            "length_mm": 66.36955592153876
+          },
+          {
+            "id": "wire:2",
+            "kind": "wire",
+            "bounds": [
+              -24.215665415878572,
+              -13.037832707939284,
+              8.92433458412143,
+              26.21566541587857,
+              0.14349812381785387,
+              39.07566541587857
+            ],
+            "centerline": [
+              [
+                -23.19,
+                -0.8821672920607151,
+                33.8
+              ],
+              [
+                -23.19,
+                -0.8821672920607151,
+                35.05
+              ],
+              [
+                -23.19,
+                -0.98438981319351,
+                35.826457135307564
+              ],
+              [
+                -23.19,
+                -1.284091080707399,
+                36.55
+              ],
+              [
+                -23.19,
+                -1.7608469485010723,
+                37.17132034355964
+              ],
+              [
+                -23.19,
+                -2.3821672920607146,
+                37.64807621135331
+              ],
+              [
+                -23.19,
+                -3.105710156753153,
+                37.9477774788672
+              ],
+              [
+                -23.19,
+                -3.882167292060715,
+                38.05
+              ],
+              [
+                -23.19,
+                -9.012167292060715,
+                38.05
+              ],
+              [
+                -23.19,
+                -9.788624427368278,
+                37.9477774788672
+              ],
+              [
+                -23.19,
+                -10.512167292060717,
+                37.64807621135331
+              ],
+              [
+                -23.19,
+                -11.133487635620359,
+                37.17132034355964
+              ],
+              [
+                -23.19,
+                -11.610243503414033,
+                36.55
+              ],
+              [
+                -23.19,
+                -11.909944770927922,
+                35.826457135307564
+              ],
+              [
+                -23.19,
+                -12.012167292060717,
+                35.05
+              ],
+              [
+                -23.19,
+                -12.012167292060715,
+                12.95
+              ],
+              [
+                -23.087777478867206,
+                -12.012167292060715,
+                12.173542864692436
+              ],
+              [
+                -22.788076211353317,
+                -12.012167292060715,
+                11.45
+              ],
+              [
+                -22.311320343559643,
+                -12.012167292060715,
+                10.828679656440357
+              ],
+              [
+                -21.69,
+                -12.012167292060715,
+                10.351923788646683
+              ],
+              [
+                -20.966457135307564,
+                -12.012167292060715,
+                10.052222521132794
+              ],
+              [
+                -20.19,
+                -12.012167292060715,
+                9.95
+              ],
+              [
+                22.189999999999998,
+                -12.012167292060715,
+                9.95
+              ],
+              [
+                22.966457135307557,
+                -11.90994477092792,
+                9.95
+              ],
+              [
+                23.689999999999998,
+                -11.610243503414031,
+                9.95
+              ],
+              [
+                24.311320343559643,
+                -11.133487635620359,
+                9.95
+              ],
+              [
+                24.788076211353314,
+                -10.512167292060717,
+                9.95
+              ],
+              [
+                25.087777478867203,
+                -9.788624427368276,
+                9.95
+              ],
+              [
+                25.189999999999998,
+                -9.012167292060715,
+                9.95
+              ],
+              [
+                25.189999999999998,
+                -8.962167292060714,
+                9.95
+              ],
+              [
+                25.189999999999998,
+                -8.185710156753153,
+                10.052222521132794
+              ],
+              [
+                25.189999999999998,
+                -7.462167292060714,
+                10.351923788646683
+              ],
+              [
+                25.189999999999998,
+                -6.840846948501072,
+                10.828679656440357
+              ],
+              [
+                25.189999999999998,
+                -6.364091080707398,
+                11.45
+              ],
+              [
+                25.189999999999998,
+                -6.064389813193509,
+                12.173542864692436
+              ],
+              [
+                25.189999999999998,
+                -5.962167292060714,
+                12.95
+              ],
+              [
+                25.189999999999998,
+                -5.962167292060715,
+                14.2
+              ]
+            ],
+            "diameter": 1.0,
+            "length_mm": 95.72194490192345
+          },
+          {
+            "id": "cad:spacer-demo",
+            "kind": "cad",
+            "bounds": [
+              -3.8100000000000023,
+              7.037832707939285,
+              18.299999999999997,
+              2.1899999999999977,
+              13.037832707939284,
+              23.299999999999997
+            ]
+          }
+        ],
+        "nominal_envelopes_clear": true
+      },
+      "organic_attachment_verified": false,
+      "anchor_geometry_verified": true,
+      "anchor_count": 2,
+      "note": "Sede nuova per cartuccia removibile; appoggi integrali opzionali con piloti ciechi e fori passanti allineati nel fondo. Viti reali, ritenzione, accesso utensili e resistenza non verificati. Le due met\u00e0 organiche non sono fissate fra loro. Sorgente texturizzata conservata."
+    },
+    "split": {
+      "before": {
+        "faces": 8196,
+        "vertices": 4106,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 4.44402219441493
+      },
+      "positive": {
+        "faces": 4690,
+        "vertices": 2347,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 2.4866978748568207,
+        "cap_faces": 568,
+        "contours": 6
+      },
+      "negative": {
+        "faces": 5770,
+        "vertices": 2887,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 1.9573243194846661,
+        "cap_faces": 568,
+        "contours": 6
+      },
+      "volume_error_local3": 7.344258534658366e-11,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "offset": -0.2772727272727273
+    },
+    "hydraulic": null,
+    "gland_volume_mm3": 2879.999999999999,
+    "removed_mm3": 2879.9974372846987,
+    "free_volume_mm3": 2250.0000000000036,
+    "nominal_squeeze_pct": 19.999999999999996,
+    "nominal_fill_pct": 78.12500000000014,
+    "installed_proxy_width_mm": 3.125,
+    "groove_verified": true,
+    "closure_seats": [
+      {
+        "id": "seal-closure-1",
+        "kind": "magnet",
+        "center_xy_mm": [
+          -77.27406610312546,
+          -20.70552360820166
+        ],
+        "socket_diameter_mm": 6.5,
+        "lower_depth_mm": 5.0,
+        "upper_depth_mm": 5.0
+      },
+      {
+        "id": "seal-closure-2",
+        "kind": "pin",
+        "center_xy_mm": [
+          77.27406610312546,
+          20.70552360820166
+        ],
+        "socket_diameter_mm": 6.5,
+        "lower_depth_mm": 5.0,
+        "upper_depth_mm": 5.0
+      }
+    ],
+    "closure_geometry_verified": true,
+    "texture_preserved": true,
+    "seal_verified": false,
+    "note": "Gola rettangolare continua, compressione nominale e proxy incomprimibile. Nessuna certificazione di tenuta, pressione, materiale, carico o serraggio. Canale opzionale sigillato e separato dal vano, non collegato a porte esterne."
+  },
+  "channel_cad_before_trim": {
+    "recipe": {
+      "points_mm": [
+        [
+          -18.0,
+          0.0,
+          -138.0
+        ],
+        [
+          -18.0,
+          0.0,
+          -100.0
+        ],
+        [
+          18.0,
+          0.0,
+          -100.0
+        ],
+        [
+          18.0,
+          0.0,
+          -138.0
+        ]
+      ],
+      "inner_diameter_mm": 4.0,
+      "wall_mm": 2.0,
+      "bend_radius_mm": 6.0,
+      "separation_mm": 2.0
+    },
+    "centerline_mm": 106.84955592153875,
+    "bends": 2,
+    "bend_radius_mm": 6.0,
+    "ports": [
+      {
+        "point_mm": [
+          -18.0,
+          0.0,
+          -138.0
+        ],
+        "outward": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 12.566370614359172
+      },
+      {
+        "point_mm": [
+          18.0,
+          0.0,
+          -138.0
+        ],
+        "outward": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "area_mm2": 12.566370614359172
+      }
+    ],
+    "open_ports": true,
+    "port_probe_verified": true,
+    "lumen_volume_mm3": 1342.7111196897522,
+    "material_volume_mm3": 4028.1333590692575,
+    "note": "Sweep CAD circolare tangente, diametro uniforme, senza ramificazioni. Nessuna certificazione di tenuta, portata o pressione."
+  },
+  "retained_centerline_mm": 90.84955592153875,
+  "retained_lumen_cad_mm3": 1141.6491898600054,
+  "trimmed_material_mm3": 2333398.636554432,
+  "body_removed_mm3": 271800.0326796584,
+  "nominal_gasket_squeeze_pct": 20.000000000000007,
+  "nominal_gasket_fill_pct": 87.5,
+  "note": "Flange forate e piloti ciechi allineati; predisposizione geometrica al serraggio, ferramenta e filettature non selezionate. Guarnizioni proxy, nessuna verifica di forza, pressione o tenuta. Originale intatto. Non combinato con cerniera.",
+  "reimport_volumes_mm3": {
+    "organic-body.stl": 2333398.7095311573,
+    "organic-lid.stl": 3309794.8428863822,
+    "port-1.step": 2213.4719359398323,
+    "port-1.stl": 2212.151314454959,
+    "gasket-1.step": 52.77875658030919,
+    "gasket-1.stl": 52.747133533606814,
+    "port-2.step": 2213.4719359398323,
+    "port-2.stl": 2212.1513349606516,
+    "gasket-2.step": 52.77875658030919,
+    "gasket-2.stl": 52.7471289747916,
+    "cartridge-body.step": 53436.673153975906,
+    "cartridge-body.stl": 53431.5477543417,
+    "cartridge-lid.step": 12968.287118174932,
+    "cartridge-lid.stl": 12968.33052082945,
+    "cartridge-panel.step": 1507.999999999592,
+    "cartridge-panel.stl": 1507.9999936863096,
+    "gasket-perimeter-free.step": 2249.999999998936,
+    "gasket-perimeter-free.stl": 2250.000229670841,
+    "gasket-perimeter-proxy.step": 2249.999999998837,
+    "gasket-perimeter-proxy.stl": 2250.0001541957026,
+    "seal-closure-1-magnet-lower.step": 132.88936924684825,
+    "seal-closure-1-magnet-upper.step": 132.88936924684825,
+    "seal-closure-2-pin.step": 265.77873849369666
+  }
+}

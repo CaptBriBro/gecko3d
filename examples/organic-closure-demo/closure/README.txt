@@ -1,0 +1,1 @@
+Due metà organiche in mm locali. Hardware-reference: ingombri nominali di perni e magneti, non magneti stampabili. Cartuccia invariata: esportare separatamente con dev.8.1. REFERENCE-only non stampabile. Ritenzione, polarità, forza, tenuta e resistenza non certificate.

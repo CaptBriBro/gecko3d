@@ -1,0 +1,12 @@
+accessories-01-vent_grille verified
+accessories-02-test_tube_holder verified
+accessories-03-sensor_bezel verified
+Arena: quattro lastre nominali indipendenti in guide inferiore e superiore, quattro piloti nei montanti e cornice avvitabile. Sportello appoggiato, non bloccato.
+Guide laterali dal basso e passaggi indipendenti. Raccordi non strutturali. Ferramenta, tenuta, ventilazione, lavorazione delle lastre e sicurezza anti-fuga non validate.
+arena-01-body verified
+arena-02-roof_frame verified
+arena-03-lid verified
+arena-04-sheet_front verified
+arena-05-sheet_back verified
+arena-06-sheet_left verified
+arena-07-sheet_right verified

@@ -1,0 +1,132 @@
+{
+  "kind": "mixed",
+  "entities": [
+    {
+      "kind": "segment",
+      "id": "bottom",
+      "start": [
+        -5,
+        0
+      ],
+      "end": [
+        5,
+        0
+      ]
+    },
+    {
+      "kind": "arc",
+      "id": "right",
+      "center": [
+        5,
+        5
+      ],
+      "radius": 5,
+      "start_angle": -90,
+      "sweep": 180
+    },
+    {
+      "kind": "segment",
+      "id": "top",
+      "start": [
+        5,
+        10
+      ],
+      "end": [
+        -5,
+        10
+      ]
+    },
+    {
+      "kind": "arc",
+      "id": "left",
+      "center": [
+        -5,
+        5
+      ],
+      "radius": 5,
+      "start_angle": 90,
+      "sweep": 180
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "tangent",
+      "a": "bottom",
+      "b": "right"
+    },
+    {
+      "kind": "tangent",
+      "a": "right",
+      "b": "top"
+    },
+    {
+      "kind": "tangent",
+      "a": "top",
+      "b": "left"
+    },
+    {
+      "kind": "tangent",
+      "a": "left",
+      "b": "bottom"
+    },
+    {
+      "kind": "fix",
+      "a": {
+        "entity": "bottom",
+        "point": "start"
+      },
+      "point": [
+        -5,
+        0
+      ]
+    },
+    {
+      "kind": "horizontal",
+      "a": "bottom"
+    },
+    {
+      "kind": "length",
+      "a": "bottom",
+      "value": 10
+    },
+    {
+      "kind": "radius",
+      "a": "right",
+      "value": 5
+    },
+    {
+      "kind": "radius",
+      "a": "left",
+      "value": 5
+    },
+    {
+      "kind": "fix",
+      "a": {
+        "entity": "hole",
+        "point": "center"
+      },
+      "point": [
+        0,
+        5
+      ]
+    },
+    {
+      "kind": "radius",
+      "a": "hole",
+      "value": 2
+    }
+  ],
+  "holes": [
+    [
+      {
+        "kind": "circle",
+        "id": "hole",
+        "center": [
+          0,
+          5
+        ],
+        "radius": 2
+      }
+    ]
+  ]
+}

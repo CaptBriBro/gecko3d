@@ -1,0 +1,6 @@
+tsc -p /tmp/f173-tsconfig.json: exit 0, nessun errore.
+
+> forma-maker-studio@2.19.0-dev.17.2 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

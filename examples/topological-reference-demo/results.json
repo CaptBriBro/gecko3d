@@ -1,0 +1,104 @@
+{
+  "before": {
+    "body_id": "2883865a-7536-4064-be27-fcb1da631454",
+    "width_mm": 20.0,
+    "anchor_mm": [
+      -5.0,
+      0.0,
+      4.0
+    ],
+    "volume_mm3": 430.4292036732051,
+    "surface_mm2": 558.2831853071795,
+    "reference": {
+      "fractions": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "anchor": {
+        "version": 1,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "plane_fraction": 1.0,
+        "footprint": [
+          0.15,
+          0.35,
+          0.3,
+          0.7
+        ],
+        "outer_edges": [
+          "LINE",
+          "LINE",
+          "LINE",
+          "LINE"
+        ],
+        "inner_edges": []
+      }
+    },
+    "step_valid": true,
+    "step_volume_mm3": 430.4292036732048
+  },
+  "after": {
+    "body_id": "2883865a-7536-4064-be27-fcb1da631454",
+    "width_mm": 30,
+    "anchor_mm": [
+      -5.0,
+      0.0,
+      4.0
+    ],
+    "volume_mm3": 630.429203673205,
+    "surface_mm2": 798.2831853071796,
+    "reference": {
+      "fractions": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "anchor": {
+        "version": 1,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "plane_fraction": 1.0,
+        "footprint": [
+          0.15,
+          0.35,
+          0.3,
+          0.7
+        ],
+        "outer_edges": [
+          "LINE",
+          "LINE",
+          "LINE",
+          "LINE"
+        ],
+        "inner_edges": []
+      }
+    },
+    "step_valid": true,
+    "step_volume_mm3": 630.4292036732048
+  }
+}

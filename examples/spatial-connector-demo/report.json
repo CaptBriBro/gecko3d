@@ -1,0 +1,216 @@
+{
+  "mating": {
+    "fixed": {
+      "instance_id": "a",
+      "name": "P",
+      "center": [
+        10.0,
+        0.0,
+        5.3
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width": 4.0,
+      "height": 3.0,
+      "confirmed": true,
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "moving_before": {
+      "instance_id": "b",
+      "name": "Q",
+      "center": [
+        50.93773259152775,
+        5.349863566309856,
+        10.947879140045988
+      ],
+      "normal": [
+        0.7697511313200572,
+        0.5389855446957562,
+        -0.3420201433256687
+      ],
+      "width": 4.0,
+      "height": 3.0,
+      "confirmed": true,
+      "up": [
+        0.573576436351046,
+        -0.8191520442889918,
+        5.753957801139251e-17
+      ]
+    },
+    "moving_after": {
+      "instance_id": "b",
+      "name": "Q",
+      "center": [
+        12.0,
+        -1.7335944463397024e-16,
+        5.3
+      ],
+      "normal": [
+        -1.0,
+        1.2246467991473532e-16,
+        -1.9679694718354963e-17
+      ],
+      "width": 4.0,
+      "height": 3.0,
+      "confirmed": true,
+      "up": [
+        -1.967969471835497e-17,
+        -5.695278560207501e-17,
+        1.0
+      ]
+    },
+    "gap": 2.0,
+    "warnings": [
+      "Allineamento geometrico nominale di centri, normali opposte e asse superiore. Compatibilità e profondità di innesto dichiarate dall’utente, non verificate.",
+      "Non è un vincolo permanente; nessuna modifica a netlist o ruoli porte interne. Nessuna verifica della traiettoria di inserimento."
+    ]
+  },
+  "route": {
+    "path": {
+      "name": "Cavo 1",
+      "points": [
+        [
+          -16.0,
+          0.0,
+          5.0
+        ],
+        [
+          -16.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "diameter": 1.0,
+      "clearance": 0.5
+    },
+    "report": {
+      "name": "Cavo 1",
+      "length_mm": 52.402,
+      "clear": true,
+      "obstacles": [],
+      "points": [
+        [
+          -16.0,
+          0.0,
+          5.0
+        ],
+        [
+          -16.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "diameter": 1.0
+    },
+    "expanded": 25,
+    "warnings": [
+      "Ricerca ortogonale conservativa su AABB dilatati, con controllo finale cilindri/sfere B-rep. Le cavità dei solidi possono risultare inaccessibili alla ricerca.",
+      "Punti liberi dichiarati, non terminali elettrici; nessuna verifica del raggio di curvatura, della flessibilità o delle collisioni cavo-cavo."
+    ]
+  },
+  "direct": {
+    "name": "direct",
+    "length_mm": 46.0,
+    "clear": false,
+    "obstacles": [
+      "a",
+      "b"
+    ],
+    "points": [
+      [
+        -16.0,
+        0.0,
+        5.0
+      ],
+      [
+        30.0,
+        0.0,
+        5.0
+      ]
+    ],
+    "diameter": 1.0
+  },
+  "case": {
+    "outer_dimensions": [
+      58.0,
+      26.0,
+      18.001
+    ],
+    "printable_ids": [
+      "3d931c0f-d6bf-5fcd-a0c5-ff67e94cc7fb",
+      "3c72c5e2-662a-5b1b-9c2c-029603c7a694"
+    ],
+    "mounting": {
+      "supports": [],
+      "guides": [],
+      "openings": [],
+      "warnings": [],
+      "extraction": [],
+      "cables": []
+    },
+    "warnings": [
+      "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+      "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+      "Il coperchio è in posa montata; rigenerazione non automatica."
+    ]
+  },
+  "stored_cable": [
+    {
+      "name": "Cavo 1",
+      "length_mm": 52.402,
+      "clear": true,
+      "obstacles": [],
+      "points": [
+        [
+          -16.0,
+          0.0,
+          5.0
+        ],
+        [
+          -16.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          1.799
+        ],
+        [
+          30.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "diameter": 1.0,
+      "complete": true
+    }
+  ]
+}

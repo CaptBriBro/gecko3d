@@ -1,0 +1,1 @@
+Fermapannelli sopra il coperchio, piloti ciechi, viti non incluse; verificata interferenza con sollevamento verticale nominale, non montaggio o resistenza. Aumentare il vano organico se necessario; non integrato automaticamente nella sede dev.8.1.

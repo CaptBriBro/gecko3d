@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "projectId": "guided-electronics-demo",
+  "revision": 0,
+  "updated": "2026-01-01T00:00:00.000Z",
+  "data": {
+    "kind": "electronics-case",
+    "dims": {
+      "style": "lip",
+      "wall": 1.8,
+      "floor": 1.6,
+      "headroom": 8,
+      "clearance": 2,
+      "lid": 1.8
+    },
+    "accesses": [
+      {
+        "side": "back",
+        "shape": "rectangle",
+        "offset_mm": -8,
+        "bottom_mm": 7,
+        "width_mm": 6,
+        "height_mm": 4,
+        "margin_mm": 1
+      },
+      {
+        "side": "back",
+        "shape": "circle",
+        "offset_mm": 8,
+        "bottom_mm": 7,
+        "width_mm": 5,
+        "height_mm": 5,
+        "margin_mm": 1
+      }
+    ]
+  }
+}

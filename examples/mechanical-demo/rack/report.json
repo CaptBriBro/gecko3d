@@ -1,0 +1,17 @@
+{
+  "printable_ids": [
+    "eb43d153-90ad-5082-a427-ae38e39f7a49"
+  ],
+  "warnings": [
+    "Fianchi evolventi discretizzati; radice senza raccordo industriale, verificare accoppiamento, gioco, carichi e resistenza. La coppia è in posa nominale, non validata dinamicamente."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "eb43d153-90ad-5082-a427-ae38e39f7a49",
+      "name": "Cremagliera",
+      "role": null,
+      "assembly_pose": null
+    }
+  ]
+}

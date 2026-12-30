@@ -1,0 +1,21 @@
+{
+  "id": "44964c36-f509-50c1-b57e-0acf8da3b565",
+  "name": "Iride",
+  "version": 1,
+  "source": "generator",
+  "members": [],
+  "recipe": {
+    "kind": "iris",
+    "outer_diameter": 80.0,
+    "aperture": 40.0,
+    "blades": 4,
+    "plate_thickness": 3.0,
+    "blade_thickness": 1.0,
+    "pivot_diameter": 2.5,
+    "clearance": 0.25,
+    "driver_travel": 18.0,
+    "blade_swing": 50.0,
+    "layout": "assembly"
+  },
+  "bindings": {}
+}

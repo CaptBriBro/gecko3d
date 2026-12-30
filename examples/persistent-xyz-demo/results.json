@@ -1,0 +1,210 @@
+{
+  "before": {
+    "parts": {
+      "before-A-01-body": {
+        "volume_mm3": 88831.19761194027,
+        "step_volume_mm3": 88831.19761194068
+      },
+      "before-A-02-lid": {
+        "volume_mm3": 21997.4158799223,
+        "step_volume_mm3": 21997.415879922257
+      },
+      "before-B-03-body": {
+        "volume_mm3": 131937.1868149112,
+        "step_volume_mm3": 131937.18681489822
+      },
+      "before-B-04-roof_frame": {
+        "volume_mm3": 29731.235163162102,
+        "step_volume_mm3": 29731.235163162353
+      },
+      "before-B-05-lid": {
+        "volume_mm3": 21840.0,
+        "step_volume_mm3": 21840.0
+      },
+      "before-B-06-sheet_front": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "before-B-07-sheet_back": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "before-B-08-sheet_left": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "before-B-09-sheet_right": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "before-C-10-base": {
+        "volume_mm3": 50657.59249051287,
+        "step_volume_mm3": 50657.592490513365
+      },
+      "before-C-11-tube": {
+        "volume_mm3": 58810.614475201,
+        "step_volume_mm3": 58810.614475202165
+      },
+      "before-C-12-core": {
+        "volume_mm3": 105187.78697519768,
+        "step_volume_mm3": 105187.78697520087
+      },
+      "before-C-13-lid": {
+        "volume_mm3": 36754.08150296953,
+        "step_volume_mm3": 36754.08150297029
+      },
+      "before-C-14-adapter": {
+        "volume_mm3": 1354.026433697201,
+        "step_volume_mm3": 1354.0264336972298
+      }
+    },
+    "state": {
+      "A": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "members": [
+          "8a68abe2-c37f-5400-bd82-9393502c5656",
+          "34113ef1-6eaa-509a-8fc7-698dc172faef"
+        ]
+      },
+      "B": {
+        "location": [
+          110.25,
+          0.0,
+          0.0
+        ],
+        "members": [
+          "00d4753e-20ed-56b0-990c-d8044b6f9164",
+          "bce3d68f-9552-5a73-a9ce-b512f57e3c03",
+          "091e448f-e318-5d3f-8053-bfcbb8040c27",
+          "f491bf36-b34e-51a4-a93f-4b083ec042f8",
+          "e9bd7036-06f9-5614-859f-7f4a0b7c6bd0",
+          "3e5d6dfc-91e0-58c6-91f8-11c662421c3f",
+          "f4c7c495-0ea2-5141-ab75-a62d66acc8f3"
+        ]
+      },
+      "C": {
+        "location": [
+          -12.0,
+          0.0,
+          35.0
+        ],
+        "members": [
+          "a06cafa8-777c-51b2-af42-63d2983891a3",
+          "94a110f0-7cdb-5897-b2ad-84f5da2114aa",
+          "fa61fece-739c-549e-9236-2f39651ff02f",
+          "cb789877-43ba-5845-b83a-4e635546bb5b",
+          "04057eb6-7ef3-5658-9e68-ba7c63db2a15"
+        ]
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "after": {
+    "parts": {
+      "after-B-01-body": {
+        "volume_mm3": 131937.18681491114,
+        "step_volume_mm3": 131937.18681489822
+      },
+      "after-B-02-roof_frame": {
+        "volume_mm3": 29731.235163162102,
+        "step_volume_mm3": 29731.235163162353
+      },
+      "after-B-03-lid": {
+        "volume_mm3": 21840.0,
+        "step_volume_mm3": 21840.0
+      },
+      "after-B-04-sheet_front": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "after-B-05-sheet_back": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "after-B-06-sheet_left": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "after-B-07-sheet_right": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "after-C-08-base": {
+        "volume_mm3": 50657.59249051287,
+        "step_volume_mm3": 50657.592490513365
+      },
+      "after-C-09-tube": {
+        "volume_mm3": 58810.614475201,
+        "step_volume_mm3": 58810.614475202165
+      },
+      "after-C-10-core": {
+        "volume_mm3": 105187.78697519771,
+        "step_volume_mm3": 105187.78697520094
+      },
+      "after-C-11-lid": {
+        "volume_mm3": 36754.08150296953,
+        "step_volume_mm3": 36754.08150297029
+      },
+      "after-A-12-body": {
+        "volume_mm3": 117415.19761194021,
+        "step_volume_mm3": 117415.19761194062
+      },
+      "after-A-13-lid": {
+        "volume_mm3": 24310.415879922293,
+        "step_volume_mm3": 24310.41587992224
+      },
+      "after-C-14-adapter": {
+        "volume_mm3": 1354.026433697201,
+        "step_volume_mm3": 1354.0264336972298
+      }
+    },
+    "state": {
+      "A": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "members": [
+          "8a68abe2-c37f-5400-bd82-9393502c5656",
+          "34113ef1-6eaa-509a-8fc7-698dc172faef"
+        ]
+      },
+      "B": {
+        "location": [
+          115.25,
+          0.0,
+          0.0
+        ],
+        "members": [
+          "00d4753e-20ed-56b0-990c-d8044b6f9164",
+          "bce3d68f-9552-5a73-a9ce-b512f57e3c03",
+          "091e448f-e318-5d3f-8053-bfcbb8040c27",
+          "f491bf36-b34e-51a4-a93f-4b083ec042f8",
+          "e9bd7036-06f9-5614-859f-7f4a0b7c6bd0",
+          "3e5d6dfc-91e0-58c6-91f8-11c662421c3f",
+          "f4c7c495-0ea2-5141-ab75-a62d66acc8f3"
+        ]
+      },
+      "C": {
+        "location": [
+          -8.0,
+          0.0,
+          43.0
+        ],
+        "members": [
+          "a06cafa8-777c-51b2-af42-63d2983891a3",
+          "94a110f0-7cdb-5897-b2ad-84f5da2114aa",
+          "fa61fece-739c-549e-9236-2f39651ff02f",
+          "cb789877-43ba-5845-b83a-4e635546bb5b",
+          "04057eb6-7ef3-5658-9e68-ba7c63db2a15"
+        ]
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

@@ -1,0 +1,21 @@
+...............................................                          [100%]
+47 passed in 31.24s
+--- suite dedicata finale ---
+...........                                                              [100%]
+11 passed in 8.08s
+--- STEP ---
+A-body verified
+A-lid verified
+A-gate_right verified
+B-body verified
+B-lid verified
+B-gate_left verified
+K1-connector_key verified
+K2-connector_key verified
+--- TypeScript mirato: exit 0 ---
+--- SvelteKit ---
+
+> forma-maker-studio@2.19.0-dev.16 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

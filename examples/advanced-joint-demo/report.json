@@ -1,0 +1,18 @@
+{
+  "hinge": {
+    "solids": 3,
+    "intersection_mm3": 0.0
+  },
+  "dovetail": {
+    "solids": 2,
+    "intersection_mm3": 0.0
+  },
+  "snap": {
+    "solids": 2,
+    "intersection_mm3": 0.0
+  },
+  "gasket": {
+    "solids": 2,
+    "intersection_mm3": 0.0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "width_mm": 80.0,
+  "depth_mm": 55.0,
+  "height_mm": 24.0,
+  "wall_mm": 2.5,
+  "floor_mm": 3.0,
+  "corner_mm": 4.0,
+  "lid_mm": 3.0,
+  "lip_depth_mm": 2.5,
+  "lip_wall_mm": 1.2,
+  "fit_clearance_mm": 0.35,
+  "screw_xy_mm": [
+    [
+      -31.0,
+      -18.0
+    ],
+    [
+      31.0,
+      -18.0
+    ],
+    [
+      -31.0,
+      18.0
+    ],
+    [
+      31.0,
+      18.0
+    ]
+  ],
+  "boss_diameter_mm": 7.0,
+  "screw_clearance_mm": 3.4,
+  "screw_pilot_mm": 2.6,
+  "screw_depth_mm": 8.0,
+  "head_diameter_mm": 6.0,
+  "head_depth_mm": 1.5,
+  "posts": [
+    {
+      "xy_mm": [
+        -19.0,
+        -10.0
+      ],
+      "diameter_mm": 6.0,
+      "height_mm": 5.0,
+      "pilot_mm": 2.5,
+      "pilot_depth_mm": 3.0
+    },
+    {
+      "xy_mm": [
+        -19.0,
+        10.0
+      ],
+      "diameter_mm": 6.0,
+      "height_mm": 5.0,
+      "pilot_mm": 2.5,
+      "pilot_depth_mm": 3.0
+    },
+    {
+      "xy_mm": [
+        19.0,
+        -10.0
+      ],
+      "diameter_mm": 6.0,
+      "height_mm": 5.0,
+      "pilot_mm": 2.5,
+      "pilot_depth_mm": 3.0
+    },
+    {
+      "xy_mm": [
+        19.0,
+        10.0
+      ],
+      "diameter_mm": 6.0,
+      "height_mm": 5.0,
+      "pilot_mm": 2.5,
+      "pilot_depth_mm": 3.0
+    }
+  ],
+  "frame_opening_mm": null,
+  "panel_overlap_mm": 2.0,
+  "panel_thickness_mm": 1.0,
+  "panel_clearance_mm": 0.25
+}

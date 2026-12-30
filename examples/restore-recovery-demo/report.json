@@ -1,0 +1,28 @@
+{
+  "backup_sha256": "4aa145a2f672386e7da89ac1d85a02f99e8420cd0b9e55b8b46bd3ad01e933f8",
+  "scenarios": [
+    {
+      "exit_code": 77,
+      "project_committed": false,
+      "recovery": "cleaned",
+      "glb_before": 3,
+      "glb_after": 0,
+      "glb_identical": 0,
+      "checkpoints_before": 1,
+      "checkpoints_after": 0,
+      "second_recovery": []
+    },
+    {
+      "exit_code": 77,
+      "project_committed": true,
+      "recovery": "preserved",
+      "glb_before": 3,
+      "glb_after": 3,
+      "glb_identical": 3,
+      "checkpoints_before": 1,
+      "checkpoints_after": 1,
+      "second_recovery": []
+    }
+  ],
+  "note": "Real abrupt process exit and SQLite files; direct SQLite test repository, not SQLModel. Reused dev.12 example geometry."
+}

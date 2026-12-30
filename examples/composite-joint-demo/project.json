@@ -1,0 +1,1964 @@
+{
+  "id": "8ec3c6a8-6b73-44ce-a818-f2b0bc518808",
+  "name": "Composite Joint Studio — hinged enclosure",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "204fda0d-a370-4e62-a3fe-438632020207",
+      "name": "Scatola",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "features": [
+          {
+            "id": "4d6c3f8d-6b7e-4861-966b-de118dcbcfbf",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "width": 40.0,
+            "length": 24.0,
+            "height": 21.0
+          },
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "08aeb2f7-d8a2-5f15-8501-e50696d68622",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "df37a9bd-e7da-5361-ba88-dedd785d8371",
+            "role": "a"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "abb55b25-ab20-521b-9894-25ccbe5840fd",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "438a0872-ca0f-5453-9378-b287917c5029",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "cf85bd74-2a75-5326-9d4b-08d33e7bcfde",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "33ca2766-b53e-57c9-b646-d9e90201cbda",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "7d23a417-fff1-54d0-a303-8b95025723fe",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "38c74692-5e85-521b-85c4-3fc980c046c4",
+            "role": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "059496e7-8ddf-4cf4-8793-35c1dce78230",
+      "name": "Coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        32.0
+      ],
+      "rotation": [
+        3.141592653589793,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 60,
+          "length": 44
+        },
+        "height": 8,
+        "features": [
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "df37a9bd-e7da-5361-ba88-dedd785d8371",
+            "role": "b"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "92abb94a-d477-56c3-9873-031c93c20504",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "438a0872-ca0f-5453-9378-b287917c5029",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "c96c4361-bb4c-5d5c-aee9-0b817c8623e9",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "33ca2766-b53e-57c9-b646-d9e90201cbda",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "00cff92f-a8d0-5d56-b9a3-e8a023d59acd",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "38c74692-5e85-521b-85c4-3fc980c046c4",
+            "role": "b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d4f97a71-0808-5597-922a-f21186b6bb12",
+      "name": "Perno cerniera",
+      "type": "cylinder",
+      "params": {
+        "radius": 1.5,
+        "height": 22.0
+      },
+      "position": [
+        0.0,
+        25.0,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        1.5707963267948966,
+        -0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "coupling_pin": "df37a9bd-e7da-5361-ba88-dedd785d8371"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante A / Scatola",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "features": [
+          {
+            "id": "f50df527-1f5c-5e39-8743-a55878dbf7e2",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "width": 40.0,
+            "length": 24.0,
+            "height": 21.0
+          },
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "e554ac50-e33e-59b9-8d18-1e1f315bf30a",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "e8e8b669-a961-56ae-a599-bd9cdf29fe45",
+            "role": "a"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "cdfc4ade-5427-5c52-9dfb-a7977b0ddcf6",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "09030bfd-0da2-5bed-ae3d-20f07b622277",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "dcae164a-dc72-5412-b742-493540d07709",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "7bf7c375-9923-5418-acf9-eb8fee0eab6a",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "3d3f2431-327f-5924-a0f8-939442e6a1b3",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "1e8f4e42-bbed-595f-8084-76fdcd00fa24",
+            "role": "a"
+          }
+        ]
+      },
+      "id": "5997a5bb-a417-5526-908b-d65eb761b7e6",
+      "position": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "87eff9dd-6f13-53d5-a686-0c8691ab6f9c"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        3.141592653589793,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante A / Coperchio",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 60,
+          "length": 44
+        },
+        "height": 8,
+        "features": [
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "143f3802-44ee-52d9-a813-f49a40e44bb9",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "e8e8b669-a961-56ae-a599-bd9cdf29fe45",
+            "role": "b"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "fb46e0ca-fb75-52f7-8ffc-1a4e40d5ad39",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "09030bfd-0da2-5bed-ae3d-20f07b622277",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "7bdb95a1-3f8f-570f-a239-e10664b741fb",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "7bf7c375-9923-5418-acf9-eb8fee0eab6a",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "8c63da65-7b11-579c-8dd5-f48dbf895973",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "1e8f4e42-bbed-595f-8084-76fdcd00fa24",
+            "role": "b"
+          }
+        ]
+      },
+      "id": "0279d851-ec17-5e50-9336-62f6c322ceea",
+      "position": [
+        100.0,
+        0.0,
+        32.0
+      ],
+      "assembly_instance_id": "87eff9dd-6f13-53d5-a686-0c8691ab6f9c"
+    },
+    {
+      "type": "cylinder",
+      "params": {
+        "radius": 1.5,
+        "height": 22.0
+      },
+      "rotation": [
+        0.0,
+        1.5707963267948966,
+        -0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante A / Perno cerniera",
+      "coupling_pin": "e8e8b669-a961-56ae-a599-bd9cdf29fe45",
+      "id": "bdb884ce-a5e3-5104-9aff-269d42a009fb",
+      "position": [
+        100.0,
+        25.0,
+        24.0
+      ],
+      "assembly_instance_id": "87eff9dd-6f13-53d5-a686-0c8691ab6f9c"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante B / Scatola",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 70,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "features": [
+          {
+            "id": "bfd024af-66f8-509c-93c4-14a99a480717",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "width": 40.0,
+            "length": 24.0,
+            "height": 21.0
+          },
+          {
+            "style": "hinge",
+            "diameter": 3.2,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "67ec732d-244c-57f5-aacd-3bf947785437",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "d1e7b306-06d8-540d-a7ce-80f58ece9a63",
+            "role": "a"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.35,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "e76088f3-9a8c-5ebd-86fd-a5b50383f19c",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "7dcd1245-d341-5ab0-838d-1bb8e75e11eb",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "d851197c-9c2f-50a1-97bf-f42f9973c1d1",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "1f20df31-d529-5542-a2e8-22055edf119f",
+            "role": "a"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "99985374-c5e5-5209-9fe6-877566d7dcd3",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "33686998-a1ae-5abb-9173-0c2916dd1c58",
+            "role": "a"
+          }
+        ]
+      },
+      "id": "5465b08c-bf67-5cbc-89df-56d4b2b654fc",
+      "position": [
+        190.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "8287d540-f8ff-53ad-b696-193b8b0d37ab"
+    },
+    {
+      "type": "parametric",
+      "params": {},
+      "rotation": [
+        3.141592653589793,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante B / Coperchio",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 70,
+          "length": 44
+        },
+        "height": 8,
+        "features": [
+          {
+            "style": "hinge",
+            "diameter": 3.2,
+            "width": 20.0,
+            "length": 5.0,
+            "depth": 3.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "3933b24b-d6e2-5bc0-b8de-f5fc38d37f6c",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.11363636363636363,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "d1e7b306-06d8-540d-a7ce-80f58ece9a63",
+            "role": "b"
+          },
+          {
+            "style": "snap",
+            "diameter": 6.0,
+            "width": 6.0,
+            "length": 2.0,
+            "depth": 5.0,
+            "clearance": 0.35,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "cf9594eb-b268-5563-b778-434630593a4a",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "7dcd1245-d341-5ab0-838d-1bb8e75e11eb",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "9f4bac20-3e6e-57e6-afbf-9d72091726c1",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.18333333333333332,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "1f20df31-d529-5542-a2e8-22055edf119f",
+            "role": "b"
+          },
+          {
+            "style": "magnet",
+            "diameter": 5.0,
+            "width": 12.0,
+            "length": 8.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 0.0,
+            "id": "f16c1390-5632-54fa-a5a7-d99f20c9d9d8",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.8166666666666667,
+                0.8863636363636364,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                -1.2246467991473532e-16,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "33686998-a1ae-5abb-9173-0c2916dd1c58",
+            "role": "b"
+          }
+        ]
+      },
+      "id": "0b1c7e3b-a72a-521f-84bd-90d08993b659",
+      "position": [
+        190.0,
+        0.0,
+        32.0
+      ],
+      "assembly_instance_id": "8287d540-f8ff-53ad-b696-193b8b0d37ab"
+    },
+    {
+      "type": "cylinder",
+      "params": {
+        "radius": 1.6,
+        "height": 22.0
+      },
+      "rotation": [
+        0.0,
+        1.5707963267948966,
+        -0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "name": "Variante B / Perno cerniera",
+      "coupling_pin": "d1e7b306-06d8-540d-a7ce-80f58ece9a63",
+      "id": "95a43e7b-1c85-50b5-ab9c-0b303b03bd86",
+      "position": [
+        190.0,
+        25.1,
+        24.0
+      ],
+      "assembly_instance_id": "8287d540-f8ff-53ad-b696-193b8b0d37ab"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "6eb19d19-35c2-53cd-94c2-67fc520c2400",
+      "name": "ScatolaComposta",
+      "version": 1,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "parametric",
+          "params": {},
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Scatola",
+          "timeline": {
+            "profile": {
+              "kind": "rectangle",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 60.0,
+              "length": 44.0
+            },
+            "height": 24.0,
+            "features": [
+              {
+                "id": "4d6c3f8d-6b7e-4861-966b-de118dcbcfbf",
+                "enabled": true,
+                "label": null,
+                "kind": "box_cut",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 4.0,
+                "width": 40.0,
+                "length": 24.0,
+                "height": 21.0
+              },
+              {
+                "style": "hinge",
+                "diameter": 3.0,
+                "width": 20.0,
+                "length": 5.0,
+                "depth": 3.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 1.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "08aeb2f7-d8a2-5f15-8501-e50696d68622",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia A",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.5,
+                    0.8863636363636364,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c1",
+                "role": "a"
+              },
+              {
+                "style": "snap",
+                "diameter": 6.0,
+                "width": 6.0,
+                "length": 2.0,
+                "depth": 5.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 1.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "abb55b25-ab20-521b-9894-25ccbe5840fd",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia A",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.5,
+                    0.11363636363636363,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c2",
+                "role": "a"
+              },
+              {
+                "style": "magnet",
+                "diameter": 5.0,
+                "width": 12.0,
+                "length": 8.0,
+                "depth": 2.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 2.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "cf85bd74-2a75-5326-9d4b-08d33e7bcfde",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia A",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.18333333333333332,
+                    0.11363636363636363,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c3",
+                "role": "a"
+              },
+              {
+                "style": "magnet",
+                "diameter": 5.0,
+                "width": 12.0,
+                "length": 8.0,
+                "depth": 2.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 2.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "7d23a417-fff1-54d0-a303-8b95025723fe",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia A",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.8166666666666667,
+                    0.11363636363636363,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c4",
+                "role": "a"
+              }
+            ]
+          },
+          "id": "m1",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "parametric",
+          "params": {},
+          "rotation": [
+            3.141592653589793,
+            -0.0,
+            0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Coperchio",
+          "timeline": {
+            "profile": {
+              "kind": "rectangle",
+              "width": 60,
+              "length": 44
+            },
+            "height": 8,
+            "features": [
+              {
+                "style": "hinge",
+                "diameter": 3.0,
+                "width": 20.0,
+                "length": 5.0,
+                "depth": 3.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 1.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia B",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.5,
+                    0.11363636363636363,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c1",
+                "role": "b"
+              },
+              {
+                "style": "snap",
+                "diameter": 6.0,
+                "width": 6.0,
+                "length": 2.0,
+                "depth": 5.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 1.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "92abb94a-d477-56c3-9873-031c93c20504",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia B",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.5,
+                    0.8863636363636364,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    -1.2246467991473532e-16,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c2",
+                "role": "b"
+              },
+              {
+                "style": "magnet",
+                "diameter": 5.0,
+                "width": 12.0,
+                "length": 8.0,
+                "depth": 2.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 2.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "c96c4361-bb4c-5d5c-aee9-0b817c8623e9",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia B",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.18333333333333332,
+                    0.8863636363636364,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    -1.2246467991473532e-16,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c3",
+                "role": "b"
+              },
+              {
+                "style": "magnet",
+                "diameter": 5.0,
+                "width": 12.0,
+                "length": 8.0,
+                "depth": 2.0,
+                "clearance": 0.25,
+                "backing": 1.0,
+                "taper": 0.65,
+                "collar": 2.0,
+                "wall_a": 5.0,
+                "wall_b": 5.0,
+                "separation": 0.0,
+                "angle": 0.0,
+                "id": "00cff92f-a8d0-5d56-b9a3-e8a023d59acd",
+                "enabled": true,
+                "label": "Giunzione faccia-faccia B",
+                "kind": "face_coupling",
+                "reference": {
+                  "fractions": [
+                    0.8166666666666667,
+                    0.8863636363636364,
+                    1.0
+                  ],
+                  "normal": [
+                    0.0,
+                    -1.2246467991473532e-16,
+                    1.0
+                  ],
+                  "x_dir": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "coupling_id": "c4",
+                "role": "b"
+              }
+            ]
+          },
+          "id": "m2",
+          "position": [
+            0.0,
+            0.0,
+            32.0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "params": {
+            "radius": 1.5,
+            "height": 22.0
+          },
+          "rotation": [
+            0.0,
+            1.5707963267948966,
+            -0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#d3ad6c",
+          "visible": true,
+          "cuts": [],
+          "name": "Perno cerniera",
+          "coupling_pin": "c1",
+          "id": "m3",
+          "position": [
+            0.0,
+            25.0,
+            24.0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {},
+      "bindings": {
+        "m1_height": [
+          "members.m1.timeline.height"
+        ],
+        "m1_x": [
+          "members.m1.timeline.profile.x"
+        ],
+        "m1_y": [
+          "members.m1.timeline.profile.y"
+        ],
+        "m1_width": [
+          "members.m1.timeline.profile.width"
+        ],
+        "m1_length": [
+          "members.m1.timeline.profile.length"
+        ],
+        "m1_feature_1_x": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.x"
+        ],
+        "m1_feature_1_y": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.y"
+        ],
+        "m1_feature_1_z": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.z"
+        ],
+        "m1_feature_1_width": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.width"
+        ],
+        "m1_feature_1_length": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.length"
+        ],
+        "m1_feature_1_height": [
+          "members.m1.timeline.features.4d6c3f8d-6b7e-4861-966b-de118dcbcfbf.height"
+        ],
+        "joint_c1_diameter": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.diameter",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.diameter"
+        ],
+        "joint_c1_width": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.width",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.width"
+        ],
+        "joint_c1_length": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.length",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.length"
+        ],
+        "joint_c1_clearance": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.clearance",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.clearance"
+        ],
+        "joint_c1_backing": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.backing",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.backing"
+        ],
+        "joint_c1_collar": [
+          "members.m1.timeline.features.08aeb2f7-d8a2-5f15-8501-e50696d68622.collar",
+          "members.m2.timeline.features.d06dc3e4-d0a3-5f81-adee-5aadf55c3e0b.collar"
+        ],
+        "joint_c2_width": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.width",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.width"
+        ],
+        "joint_c2_length": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.length",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.length"
+        ],
+        "joint_c2_depth": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.depth",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.depth"
+        ],
+        "joint_c2_clearance": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.clearance",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.clearance"
+        ],
+        "joint_c2_backing": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.backing",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.backing"
+        ],
+        "joint_c2_collar": [
+          "members.m1.timeline.features.abb55b25-ab20-521b-9894-25ccbe5840fd.collar",
+          "members.m2.timeline.features.92abb94a-d477-56c3-9873-031c93c20504.collar"
+        ],
+        "joint_c3_diameter": [
+          "members.m1.timeline.features.cf85bd74-2a75-5326-9d4b-08d33e7bcfde.diameter",
+          "members.m2.timeline.features.c96c4361-bb4c-5d5c-aee9-0b817c8623e9.diameter"
+        ],
+        "joint_c3_depth": [
+          "members.m1.timeline.features.cf85bd74-2a75-5326-9d4b-08d33e7bcfde.depth",
+          "members.m2.timeline.features.c96c4361-bb4c-5d5c-aee9-0b817c8623e9.depth"
+        ],
+        "joint_c3_clearance": [
+          "members.m1.timeline.features.cf85bd74-2a75-5326-9d4b-08d33e7bcfde.clearance",
+          "members.m2.timeline.features.c96c4361-bb4c-5d5c-aee9-0b817c8623e9.clearance"
+        ],
+        "joint_c3_backing": [
+          "members.m1.timeline.features.cf85bd74-2a75-5326-9d4b-08d33e7bcfde.backing",
+          "members.m2.timeline.features.c96c4361-bb4c-5d5c-aee9-0b817c8623e9.backing"
+        ],
+        "joint_c4_diameter": [
+          "members.m1.timeline.features.7d23a417-fff1-54d0-a303-8b95025723fe.diameter",
+          "members.m2.timeline.features.00cff92f-a8d0-5d56-b9a3-e8a023d59acd.diameter"
+        ],
+        "joint_c4_depth": [
+          "members.m1.timeline.features.7d23a417-fff1-54d0-a303-8b95025723fe.depth",
+          "members.m2.timeline.features.00cff92f-a8d0-5d56-b9a3-e8a023d59acd.depth"
+        ],
+        "joint_c4_clearance": [
+          "members.m1.timeline.features.7d23a417-fff1-54d0-a303-8b95025723fe.clearance",
+          "members.m2.timeline.features.00cff92f-a8d0-5d56-b9a3-e8a023d59acd.clearance"
+        ],
+        "joint_c4_backing": [
+          "members.m1.timeline.features.7d23a417-fff1-54d0-a303-8b95025723fe.backing",
+          "members.m2.timeline.features.00cff92f-a8d0-5d56-b9a3-e8a023d59acd.backing"
+        ],
+        "m2_height": [
+          "members.m2.timeline.height"
+        ],
+        "m2_width": [
+          "members.m2.timeline.profile.width"
+        ],
+        "m2_length": [
+          "members.m2.timeline.profile.length"
+        ]
+      },
+      "anchors": {}
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "87eff9dd-6f13-53d5-a686-0c8691ab6f9c",
+      "template_id": "6eb19d19-35c2-53cd-94c2-67fc520c2400",
+      "name": "Variante A",
+      "values": {
+        "m1_height": 24.0,
+        "m1_x": 0.0,
+        "m1_y": 0.0,
+        "m1_width": 60.0,
+        "m1_length": 44.0,
+        "m1_feature_1_x": 0.0,
+        "m1_feature_1_y": 0.0,
+        "m1_feature_1_z": 4.0,
+        "m1_feature_1_width": 40.0,
+        "m1_feature_1_length": 24.0,
+        "m1_feature_1_height": 21.0,
+        "joint_c1_diameter": 3.0,
+        "joint_c1_width": 20.0,
+        "joint_c1_length": 5.0,
+        "joint_c1_clearance": 0.25,
+        "joint_c1_backing": 1.0,
+        "joint_c1_collar": 1.0,
+        "joint_c2_width": 6.0,
+        "joint_c2_length": 2.0,
+        "joint_c2_depth": 5.0,
+        "joint_c2_clearance": 0.25,
+        "joint_c2_backing": 1.0,
+        "joint_c2_collar": 1.0,
+        "joint_c3_diameter": 5.0,
+        "joint_c3_depth": 2.0,
+        "joint_c3_clearance": 0.25,
+        "joint_c3_backing": 1.0,
+        "joint_c4_diameter": 5.0,
+        "joint_c4_depth": 2.0,
+        "joint_c4_clearance": 0.25,
+        "joint_c4_backing": 1.0,
+        "m2_height": 8,
+        "m2_width": 60,
+        "m2_length": 44
+      },
+      "location": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "5997a5bb-a417-5526-908b-d65eb761b7e6",
+        "0279d851-ec17-5e50-9336-62f6c322ceea",
+        "bdb884ce-a5e3-5104-9aff-269d42a009fb"
+      ],
+      "fingerprint": "b85778043fc0e07fb596a64bec2ad4ab58e957d23066e407cc2e99d73f4aead6",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null
+    },
+    {
+      "id": "8287d540-f8ff-53ad-b696-193b8b0d37ab",
+      "template_id": "6eb19d19-35c2-53cd-94c2-67fc520c2400",
+      "name": "Variante B",
+      "values": {
+        "m1_height": 24.0,
+        "m1_x": 0.0,
+        "m1_y": 0.0,
+        "m1_width": 70,
+        "m1_length": 44.0,
+        "m1_feature_1_x": 0.0,
+        "m1_feature_1_y": 0.0,
+        "m1_feature_1_z": 4.0,
+        "m1_feature_1_width": 40.0,
+        "m1_feature_1_length": 24.0,
+        "m1_feature_1_height": 21.0,
+        "joint_c1_diameter": 3.2,
+        "joint_c1_width": 20.0,
+        "joint_c1_length": 5.0,
+        "joint_c1_clearance": 0.25,
+        "joint_c1_backing": 1.0,
+        "joint_c1_collar": 1.0,
+        "joint_c2_width": 6.0,
+        "joint_c2_length": 2.0,
+        "joint_c2_depth": 5.0,
+        "joint_c2_clearance": 0.35,
+        "joint_c2_backing": 1.0,
+        "joint_c2_collar": 1.0,
+        "joint_c3_diameter": 5.0,
+        "joint_c3_depth": 2.0,
+        "joint_c3_clearance": 0.25,
+        "joint_c3_backing": 1.0,
+        "joint_c4_diameter": 5.0,
+        "joint_c4_depth": 2.0,
+        "joint_c4_clearance": 0.25,
+        "joint_c4_backing": 1.0,
+        "m2_height": 8,
+        "m2_width": 70,
+        "m2_length": 44
+      },
+      "location": [
+        190.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "5465b08c-bf67-5cbc-89df-56d4b2b654fc",
+        "0b1c7e3b-a72a-521f-84bd-90d08993b659",
+        "95a43e7b-1c85-50b5-ab9c-0b303b03bd86"
+      ],
+      "fingerprint": "5c112cb11214bf4122e02b5682f86340b86b4072ff9c0f600c411ffe4014bf73",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null
+    }
+  ],
+  "assistant_history": []
+}

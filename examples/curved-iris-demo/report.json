@@ -1,0 +1,145 @@
+{
+  "poses": [
+    {
+      "actuation": 0,
+      "projected_area_mm2": 1256.5809889141844,
+      "interference_report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 66,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      }
+    },
+    {
+      "actuation": 0.25,
+      "projected_area_mm2": 842.3483326924443,
+      "interference_report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 71,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      }
+    },
+    {
+      "actuation": 0.5,
+      "projected_area_mm2": 436.13414822971106,
+      "interference_report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 59,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      }
+    },
+    {
+      "actuation": 0.75,
+      "projected_area_mm2": 108.04820465238001,
+      "interference_report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 57,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      }
+    },
+    {
+      "actuation": 1,
+      "projected_area_mm2": 0.0,
+      "interference_report": {
+        "issues": [],
+        "complete": true,
+        "tested_pairs": 58,
+        "skipped": [],
+        "minimum_clearance_mm": 0.0
+      }
+    }
+  ],
+  "curve": [
+    {
+      "actuation": 0.0,
+      "area_mm2": 1256.5809889141844
+    },
+    {
+      "actuation": 0.05,
+      "area_mm2": 1197.727646720134
+    },
+    {
+      "actuation": 0.1,
+      "area_mm2": 1114.924948813641
+    },
+    {
+      "actuation": 0.15,
+      "area_mm2": 1027.0778420399104
+    },
+    {
+      "actuation": 0.2,
+      "area_mm2": 935.8558398708075
+    },
+    {
+      "actuation": 0.25,
+      "area_mm2": 842.3483326924443
+    },
+    {
+      "actuation": 0.3,
+      "area_mm2": 749.808598884852
+    },
+    {
+      "actuation": 0.35,
+      "area_mm2": 663.575687324784
+    },
+    {
+      "actuation": 0.4,
+      "area_mm2": 585.970313982835
+    },
+    {
+      "actuation": 0.45,
+      "area_mm2": 510.0420340501881
+    },
+    {
+      "actuation": 0.5,
+      "area_mm2": 436.13414822971134
+    },
+    {
+      "actuation": 0.55,
+      "area_mm2": 365.2614639359752
+    },
+    {
+      "actuation": 0.6,
+      "area_mm2": 297.02057794181
+    },
+    {
+      "actuation": 0.65,
+      "area_mm2": 231.1373544140075
+    },
+    {
+      "actuation": 0.7,
+      "area_mm2": 167.6087925958441
+    },
+    {
+      "actuation": 0.75,
+      "area_mm2": 108.04820465238045
+    },
+    {
+      "actuation": 0.8,
+      "area_mm2": 60.27066823789637
+    },
+    {
+      "actuation": 0.85,
+      "area_mm2": 23.415865043981956
+    },
+    {
+      "actuation": 0.9,
+      "area_mm2": 8.7968637057808
+    },
+    {
+      "actuation": 0.95,
+      "area_mm2": 1.3045901700515878
+    },
+    {
+      "actuation": 1.0,
+      "area_mm2": 0.0
+    }
+  ]
+}

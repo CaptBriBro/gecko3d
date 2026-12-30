@@ -1,0 +1,55 @@
+{
+  "insert_volume_mm3": 1767.8300912272405,
+  "insert_removed_mm3": 36.13303725156225,
+  "access_area_mm2": 2010.7791897076418,
+  "access_removed_mm3": 72.26606909034095,
+  "cover_volume_mm3": 20903.490273681717,
+  "reimport": {
+    "insert/anchored-shell.stl": {
+      "volume_mm3": 687510.2231644177,
+      "faces": 3298
+    },
+    "insert/anchored-shell.glb": {
+      "meshes": 6,
+      "faces": 3298
+    },
+    "insert/REFERENCE-only.glb": {
+      "meshes": 7,
+      "faces": 4174
+    },
+    "insert/support-insert.stl": {
+      "volume_mm3": 1767.849285924147,
+      "faces": 876
+    },
+    "insert/support-insert.step": {
+      "volume_mm3": 1767.8300912272396
+    },
+    "access/access-shell.stl": {
+      "volume_mm3": 687437.9570808852,
+      "faces": 4330
+    },
+    "access/service-cover.stl": {
+      "volume_mm3": 20903.54785607354,
+      "faces": 1708
+    },
+    "access/access-shell.glb": {
+      "meshes": 10,
+      "faces": 4330
+    },
+    "access/REFERENCE-only.glb": {
+      "meshes": 11,
+      "faces": 6038
+    },
+    "access/service-cover.step": {
+      "volume_mm3": 20903.490273681717
+    },
+    "REFERENCE-combined.glb": {
+      "meshes": 12,
+      "faces": 5906
+    },
+    "pilot-section.glb": {
+      "meshes": 10,
+      "faces": 2844
+    }
+  }
+}

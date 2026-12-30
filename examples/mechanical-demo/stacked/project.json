@@ -1,0 +1,208 @@
+{
+  "id": "4705203c-d1f0-49a2-9fc4-d60395abaa2a",
+  "name": "Demo 2 carrier su livelli Z",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": true,
+  "components": [
+    {
+      "id": "A",
+      "name": "Scheda A",
+      "width": 32.0,
+      "length": 25.0,
+      "height": 3.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": -14.5,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": {
+        "name": "A",
+        "filename": "A.kicad_mod",
+        "width": 32.0,
+        "length": 25.0,
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "pads": [
+          {
+            "number": "1",
+            "kind": "thru_hole",
+            "shape": "circle",
+            "x": -14.5,
+            "y": 0.0,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "drill": [
+              0.8
+            ],
+            "layers": [
+              "*.Cu"
+            ]
+          }
+        ],
+        "warnings": [],
+        "provisional": false
+      },
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "B",
+      "name": "Scheda B",
+      "width": 12.0,
+      "length": 10.0,
+      "height": 3.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": 4.5,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": {
+        "name": "B",
+        "filename": "B.kicad_mod",
+        "width": 12.0,
+        "length": 10.0,
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "pads": [
+          {
+            "number": "1",
+            "kind": "thru_hole",
+            "shape": "circle",
+            "x": 4.5,
+            "y": 0.0,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "drill": [
+              0.8
+            ],
+            "layers": [
+              "*.Cu"
+            ]
+          }
+        ],
+        "warnings": [],
+        "provisional": false
+      },
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "A",
+      "component_id": "A",
+      "label": "Scheda A",
+      "x": 19.0,
+      "y": 15.5,
+      "rotation": 0,
+      "carrier": "A",
+      "carrier_method": "pcb",
+      "cable_pins": [
+        "1"
+      ],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "B",
+      "component_id": "B",
+      "label": "Scheda B",
+      "x": 19.0,
+      "y": 15.5,
+      "rotation": 0,
+      "carrier": "B",
+      "carrier_method": "pcb",
+      "cable_pins": [
+        "1"
+      ],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 12.6
+    }
+  ],
+  "nets": [
+    {
+      "id": "74e4bc3f-e7c6-41b4-b36e-c58202a204d7",
+      "name": "SIG",
+      "color": "#d9b56c",
+      "endpoints": [
+        {
+          "instance_id": "A",
+          "pin": "1"
+        },
+        {
+          "instance_id": "B",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "clearance": 0.8,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": true,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [],
+  "assistant_history": []
+}

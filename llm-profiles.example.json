@@ -1,0 +1,5 @@
+[
+  {"id":"custom-local","label":"Server locale compatibile Chat Completions","adapter":"chat_completions","base_url":"http://127.0.0.1:8000/v1","model":"YOUR_MODEL","vision":false},
+  {"id":"custom-remote","label":"Provider remoto a scelta","adapter":"chat_completions","base_url":"https://YOUR_PROVIDER/v1","model":"YOUR_MODEL","api_key_env":"FORMA_PROVIDER_KEY","vision":true},
+  {"id":"optional-ollama","label":"Ollama opzionale","adapter":"ollama","base_url":"http://127.0.0.1:11434","model":"YOUR_MODEL","vision":false}
+]

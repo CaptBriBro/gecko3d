@@ -1,0 +1,17 @@
+{
+  "printable_ids": [
+    "7f7f4c12-2917-527d-aaab-97603fd84efe"
+  ],
+  "warnings": [
+    "Flangia generica a 4 fori: inserire quote reali da datasheet. Nessun modello motore o verifica carichi."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "7f7f4c12-2917-527d-aaab-97603fd84efe",
+      "name": "Flangia stepper",
+      "role": null,
+      "assembly_pose": null
+    }
+  ]
+}

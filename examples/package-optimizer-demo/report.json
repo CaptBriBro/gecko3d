@@ -1,0 +1,97 @@
+{
+  "optimization": {
+    "before": {
+      "width": 86.0,
+      "length": 49.0,
+      "height": 6.000000000000001,
+      "volume": 25284.000000000004,
+      "footprint": 4214.0
+    },
+    "after": {
+      "width": 13.000000000000002,
+      "length": 26.0,
+      "height": 36.00000000000001,
+      "volume": 12168.000000000004,
+      "footprint": 338.00000000000006
+    },
+    "evaluated": 648,
+    "locked": [],
+    "warnings": [
+      "Ricerca euristica su 6 orientamenti ortogonali al massimo; nessuna garanzia di ottimo globale.",
+      "Ingombri conservativi; cablaggi inter-unità, keepout, mating e montaggio non verificati.",
+      "Le unità bloccate e il CAD restano fissi; il gap è una riserva fra le scatole delle nuove pose, non una certificazione di distanza globale."
+    ]
+  },
+  "case": {
+    "outer_dimensions": [
+      21.0,
+      34.0,
+      44.00000000000001
+    ],
+    "printable_ids": [
+      "8232a866-9018-5404-8841-ff01a1692491",
+      "53127239-8801-5ec9-9200-4591e9f94134"
+    ],
+    "warnings": [
+      "Involucro statico senza aperture, guide o fissaggi: non pronto per produzione.",
+      "Ingombri senza keepout e cablaggi esterni; non è verificato l’inserimento.",
+      "Il coperchio è in posa montata; orientarlo nello slicer. Rigenerazione non automatica."
+    ]
+  },
+  "poses": {
+    "module:battery": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -2.8,
+        5.0,
+        74.6
+      ]
+    },
+    "module:ctrl": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        -2.8,
+        -20.0,
+        58.6
+      ]
+    },
+    "module:sensor": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        90.0
+      ],
+      "translation": [
+        5.2,
+        13.0,
+        18.6
+      ]
+    }
+  },
+  "unrouted_nets": [
+    "n"
+  ]
+}

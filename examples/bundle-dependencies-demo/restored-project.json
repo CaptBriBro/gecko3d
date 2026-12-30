@@ -1,0 +1,313 @@
+{
+  "id": "47061365-acb3-4669-9a46-886b175a0f57",
+  "name": "Recovered component",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [
+    {
+      "id": "esp32-c3-supermini",
+      "name": "ESP32-C3 SuperMini (da verificare)",
+      "width": 18.0,
+      "length": 22.52,
+      "height": 4.5,
+      "pcb_thickness": 1.0,
+      "source": "Datasheet ESP32-C3 SuperMini (ArtronShop); mechanical estimates and logical pin labels require confirmation.",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "3V3",
+          "name": "3V3",
+          "kind": "power_out",
+          "voltage": 3.3,
+          "x": -8.0,
+          "y": 8.0,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "kind": "ground",
+          "voltage": 0.0,
+          "x": -8.0,
+          "y": 5.46,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GPIO8",
+          "name": "GPIO8",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 8.0,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GPIO9",
+          "name": "GPIO9",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 5.46,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GPIO4",
+          "name": "GPIO4",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 2.92,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GPIO5",
+          "name": "GPIO5",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 0.38,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [
+        {
+          "name": "USB-C",
+          "side": "front",
+          "offset": 0.0,
+          "width": 11.5,
+          "height": 5.2,
+          "bottom": 1.0,
+          "confirmed": false,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": {
+        "asset_id": "197486286d4cc5ed2c2f7a8828147237ba20620f47d0b6ce58029ae88715b590",
+        "filename": "component.step",
+        "width": 2.0,
+        "length": 3.0,
+        "height": 1.0,
+        "rotation": 0,
+        "solids": 1
+      },
+      "datasheet_ids": [
+        "0390ad0deef6b4765afefc539721123c646b23d3e555d8bf6a3b159b46187cd0"
+      ],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "i2c-demo",
+      "name": "Sensore I²C (modello demo)",
+      "width": 15.0,
+      "length": 12.0,
+      "height": 3.5,
+      "pcb_thickness": 1.0,
+      "source": "Generic illustrative component; verify actual breakout.",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "VCC",
+          "name": "VCC",
+          "kind": "power_in",
+          "voltage": 3.3,
+          "x": -3.81,
+          "y": -4.5,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "kind": "ground",
+          "voltage": 0.0,
+          "x": -1.27,
+          "y": -4.5,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "SDA",
+          "name": "SDA",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 1.27,
+          "y": -4.5,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "SCL",
+          "name": "SCL",
+          "kind": "input",
+          "voltage": 3.3,
+          "x": 3.81,
+          "y": -4.5,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "d1f2df32-c5e0-4747-827f-48a55a6f4b77",
+      "component_id": "esp32-c3-supermini",
+      "label": "U1 · ESP32",
+      "x": -10.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "e718cbc1-f17b-49a8-b85b-a230907924ae",
+      "component_id": "i2c-demo",
+      "label": "U2 · I²C",
+      "x": 12.0,
+      "y": 1.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [
+    {
+      "id": "0cf04850-5150-4d73-a730-62b51c065cb8",
+      "name": "3V3",
+      "color": "#ed9c70",
+      "endpoints": [
+        {
+          "instance_id": "d1f2df32-c5e0-4747-827f-48a55a6f4b77",
+          "pin": "3V3"
+        },
+        {
+          "instance_id": "e718cbc1-f17b-49a8-b85b-a230907924ae",
+          "pin": "VCC"
+        }
+      ]
+    },
+    {
+      "id": "0fb916b1-f876-40ec-81c0-738b4d129c5f",
+      "name": "GND",
+      "color": "#9da7bb",
+      "endpoints": [
+        {
+          "instance_id": "d1f2df32-c5e0-4747-827f-48a55a6f4b77",
+          "pin": "GND"
+        },
+        {
+          "instance_id": "e718cbc1-f17b-49a8-b85b-a230907924ae",
+          "pin": "GND"
+        }
+      ]
+    },
+    {
+      "id": "b9770aa9-b24e-4eae-8f5c-691f1624c0c4",
+      "name": "SDA",
+      "color": "#65c5b2",
+      "endpoints": [
+        {
+          "instance_id": "d1f2df32-c5e0-4747-827f-48a55a6f4b77",
+          "pin": "GPIO4"
+        },
+        {
+          "instance_id": "e718cbc1-f17b-49a8-b85b-a230907924ae",
+          "pin": "SDA"
+        }
+      ]
+    },
+    {
+      "id": "07c01887-a30a-4ad4-93e3-dbe0905812ee",
+      "name": "SCL",
+      "color": "#e4c676",
+      "endpoints": [
+        {
+          "instance_id": "d1f2df32-c5e0-4747-827f-48a55a6f4b77",
+          "pin": "GPIO5"
+        },
+        {
+          "instance_id": "e718cbc1-f17b-49a8-b85b-a230907924ae",
+          "pin": "SCL"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "min_annular_ring": 0.1,
+    "min_drill_clearance": 0.2,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

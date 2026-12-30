@@ -1,0 +1,54 @@
+{
+  "before": {
+    "A": {
+      "instance_id": "4c942fc2-0e6c-58a2-9f8a-612a7732e4ea",
+      "body_id": "e80c6109-222f-5a78-bba1-6497bb7ac20f",
+      "width_mm": 10,
+      "volume_mm3": 240.0,
+      "step_volume_mm3": 240.0,
+      "step_valid": true
+    },
+    "B": {
+      "instance_id": "4c27c614-3813-5e39-bec2-959053e0dbfd",
+      "body_id": "ca915234-ecca-52d3-b2da-f213c9cfe83c",
+      "width_mm": 21.0,
+      "volume_mm3": 504.0,
+      "step_volume_mm3": 504.0,
+      "step_valid": true
+    },
+    "C": {
+      "instance_id": "f1324747-fff5-5611-8a87-4fdb8d58c2dc",
+      "body_id": "acae0576-b4ab-5b6a-8e77-4926a91f26bb",
+      "width_mm": 10.5,
+      "volume_mm3": 252.0,
+      "step_volume_mm3": 252.0,
+      "step_valid": true
+    }
+  },
+  "after": {
+    "A": {
+      "instance_id": "4c942fc2-0e6c-58a2-9f8a-612a7732e4ea",
+      "body_id": "e80c6109-222f-5a78-bba1-6497bb7ac20f",
+      "width_mm": 15,
+      "volume_mm3": 360.0,
+      "step_volume_mm3": 360.0,
+      "step_valid": true
+    },
+    "B": {
+      "instance_id": "4c27c614-3813-5e39-bec2-959053e0dbfd",
+      "body_id": "ca915234-ecca-52d3-b2da-f213c9cfe83c",
+      "width_mm": 31.0,
+      "volume_mm3": 744.0,
+      "step_volume_mm3": 744.0,
+      "step_valid": true
+    },
+    "C": {
+      "instance_id": "f1324747-fff5-5611-8a87-4fdb8d58c2dc",
+      "body_id": "acae0576-b4ab-5b6a-8e77-4926a91f26bb",
+      "width_mm": 15.5,
+      "volume_mm3": 372.0,
+      "step_volume_mm3": 372.0,
+      "step_valid": true
+    }
+  }
+}

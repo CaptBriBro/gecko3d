@@ -1,0 +1,44 @@
+[
+  {
+    "id": "e1",
+    "kind": "image",
+    "name": "reference.png",
+    "source_sha256": "a964c647a09023415da3c1e853e6d7c5fd237335b88c3c268f2e71dc1c6b004c",
+    "bytes": 7804,
+    "images": [
+      {
+        "index": 0,
+        "label": "e1",
+        "sha256": "a964c647a09023415da3c1e853e6d7c5fd237335b88c3c268f2e71dc1c6b004c",
+        "width": 800,
+        "height": 480,
+        "bytes": 7804
+      }
+    ],
+    "pages": []
+  },
+  {
+    "id": "e2",
+    "kind": "pdf",
+    "name": "requirements.pdf",
+    "source_sha256": "2827ece82fb28cecc45bb0323bc59b70d83bb238e11a57d2d0bcc47a36e466a9",
+    "bytes": 1949,
+    "images": [
+      {
+        "index": 1,
+        "label": "e2 pagina 1",
+        "sha256": "b38bee9ad32e9b813f88f4daa0b253dc05b864b5c72aa2068ad298f2d3eca089",
+        "width": 840,
+        "height": 600,
+        "bytes": 23390
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "text": "Selected engineering requirements\nWidth 240 mm, height 140 mm.\nWall 4 mm; border 12 mm.\nConfirm dimensions before modeling.\n",
+        "no_text": false
+      }
+    ]
+  }
+]

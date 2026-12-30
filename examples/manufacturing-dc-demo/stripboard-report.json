@@ -1,0 +1,807 @@
+{
+  "project_name": "Partitore ideale 10 V",
+  "snapshot": "5f360e1efa6df59a53b77a505001accb85f32fdd0eb9f9d878ffafa4ac3eeb7a",
+  "ready_for_review": true,
+  "bom": [
+    {
+      "instance_id": "V1",
+      "label": "V1",
+      "component_id": "source",
+      "name": "Sorgente ideale 10 V",
+      "source": "",
+      "verified": false,
+      "boards": [
+        "ST1"
+      ],
+      "missing_pins": []
+    },
+    {
+      "instance_id": "R1",
+      "label": "R1",
+      "component_id": "resistor",
+      "name": "Resistenza ideale 1 kΩ",
+      "source": "",
+      "verified": false,
+      "boards": [
+        "ST1"
+      ],
+      "missing_pins": []
+    },
+    {
+      "instance_id": "R2",
+      "label": "R2",
+      "component_id": "resistor",
+      "name": "Resistenza ideale 1 kΩ",
+      "source": "",
+      "verified": false,
+      "boards": [
+        "ST1"
+      ],
+      "missing_pins": []
+    }
+  ],
+  "purchase_bom": [
+    {
+      "component_id": "resistor",
+      "name": "Resistenza ideale 1 kΩ",
+      "source": "",
+      "verified": false,
+      "quantity": 2,
+      "references": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "component_id": "source",
+      "name": "Sorgente ideale 10 V",
+      "source": "",
+      "verified": false,
+      "quantity": 1,
+      "references": [
+        "V1"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "kind": "board",
+      "description": "ST1 / stripboard",
+      "quantity": 1,
+      "unit": "pz",
+      "note": "21.78 × 14.16 mm (ingombro XY nominale)"
+    }
+  ],
+  "boards": [
+    {
+      "id": "ST1",
+      "kind": "stripboard",
+      "rect": [
+        -2.0,
+        -2.0,
+        19.78,
+        12.16
+      ],
+      "holes": [
+        {
+          "row": 0,
+          "column": 0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "x": 2.54,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "x": 5.08,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "x": 7.62,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "x": 10.16,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "x": 12.7,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "x": 15.24,
+          "y": 0.0
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "x": 17.78,
+          "y": 0.0
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "x": 0.0,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "x": 2.54,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "x": 5.08,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "x": 7.62,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "x": 10.16,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "x": 12.7,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "x": 15.24,
+          "y": 2.54
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "x": 17.78,
+          "y": 2.54
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "x": 0.0,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "x": 2.54,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "x": 5.08,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "x": 7.62,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "x": 10.16,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "x": 12.7,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "x": 15.24,
+          "y": 5.08
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "x": 17.78,
+          "y": 5.08
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "x": 0.0,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "x": 2.54,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "x": 5.08,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "x": 7.62,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "x": 10.16,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "x": 12.7,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "x": 15.24,
+          "y": 7.62
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "x": 17.78,
+          "y": 7.62
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "x": 0.0,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "x": 2.54,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "x": 5.08,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "x": 7.62,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "x": 10.16,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "x": 12.7,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "x": 15.24,
+          "y": 10.16
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "x": 17.78,
+          "y": 10.16
+        }
+      ],
+      "native_strips": true,
+      "groups": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ]
+      ],
+      "pins": [
+        {
+          "instance_id": "R1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 1,
+          "label": "R1",
+          "net_id": "VCC",
+          "net_name": "VCC"
+        },
+        {
+          "instance_id": "R1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 0,
+          "column": 3,
+          "label": "R1",
+          "net_id": "OUT",
+          "net_name": "OUT"
+        },
+        {
+          "instance_id": "R2",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 4,
+          "label": "R2",
+          "net_id": "OUT",
+          "net_name": "OUT"
+        },
+        {
+          "instance_id": "R2",
+          "pin": "2",
+          "board": "ST1",
+          "row": 2,
+          "column": 4,
+          "label": "R2",
+          "net_id": "GND",
+          "net_name": "GND"
+        },
+        {
+          "instance_id": "V1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 0,
+          "label": "V1",
+          "net_id": "VCC",
+          "net_name": "VCC"
+        },
+        {
+          "instance_id": "V1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 2,
+          "column": 1,
+          "label": "V1",
+          "net_id": "GND",
+          "net_name": "GND"
+        }
+      ],
+      "bodies": [],
+      "cuts": [
+        {
+          "board": "ST1",
+          "row": 0,
+          "column": 1,
+          "next_column": 2,
+          "x": 3.81,
+          "y": 0.0
+        }
+      ]
+    }
+  ],
+  "wires": [],
+  "cuts": [
+    {
+      "board": "ST1",
+      "row": 0,
+      "column": 1,
+      "next_column": 2,
+      "x": 3.81,
+      "y": 0.0
+    }
+  ],
+  "pcb": [],
+  "physical": {
+    "boards": 1,
+    "placed_pins": 6,
+    "wires": [],
+    "nets": [
+      {
+        "net_id": "VCC",
+        "name": "VCC",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "OUT",
+        "name": "OUT",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "GND",
+        "name": "GND",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      }
+    ],
+    "issues": [],
+    "geometry": {
+      "boards": [
+        {
+          "id": "ST1",
+          "kind": "stripboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            19.78,
+            12.16
+          ],
+          "bounds": [
+            -2.0,
+            -2.0,
+            -1.6,
+            19.78,
+            12.16,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "bodies": [],
+      "issues": [],
+      "valid": true,
+      "unmodeled_instances": [
+        "R1",
+        "R2",
+        "V1"
+      ],
+      "note": "Ingombri parallelepipedi nominali; nessun controllo di piegatura terminali, qualità contatti, accessibilità, saldatura o incastri reali. Margini e spessori devono essere misurati.",
+      "pins": [
+        {
+          "instance_id": "R1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "instance_id": "R1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 0,
+          "column": 3
+        },
+        {
+          "instance_id": "R2",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "instance_id": "R2",
+          "pin": "2",
+          "board": "ST1",
+          "row": 2,
+          "column": 4
+        },
+        {
+          "instance_id": "V1",
+          "pin": "1",
+          "board": "ST1",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "V1",
+          "pin": "2",
+          "board": "ST1",
+          "row": 2,
+          "column": 1
+        }
+      ]
+    },
+    "complete": true,
+    "note": "Continuità nominale del cablaggio dichiarato; controlli di ingombro separati in geometry; nessuna saldatura reale, portata o simulazione elettrica. straight_mm misura le superfici superiori per compatibilità; termination_mm, se presente, usa le facce di terminazione nominali. Non lunghezze di taglio."
+  },
+  "erc": {
+    "issues": [
+      {
+        "code": "UNKNOWN_PIN",
+        "message": "VCC: tipo elettrico non noto.",
+        "severity": "warning",
+        "net_id": "VCC",
+        "pins": [
+          {
+            "instance_id": "V1",
+            "pin": "1"
+          },
+          {
+            "instance_id": "R1",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "code": "UNKNOWN_PIN",
+        "message": "OUT: tipo elettrico non noto.",
+        "severity": "warning",
+        "net_id": "OUT",
+        "pins": [
+          {
+            "instance_id": "R1",
+            "pin": "2"
+          },
+          {
+            "instance_id": "R2",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "code": "UNKNOWN_PIN",
+        "message": "GND: tipo elettrico non noto.",
+        "severity": "warning",
+        "net_id": "GND",
+        "pins": [
+          {
+            "instance_id": "V1",
+            "pin": "2"
+          },
+          {
+            "instance_id": "R2",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "code": "UNVERIFIED_COMPONENT",
+        "message": "V1: specifiche non confermate.",
+        "severity": "warning",
+        "net_id": null,
+        "pins": []
+      },
+      {
+        "code": "UNVERIFIED_COMPONENT",
+        "message": "R1: specifiche non confermate.",
+        "severity": "warning",
+        "net_id": null,
+        "pins": []
+      },
+      {
+        "code": "UNVERIFIED_COMPONENT",
+        "message": "R2: specifiche non confermate.",
+        "severity": "warning",
+        "net_id": null,
+        "pins": []
+      }
+    ],
+    "net_count": 3,
+    "pin_count": 6,
+    "error_count": 0,
+    "warning_count": 6,
+    "note": "ERC nominale, non simulazione: nessun modello di corrente, limiti assoluti o comportamento dinamico."
+  },
+  "spatial_status": null,
+  "spatial_diagnostics": [],
+  "carriers": [],
+  "steps": [
+    "Confrontare ogni pinout e contatto con datasheet e basette reali; circuito disalimentato.",
+    "Preparare le basette e verificare ogni taglio prima di montare i componenti.",
+    "Montare i componenti e collegare i terminali numerati; lato inferiore specchiato lungo X.",
+    "Verificare continuità, corti, polarità, isolamento, accessibilità e dimensioni prima di alimentare.",
+    "Verificare i Gerber in un visualizzatore indipendente e con il produttore."
+  ],
+  "note": "Pacchetto di revisione, non certificazione produttiva. Lunghezze rettilinee non sono tagli; stime di taglio solo da studio spaziale completo, con riserva e terminazioni dichiarate. Ponti di stagno esclusi dal taglio filo. Mappe schematiche, non dime in scala."
+}

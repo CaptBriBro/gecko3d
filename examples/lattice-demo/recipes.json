@@ -1,0 +1,22 @@
+{
+  "gyroid": {
+    "pattern": "gyroid",
+    "period_mm": 12,
+    "voxel_mm": 0.75,
+    "skin_mm": 2.5,
+    "threshold_low": 0.35,
+    "threshold_high": 0.35,
+    "gradient_axis": "z",
+    "keepouts": []
+  },
+  "schwarz-p": {
+    "pattern": "schwarz_p",
+    "period_mm": 12,
+    "voxel_mm": 0.75,
+    "skin_mm": 2.5,
+    "threshold_low": 0.25,
+    "threshold_high": 0.55,
+    "gradient_axis": "z",
+    "keepouts": []
+  }
+}

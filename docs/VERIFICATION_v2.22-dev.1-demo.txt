@@ -1,0 +1,72 @@
+ecad-cad project_patch project
+organic-enclosure organic_enclosure asset
+bent-tube bent_tube zip
+lattice lattice asset
+analysis manufacturing_analysis report
+print-job print_job zip
+{
+  "actions": 6,
+  "reimported": 13,
+  "records": [
+    {
+      "name": "ecad-cad",
+      "kind": "project_patch",
+      "output": "project",
+      "review_hash": "ee87442df82c4c5e12e490d6c8f71e7ece23cf4ef92761be550ffa02c313fe05",
+      "source_asset_id": null,
+      "derived_asset_id": null,
+      "model": "manual",
+      "provider_called": false
+    },
+    {
+      "name": "organic-enclosure",
+      "kind": "organic_enclosure",
+      "output": "asset",
+      "review_hash": "07df1f5286e095100e87979d375b92008a6acc6e9393d1f49b83bd0a20890c4a",
+      "source_asset_id": "2eff9b9af8794de081090a885e5ec845",
+      "derived_asset_id": "17925fbeae27406e9f66a1580d35487e",
+      "model": "manual",
+      "provider_called": false
+    },
+    {
+      "name": "bent-tube",
+      "kind": "bent_tube",
+      "output": "zip",
+      "review_hash": "bbad87c3685a54f21c925c33f03fcca612addf7e3495fa9f18fb649dfd1bd262",
+      "source_asset_id": null,
+      "derived_asset_id": null,
+      "model": "manual",
+      "provider_called": false
+    },
+    {
+      "name": "lattice",
+      "kind": "lattice",
+      "output": "asset",
+      "review_hash": "6b51a83536cf7af5cf331148332728e9970fa0a046d7c5f73db19e3ce3f52a4e",
+      "source_asset_id": "8773ba54934e4b01ad17c4e87ad6f8e4",
+      "derived_asset_id": "32c8365c89214c65b2648ff8b2a57dda",
+      "model": "manual",
+      "provider_called": false
+    },
+    {
+      "name": "analysis",
+      "kind": "manufacturing_analysis",
+      "output": "report",
+      "review_hash": "6e0add46444995ed8884d2c3e59cf6f1d826edea7270b82b1d7d0a0693d3cdb6",
+      "source_asset_id": "32c8365c89214c65b2648ff8b2a57dda",
+      "derived_asset_id": null,
+      "model": "manual",
+      "provider_called": false
+    },
+    {
+      "name": "print-job",
+      "kind": "print_job",
+      "output": "zip",
+      "review_hash": "bae8b76682f982b3d7d36c86c399cbca9fb6ab512ada68d4ad9d87ab66cf1f92",
+      "source_asset_id": "32c8365c89214c65b2648ff8b2a57dda",
+      "derived_asset_id": null,
+      "model": "manual",
+      "provider_called": false
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "recipe": {
+    "source_sha256": "7e5425f4c07b02d66d56ba4e6f2e8845070a725d9eac714bb249be194a6eb7db",
+    "joints": [
+      {
+        "node": 1,
+        "parent": null,
+        "pivot": [
+          0.21184122562408447,
+          -0.004482865333557129,
+          0.9560722708702087
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": 0.0
+      },
+      {
+        "node": 3,
+        "parent": 1,
+        "pivot": [
+          0.217315673828125,
+          0.21690097451210022,
+          0.45675966143608093
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": 0.0
+      },
+      {
+        "node": 5,
+        "parent": 3,
+        "pivot": [
+          -0.1561569795012474,
+          0.22223982214927673,
+          0.022228091955184937
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": 0.0
+      },
+      {
+        "node": 4,
+        "parent": 5,
+        "pivot": [
+          -0.1904919072985649,
+          -0.2489714566618204,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": 0.0
+      },
+      {
+        "node": 2,
+        "parent": 3,
+        "pivot": [
+          0.16636407375335693,
+          0.24159210920333862,
+          -0.524804100394249
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0,
+        "angle": 0.0
+      }
+    ]
+  },
+  "node": 3,
+  "dimensions": {
+    "pin_diameter": 5.0,
+    "radial_clearance": 0.25,
+    "wall": 2.0,
+    "central_length": 10.0,
+    "knuckle_length": 6.0,
+    "axial_clearance": 0.3,
+    "leaf_length": 12.0,
+    "leaf_thickness": 3.0,
+    "mounting_diameter": 3.0
+  },
+  "sample_step": 15.0
+}

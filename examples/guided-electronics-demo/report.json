@@ -1,0 +1,584 @@
+{
+  "base": {
+    "instances": 2,
+    "nets": 4,
+    "endpoints": {
+      "3V3": 2,
+      "GND": 2,
+      "SDA": 2,
+      "SCL": 2
+    },
+    "erc": {
+      "warnings": [
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "errors": 0
+  },
+  "inserted": {
+    "instances": 3,
+    "nets": 4,
+    "endpoints": {
+      "3V3": 2,
+      "GND": 2,
+      "SDA": 2,
+      "SCL": 2
+    },
+    "erc": {
+      "warnings": [
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo): specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo)/VCC: alimentazione o massa non collegata nello schema."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo)/GND: alimentazione o massa non collegata nello schema."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "errors": 0
+  },
+  "good": {
+    "instances": 3,
+    "nets": 4,
+    "endpoints": {
+      "3V3": 2,
+      "GND": 3,
+      "SDA": 2,
+      "SCL": 2
+    },
+    "erc": {
+      "warnings": [
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo): specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo)/VCC: alimentazione o massa non collegata nello schema."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              30.73,
+              -4.5
+            ]
+          ],
+          "estimated_length_mm": 62.17
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "errors": 0
+  },
+  "bad": {
+    "instances": 3,
+    "nets": 4,
+    "endpoints": {
+      "3V3": 3,
+      "GND": 2,
+      "SDA": 2,
+      "SCL": 2
+    },
+    "erc": {
+      "warnings": [
+        {
+          "severity": "error",
+          "message": "3V3: possibile corto alimentazione/massa."
+        },
+        {
+          "severity": "warning",
+          "message": "3V3: livelli nominali diversi, verificare compatibilità."
+        },
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo): specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo)/VCC: alimentazione o massa non collegata nello schema."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              30.73,
+              -4.5
+            ]
+          ],
+          "estimated_length_mm": 62.88
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "errors": 1
+  },
+  "final": {
+    "instances": 3,
+    "nets": 4,
+    "endpoints": {
+      "3V3": 3,
+      "GND": 3,
+      "SDA": 2,
+      "SCL": 2
+    },
+    "erc": {
+      "warnings": [
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U3 · Sensore I²C (modello demo): specifiche non confermate."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              28.19,
+              -4.5
+            ]
+          ],
+          "estimated_length_mm": 59.81
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              30.73,
+              -4.5
+            ]
+          ],
+          "estimated_length_mm": 62.17
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "errors": 0
+  },
+  "reference_geometry": {
+    "mesh_count": 21,
+    "bounds_mm": [
+      [
+        -19.0,
+        -11.260000228881836,
+        2.799999952316284
+      ],
+      [
+        39.5,
+        11.260000228881836,
+        9.000000000000002
+      ]
+    ],
+    "mm_per_unit": 1000,
+    "note": "Ingombri di riferimento e contatti del motore di assemblaggio, non un modello di produzione. Collegamenti concettuali."
+  },
+  "layout_issues": [
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U1 · ESP32: specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U2 · I²C: specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U3 · Sensore I²C (modello demo): specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "WIRE_CROSSINGS",
+      "message": "11 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza."
+    }
+  ],
+  "assembly_warnings": [
+    "Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+    "U1 · ESP32: specifiche da confermare.",
+    "U2 · I²C: specifiche da confermare.",
+    "U3 · Sensore I²C (modello demo): specifiche da confermare.",
+    "11 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.",
+    "3 componenti rappresentati con ingombri semplificati."
+  ]
+}

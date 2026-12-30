@@ -1,0 +1,36 @@
+{
+  "before": {
+    "A": {
+      "width_mm": 10,
+      "volume_mm3": 240.0,
+      "body_id": "33807e2d-246f-5005-8a0b-985044f9139c"
+    },
+    "B": {
+      "width_mm": 10,
+      "volume_mm3": 240.0,
+      "body_id": "4fb04a42-8a10-5cb8-96e7-f40ecc6af8fb"
+    },
+    "C": {
+      "width_mm": 2,
+      "volume_mm3": 48.0,
+      "body_id": "d5234f5a-d03b-51ee-8de2-0535a6169183"
+    }
+  },
+  "after": {
+    "A": {
+      "width_mm": 25,
+      "volume_mm3": 600.0,
+      "body_id": "33807e2d-246f-5005-8a0b-985044f9139c"
+    },
+    "B": {
+      "width_mm": 20,
+      "volume_mm3": 480.0,
+      "body_id": "4fb04a42-8a10-5cb8-96e7-f40ecc6af8fb"
+    },
+    "C": {
+      "width_mm": 7,
+      "volume_mm3": 168.0,
+      "body_id": "d5234f5a-d03b-51ee-8de2-0535a6169183"
+    }
+  }
+}

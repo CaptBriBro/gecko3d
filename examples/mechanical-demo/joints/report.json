@@ -1,0 +1,28 @@
+{
+  "printable_ids": [
+    "d51d1b83-5a33-4fd0-8b0b-b90fefb73419",
+    "bdd3fc3c-fbd8-439a-9c94-04179ba678ed"
+  ],
+  "warnings": [
+    "Pezzi indipendenti, coordinate locali XY allineate e Z del superiore = altezza nominale del corpo inferiore.",
+    "Verificare il gioco e la resistenza con la stampante reale. Le posizioni di stampa non vengono alterate.",
+    "2 giunzioni posizionate automaticamente sulle superfici comuni.",
+    "Perno di centraggio, non incastro a scatto; serve ritenzione supplementare se il pezzo deve resistere alla trazione."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "d51d1b83-5a33-4fd0-8b0b-b90fefb73419",
+      "name": "Base",
+      "role": null,
+      "assembly_pose": null
+    },
+    {
+      "file": "part-02.stl",
+      "id": "bdd3fc3c-fbd8-439a-9c94-04179ba678ed",
+      "name": "Coperchio",
+      "role": null,
+      "assembly_pose": null
+    }
+  ]
+}

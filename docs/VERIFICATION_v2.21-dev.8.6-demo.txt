@@ -1,0 +1,78 @@
+{
+  "ports": [
+    {
+      "center_mm": [
+        -18.0,
+        0.0,
+        -130.0
+      ],
+      "nominal_diameter_mm": 4.0,
+      "bore_mm": 2.0
+    },
+    {
+      "center_mm": [
+        18.0,
+        0.0,
+        -130.0
+      ],
+      "nominal_diameter_mm": 4.0,
+      "bore_mm": 2.0
+    }
+  ],
+  "retained_centerline_mm": 90.84955592153875,
+  "retained_lumen_cad_mm3": 1141.6491898600054,
+  "body_removed_mm3": 271800.0326796584,
+  "trimmed_material_mm3": 2333398.636554432,
+  "nominal_gasket_squeeze_pct": 20.000000000000007,
+  "nominal_gasket_fill_pct": 87.5,
+  "fastening": {
+    "geometry_verified": true,
+    "holes": [
+      {
+        "center_mm": [
+          -18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          -18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          -8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      },
+      {
+        "center_mm": [
+          18.0,
+          8.5,
+          -130.0
+        ],
+        "pilot_mm": 2.4,
+        "depth_mm": 5.0,
+        "clearance_mm": 3.2
+      }
+    ],
+    "removed_mm3": 90.33251161222711,
+    "fastener_count": 4,
+    "nominal_engagement_mm": 5.0,
+    "hardware_selection_verified": false
+  }
+}
+Reimported 28 files

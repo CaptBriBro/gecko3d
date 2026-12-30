@@ -1,0 +1,5 @@
+
+> forma-maker-studio@2.19.0-dev.17.4 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

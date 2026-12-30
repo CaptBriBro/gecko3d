@@ -1,0 +1,5 @@
+# SAL — v2.21-dev.5
+
+- Guscio organico locale implementato: esterno GLB e UV invariati, cavità voxel approssimata, rinforzi locali, stima conservativa distanza, limite griglia e controllo orientamento, archivio e anteprima/sezione API e GUI sorgenti. Demo 37440.87 mm³ iniziali, cavità uniforme 11249.00 mm³, cavità rinforzata 10850.93 mm³; due metà GLB/STL chiuse. Conservato anche foro passante nell'esempio di test anulare.
+- Griglia parametrica su faccia CAD piana implementata su richiesta: tre pattern, bordo, passo/densità, nervature, profondità e rotazione, ricetta associativa, modifica/rimozione e preview tramite API meccanica e sorgenti GUI. Verifica B-rep e volume, tre STEP/STL reimportati. Demo esagoni 30.83%, quadrati 41.07%, circoli 32.26% materiale rimosso.
+- Residui: adattamento a mesh e superfici curve, pattern Voronoi e reticoli volumetrici, gradiente densità, spessore esatto e misure certificate, cavità multiple, ancoraggio giunti, camere e fluidica, resistenza/tenuta/stampabilità fisica. Vite/browser, SQLModel reale, MCP live, regressione integrale aperti.

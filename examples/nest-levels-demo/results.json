@@ -1,0 +1,149 @@
+{
+  "settings": {
+    "width": 174,
+    "length": 87,
+    "height": 26,
+    "wall": 4.5,
+    "corner_radius": 8,
+    "screw_style": "boss",
+    "screw_count": 4,
+    "opening_width": 11,
+    "left_offset": 18,
+    "right_offset": -18,
+    "right_open": true,
+    "bottom_enabled": true,
+    "bottom_offset": 0,
+    "chamber_mode": "paths",
+    "path_walls": [
+      {
+        "kind": "line",
+        "start": [
+          -42,
+          -39
+        ],
+        "end": [
+          -42,
+          39
+        ],
+        "thickness": 3,
+        "entrances": [
+          {
+            "position": 39,
+            "width": 9,
+            "height": 7
+          }
+        ]
+      },
+      {
+        "kind": "line",
+        "start": [
+          42,
+          -39
+        ],
+        "end": [
+          42,
+          39
+        ],
+        "thickness": 3,
+        "entrances": [
+          {
+            "position": 39,
+            "width": 9,
+            "height": 7
+          }
+        ]
+      }
+    ],
+    "lid_mode": "frame",
+    "lid": 3.5,
+    "lid_recess_depth": 3.5,
+    "panel_inset": 12,
+    "frame_width": 15,
+    "panel_thickness": 2,
+    "lid_rim": 1.2,
+    "lid_fit_clearance": 0.25,
+    "panel_fit_clearance": 0.25,
+    "lid_support_thickness": 6.5,
+    "panel_support_overlap": 8,
+    "floor_levels": [
+      {
+        "center": [
+          0,
+          0
+        ],
+        "width": 24,
+        "length": 20,
+        "rise": 6,
+        "ramp_side": "left",
+        "ramp_length": 15
+      },
+      {
+        "center": [
+          62,
+          12
+        ],
+        "width": 16,
+        "length": 12,
+        "rise": 3,
+        "ramp_side": "bottom",
+        "ramp_length": 10
+      }
+    ]
+  },
+  "parts": {
+    "body": {
+      "volume_mm3": 144889.74675904334,
+      "step_volume_mm3": 144889.74675903487,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "lid": {
+      "volume_mm3": 23091.95826446292,
+      "step_volume_mm3": 23091.958264463115,
+      "position": [
+        0.0,
+        0.0,
+        22.5
+      ]
+    },
+    "gate_left": {
+      "volume_mm3": 705.6000000000045,
+      "step_volume_mm3": 705.6000000000045,
+      "position": [
+        -70.21999999999998,
+        18.0,
+        6.5
+      ]
+    },
+    "gate_right": {
+      "volume_mm3": 705.6000000000045,
+      "step_volume_mm3": 705.5999999999989,
+      "position": [
+        79.86999999999999,
+        -18.0,
+        16.25
+      ]
+    },
+    "gate_bottom": {
+      "volume_mm3": 705.5999999999993,
+      "step_volume_mm3": 705.6000000000003,
+      "position": [
+        0.0,
+        -26.720000000000002,
+        6.5
+      ]
+    },
+    "panel": {
+      "volume_mm3": 18766.6,
+      "step_volume_mm3": 18766.6,
+      "position": [
+        0.0,
+        0.0,
+        20.5
+      ]
+    }
+  }
+}

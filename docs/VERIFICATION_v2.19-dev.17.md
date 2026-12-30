@@ -1,0 +1,9 @@
+# Verifiche e revisione mirata — v2.19-dev.17
+
+- Suite aggregata conclusa: 47 test superati in 31,24 s (`test_quick_joint.py`, `test_nest_connector.py`, `test_nest_accessories.py`, `test_printable_joints.py`). Comprende 10 nuovi test. Suite dedicata finale: 11 test superati, incluso il caricamento effettivo del progetto dev.16 e aggiornamento di K1 con ID invariato. Le sessioni si sovrappongono, non sommarle.
+- Esempio `quick-joint-demo`: 8 STL + 8 STEP; tutti gli STEP reimportati, validi e concordanti con misure originali entro 0,0001 mm³. Intersezione massima fra 8 parti = 0 mm³. Box 100 e 120 × 110 × 30 mm; tunnel centrale, due chiavi, coperchi pieni, offset B=110,25 mm; ciascuna chiave 2462 mm³.
+- Revisione: estrazione dei profili comuni in `rail_joints.py`; conservazione delle sezioni legacy; direzione inversa per femmina/maschio integrati (il verso precedente interferiva con il coperchio); stop superiore con contatto esatto (un overlap di 0,02 mm nella presa produceva una collisione con il coperchio ed è stato rimosso). Sede cieca con materiale residuo; verifica disallineamenti, incompatibilità delle prese, quote e interferenze. Non prova cinematica continua.
+- `joint_key` è un comando e generatore OOP autonomo; le sedi sono ancora specifiche del generatore nest. Alias legacy mantenuto. Accesso dall’alto supportato esclusivamente con coperchio pieno tradizionale. Nessun blocco anti-estrazione, cartuccia-porta universale o montaggio automatico delle sedi su facce arbitrarie in questa release.
+- TypeScript mirato dei modelli, API, helper spline: exit 0. `npm run check` non concluso: `svelte-kit: not found`. Componenti Svelte non compilati, GUI non verificata. SQLModel mancante, shim Pydantic nei test. CadQuery/OpenCascade reali. Nessun test DB/HTTP/E2E integrale, nessuna prova fisica. Revisione non esaustiva.
+
+Consegna dev.17: 1828 file complessivi; tutti i 1798 percorsi della dev.16 conservati. Cache e bytecode esclusi.

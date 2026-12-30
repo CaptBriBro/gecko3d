@@ -1,0 +1,233 @@
+{
+  "review_hash": "6b51a83536cf7af5cf331148332728e9970fa0a046d7c5f73db19e3ce3f52a4e",
+  "kind": "lattice",
+  "output": "asset",
+  "report": {
+    "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+    "options": {
+      "pattern": "gyroid",
+      "period_mm": 16.0,
+      "voxel_mm": 1.0,
+      "skin_mm": 3.0,
+      "threshold_low": 0.35,
+      "threshold_high": 0.35,
+      "gradient_axis": "z",
+      "keepouts": [],
+      "target_removed_fraction": null,
+      "target_tolerance": 0.01,
+      "final_target_removed_fraction": null,
+      "reinforcements": [],
+      "drains": [],
+      "drain_probe_diameter_mm": null,
+      "require_all_drained": true,
+      "auto_drain": {
+        "diameter_mm": 6.0,
+        "max_ports": 12,
+        "directions": [
+          "-z",
+          "+z",
+          "-x",
+          "+x",
+          "-y",
+          "+y"
+        ]
+      }
+    },
+    "mm_per_unit": 20.0,
+    "grid": [
+      50,
+      51,
+      72
+    ],
+    "source_volume_mm3": 37440.865533683056,
+    "material_volume_mm3": 32568.250127653435,
+    "removed_mm3": 4872.615406029621,
+    "removed_fraction": 0.13014163365550546,
+    "eligible_voxels": 6708,
+    "removed_voxels": 4919,
+    "voxelization_error_fraction": 0.00037033154777317394,
+    "closed_void_components": 0,
+    "omitted_small_components": 15,
+    "retained_material_voxel_connected": true,
+    "conditional_clearance_lower_mm": null,
+    "texture_preserved": false,
+    "bands": [],
+    "topology": {
+      "faces": 30836,
+      "vertices": 15384,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 4.07103126595668
+    },
+    "drainage": {
+      "ports": [
+        {
+          "start_mm": [
+            -25.756674766540527,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "end_mm": [
+            -9.827000000000002,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "diameter_mm": 6.0,
+          "opening_voxels": 29
+        },
+        {
+          "start_mm": [
+            28.647805213928223,
+            12.317,
+            -5.728999999999999
+          ],
+          "end_mm": [
+            5.172999999999998,
+            12.317,
+            -5.728999999999999
+          ],
+          "diameter_mm": 6.0,
+          "opening_voxels": 29
+        }
+      ],
+      "connected_void_fraction": 1.0,
+      "trapped_void_voxels": 0,
+      "original_closed_void_voxels": 0,
+      "all_new_voids_exterior": true,
+      "extra_cut_voxels": 601,
+      "removed_voxel_mm3": 4919.0,
+      "reconstruction_delta_mm3": 60.2501276534349
+    },
+    "note": "Ricostruzione voxel neutra: texture non trasferita, pelle modificata alle bocche e approssimata altrove. Connettività a 6 vicini, non prova di drenaggio fisico, passaggio minimo, pulizia, spessore o resistenza.",
+    "automatic_drainage": {
+      "strategy": "bounded_axis_greedy",
+      "candidate_trials": 2,
+      "initial_components": 3,
+      "ports": 2,
+      "unconnected_voxels": 0,
+      "failed_component_ids": [],
+      "drains": [
+        {
+          "start_mm": [
+            -25.756674766540527,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "end_mm": [
+            -9.827000000000002,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "diameter_mm": 6.0
+        },
+        {
+          "start_mm": [
+            28.647805213928223,
+            12.317,
+            -5.728999999999999
+          ],
+          "end_mm": [
+            5.172999999999998,
+            12.317,
+            -5.728999999999999
+          ],
+          "diameter_mm": 6.0
+        }
+      ],
+      "note": "Ricerca assiale limitata a 96 tentativi e 8 linee candidate per direzione/componente; non ottimo globale. Verifica finale identica ai drenaggi manuali."
+    },
+    "manufacturing": {
+      "bounds_mm": [
+        [
+          -19.327000379562378,
+          -22.183001041412354,
+          -32.22899913787842
+        ],
+        [
+          22.672998905181885,
+          21.816999912261963,
+          31.770999431610107
+        ]
+      ],
+      "volume_mm3": 32568.250127653435,
+      "surface_area_mm2": 10777.557771683052,
+      "overhang_angle_deg": 45,
+      "orientations": [
+        {
+          "build_axis": [
+            1,
+            0,
+            0
+          ],
+          "height_mm": 41.99999928474426,
+          "downward_area_mm2": 874.0914388592839,
+          "downward_area_fraction": 0.08110292307185503
+        },
+        {
+          "build_axis": [
+            -1,
+            0,
+            0
+          ],
+          "height_mm": 41.99999928474426,
+          "downward_area_mm2": 901.2975616987137,
+          "downward_area_fraction": 0.08362725403957308
+        },
+        {
+          "build_axis": [
+            0,
+            1,
+            0
+          ],
+          "height_mm": 44.000000953674316,
+          "downward_area_mm2": 1061.6665727131708,
+          "downward_area_fraction": 0.09850715674218818
+        },
+        {
+          "build_axis": [
+            0,
+            -1,
+            0
+          ],
+          "height_mm": 44.000000953674316,
+          "downward_area_mm2": 1036.7325602574294,
+          "downward_area_fraction": 0.09619364444339513
+        },
+        {
+          "build_axis": [
+            0,
+            0,
+            1
+          ],
+          "height_mm": 63.999998569488525,
+          "downward_area_mm2": 716.1729572574625,
+          "downward_area_fraction": 0.06645039371898658
+        },
+        {
+          "build_axis": [
+            0,
+            0,
+            -1
+          ],
+          "height_mm": 63.999998569488525,
+          "downward_area_mm2": 747.37422978269,
+          "downward_area_fraction": 0.06934541624507368
+        }
+      ],
+      "lowest_downward_area_axis": [
+        0,
+        0,
+        1
+      ],
+      "note": "Screening angolare su triangoli, include superfici interne; non calcola supporti effettivi, ponti, spessori locali o tempi slicer."
+    },
+    "derived_sha256": "69061d72eb39b69abc1dbf2dcb2ac478bac3516b9c906b72397d1d7fb5ad3bee"
+  },
+  "warnings": [],
+  "blockers": [],
+  "note": "Controlli nominali del motore selezionato, non certificazione. Nessuna modifica persistente durante la revisione."
+}

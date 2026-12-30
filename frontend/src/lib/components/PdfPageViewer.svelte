@@ -1,0 +1,27 @@
+<script lang="ts">
+ import {api} from '$lib/services/api';
+ import type {PagePreview,PageRegion,RegionBox} from '$lib/models/design';
+ let {file,regions=[],onRegion,focus=null,expectedHash=null}:{file:File;regions:PageRegion[];onRegion?:(region:PageRegion)=>void;focus?:{page:number;box?:RegionBox|null}|null;expectedHash?:string|null}=$props();
+ let page=$state(1),data=$state<PagePreview|null>(null),busy=$state(false),error=$state(''),kind=$state<PageRegion['kind']>('pinout');
+ let surface=$state<HTMLDivElement>();let start=$state<{x:number;y:number}|null>(null),end=$state<{x:number;y:number}|null>(null),counter=0;
+ let box=$derived(start&&end?{x0:Math.min(start.x,end.x),y0:Math.min(start.y,end.y),x1:Math.max(start.x,end.x),y1:Math.max(start.y,end.y)}:null);
+ function coords(e:PointerEvent){const r=surface!.getBoundingClientRect();return {x:Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),y:Math.min(1,Math.max(0,(e.clientY-r.top)/r.height))}}
+ async function load(n:number,f:File){const token=++counter;busy=true;error='';data=null;start=null;end=null;try{const result=await api.pdfPage(f,n);if(token!==counter)return;if(expectedHash&&expectedHash!==result.sha256)throw Error('Il PDF non corrisponde alla fonte originale (SHA-256).');data=result}catch(e){if(token===counter)error=String(e)}finally{if(token===counter)busy=false}}
+ $effect(()=>{const n=page,f=file;void load(n,f);return()=>{counter++}});
+ $effect(()=>{if(focus)page=focus.page});
+ function begin(e:PointerEvent){if(!onRegion||e.button!==0)return;surface!.setPointerCapture(e.pointerId);start=coords(e);end=start}
+ function move(e:PointerEvent){if(start)end=coords(e)}
+ function finish(e:PointerEvent){if(!start)return;const p=coords(e),q=start;start=null;end=null;const b={x0:Math.min(p.x,q.x),y0:Math.min(p.y,q.y),x1:Math.max(p.x,q.x),y1:Math.max(p.y,q.y)};if(b.x1-b.x0>=.005&&b.y1-b.y0>=.005)onRegion?.({...b,page,kind})}
+ const position=(b:RegionBox)=>`left:${b.x0*100}%;top:${b.y0*100}%;width:${(b.x1-b.x0)*100}%;height:${(b.y1-b.y0)*100}%`;
+</script>
+<div class="viewer">
+ <div class="row controls"><button disabled={busy||page<=1} onclick={()=>page--}>←</button><label>Pagina <input aria-label="Pagina PDF" type="number" min="1" max={data?.page_count??100000} value={page} onchange={e=>{const n=Number(e.currentTarget.value);if(Number.isInteger(n)&&n>=1&&n<=(data?.page_count??100000))page=n}}/></label><span>/ {data?.page_count??'…'}</span><button disabled={busy||!data||page>=data.page_count} onclick={()=>page++}>→</button>{#if onRegion}<select aria-label="Tipo area" bind:value={kind}><option value="pinout">Pinnatura</option><option value="dimensions">Quote meccaniche</option><option value="electrical">Specifiche elettriche</option><option value="other">Altro</option></select>{/if}</div>
+ {#if busy}<p class="muted">Caricamento pagina…</p>{/if}{#if error}<p class="error" role="alert">{error}</p>{/if}
+ {#if data}<div class="paper" bind:this={surface} class:selectable={!!onRegion} role="group" aria-label="Pagina PDF, trascina per selezionare un'area" onpointerdown={begin} onpointermove={move} onpointerup={finish} onpointercancel={()=>{start=null;end=null}}><img src={'data:image/png;base64,'+data.image} alt={'Pagina '+data.page+' di '+data.filename} draggable="false"/>{#each regions.filter(r=>r.page===page) as r}<div class="region" style={position(r)}><small>{r.kind}</small></div>{/each}{#if box}<div class="region live" style={position(box)}></div>{/if}{#if focus?.page===page&&focus.box}<div class="source" style={position(focus.box)}></div>{/if}</div>
+ {#if onRegion}<small class="muted">Trascina un rettangolo per includere un ritaglio ad alta risoluzione. Le pagine sono mostrate senza rotazione PDF.</small>{/if}
+ {#each data.warnings as warning}<p class="warning">{warning}</p>{/each}
+ <details><summary>Testo estratto</summary><pre>{data.text||'Nessun testo estraibile.'}</pre></details>
+ <details><summary>Tabelle candidate ({data.tables.length})</summary>{#each data.tables as table,i}<div class="table-scroll"><table><tbody>{#each table.rows as row}<tr>{#each row as cell}<td>{cell}</td>{/each}</tr>{/each}</tbody></table></div>{#if table.truncated}<small>Tabella {i+1} troncata.</small>{/if}{#if onRegion}<button onclick={()=>onRegion?.({...table.box,page,kind:'electrical'})}>Seleziona tabella {i+1}</button>{/if}{:else}<p class="muted">Nessuna tabella rilevata; usa una selezione manuale.</p>{/each}</details>
+ {/if}
+</div>
+<style>.viewer{display:grid;gap:7px;min-width:0}.controls{flex-wrap:wrap;justify-content:flex-start}.controls label{display:flex;align-items:center;gap:5px}.controls input{width:72px}.controls select{width:auto}.paper{position:relative;background:white;max-width:100%;user-select:none;line-height:0}.paper.selectable{touch-action:none;cursor:crosshair}.paper img{width:100%;height:auto;display:block;pointer-events:none}.region,.source{position:absolute;border:2px solid #168c78;background:#20b9a52a;pointer-events:none;box-sizing:border-box}.region small{position:absolute;top:0;left:0;background:#12675d;color:white;font:10px/1.2 system-ui;padding:2px}.live{border-style:dashed}.source{border-color:#e48a24;background:#e48a2433}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:250px;overflow:auto;font-size:11px}.table-scroll{overflow:auto;max-height:220px}table{border-collapse:collapse;font-size:11px}td{border:1px solid #566474;padding:4px}summary{cursor:pointer}</style>

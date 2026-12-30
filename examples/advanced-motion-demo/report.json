@@ -1,0 +1,72 @@
+{
+  "helical": {
+    "solids": 1,
+    "printable": 1,
+    "references": 0,
+    "max_intersection_mm3": 0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Elica approssimata da sezioni ruotate; modulo trasversale. Ruota singola, non coppia con ingranamento validato."
+    ]
+  },
+  "bevel": {
+    "solids": 1,
+    "printable": 1,
+    "references": 0,
+    "max_intersection_mm3": 0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Profilo dentato rastremato: prototipo di ruota conica, non dentatura conica coniugata."
+    ]
+  },
+  "rack_pinion": {
+    "solids": 2,
+    "printable": 2,
+    "references": 0,
+    "max_intersection_mm3": 0.0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Corsa teorica per giro: 62.832 mm. Posa nominale, non accoppiamento cinematico permanente."
+    ]
+  },
+  "pulley_pair": {
+    "solids": 3,
+    "printable": 2,
+    "references": 1,
+    "max_intersection_mm3": 0.0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Rapporto ideale condotto/motore: 0.8333. Cinghia liscia di riferimento, non dentata né stampabile garantita."
+    ]
+  },
+  "planetary": {
+    "solids": 6,
+    "printable": 6,
+    "references": 0,
+    "max_intersection_mm3": 0.0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Rapporto ideale con corona fissa e portasatelliti in uscita: 3.600:1. Corona interna approssimata; portasatelliti con perni integrati; nessun ingranamento dinamico, supporto corona o ritenzione assiale garantiti."
+    ]
+  },
+  "linear_actuator": {
+    "solids": 2,
+    "printable": 2,
+    "references": 0,
+    "max_intersection_mm3": 0.0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Modello di guida e stelo, non attuatore motorizzato. Ritenzione dello stelo non inclusa."
+    ]
+  },
+  "motor_kit": {
+    "solids": 3,
+    "printable": 1,
+    "references": 2,
+    "max_intersection_mm3": 0.0,
+    "warnings": [
+      "Geometria nominale: nessuna certificazione di stampa, resistenza, carico o movimento continuo.",
+      "Ingombro e albero generici di riferimento, non motore stampabile; verificare quote da datasheet."
+    ]
+  }
+}

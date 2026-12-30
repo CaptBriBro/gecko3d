@@ -1,0 +1,111 @@
+
+> forma-maker-studio@2.23.0-dev.1 test:workflow
+> tsc -p tests/tsconfig.workflow-graph.json && node -e "require('fs').writeFileSync('.test-build-graph/package.json', JSON.stringify({type:'commonjs'}))" && node --test tests/workflowGraph.test.cjs
+
+TAP version 13
+# Subtest: valid graph and typed edge separation
+ok 1 - valid graph and typed edge separation
+  ---
+  duration_ms: 1.777348
+  type: 'test'
+  ...
+# Subtest: invalid JSON remains unmodified
+ok 2 - invalid JSON remains unmodified
+  ---
+  duration_ms: 0.292289
+  type: 'test'
+  ...
+# Subtest: invalid action and reserved ID
+ok 3 - invalid action and reserved ID
+  ---
+  duration_ms: 1.477618
+  type: 'test'
+  ...
+# Subtest: reject future/self project and mesh references
+ok 4 - reject future/self project and mesh references
+  ---
+  duration_ms: 0.693281
+  type: 'test'
+  ...
+# Subtest: input choices only earlier compatible outputs
+ok 5 - input choices only earlier compatible outputs
+  ---
+  duration_ms: 0.492139
+  type: 'test'
+  ...
+# Subtest: report and zip cannot become mesh/project input
+ok 6 - report and zip cannot become mesh/project input
+  ---
+  duration_ms: 0.214542
+  type: 'test'
+  ...
+# Subtest: rename preserves references and original
+ok 7 - rename preserves references and original
+  ---
+  duration_ms: 0.245729
+  type: 'test'
+  ...
+# Subtest: rename updates project and after
+ok 8 - rename updates project and after
+  ---
+  duration_ms: 0.163365
+  type: 'test'
+  ...
+# Subtest: delete referenced node fails; leaf deletion works
+ok 9 - delete referenced node fails; leaf deletion works
+  ---
+  duration_ms: 0.569054
+  type: 'test'
+  ...
+# Subtest: reorder protects topological order
+ok 10 - reorder protects topological order
+  ---
+  duration_ms: 0.561823
+  type: 'test'
+  ...
+# Subtest: transitive descendants and independent branches
+ok 11 - transitive descendants and independent branches
+  ---
+  duration_ms: 0.284276
+  type: 'test'
+  ...
+# Subtest: all twelve new action skeletons have correct input type
+ok 12 - all twelve new action skeletons have correct input type
+  ---
+  duration_ms: 1.188114
+  type: 'test'
+  ...
+# Subtest: cap at eight nodes and unique IDs
+ok 13 - cap at eight nodes and unique IDs
+  ---
+  duration_ms: 0.294822
+  type: 'test'
+  ...
+# Subtest: reject duplicate order edges and malformed title
+ok 14 - reject duplicate order edges and malformed title
+  ---
+  duration_ms: 0.245789
+  type: 'test'
+  ...
+# Subtest: questions remain a draft, not an executable plan
+ok 15 - questions remain a draft, not an executable plan
+  ---
+  duration_ms: 0.187411
+  type: 'test'
+  ...
+# Subtest: round trip preserves unedited action options
+ok 16 - round trip preserves unedited action options
+  ---
+  duration_ms: 0.37304
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.320592
+exit: 0

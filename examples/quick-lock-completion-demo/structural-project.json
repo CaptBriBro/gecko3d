@@ -1,0 +1,1919 @@
+{
+  "id": "1fddb941-4de4-4dd5-99d8-85c2fddd0565",
+  "name": "Due moduli e chiave strutturale a baionetta",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "aa6fe02e-c6bc-5867-b7a7-7910f5ee22cb",
+      "name": "Modulo A / Modulo · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 110.0
+        },
+        "height": 30.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "cd37d693-0938-575b-8ca3-7d70a4c0a3c7",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 94.0,
+            "length": 104.0,
+            "height": 28.02
+          },
+          {
+            "id": "34927917-d10b-512b-8a9e-12f37581e2d9",
+            "enabled": true,
+            "label": "Materiale battuta coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.5,
+            "width": 100.0,
+            "length": 110.0,
+            "height": 8.5
+          },
+          {
+            "id": "c8095803-2dc9-5135-9453-7ab009cee1fa",
+            "enabled": true,
+            "label": "Apertura battuta coperchio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.5,
+            "width": 59.1,
+            "length": 69.1,
+            "height": 8.52
+          },
+          {
+            "id": "f645a68e-a8d5-5f66-96e4-ace1d85a2ace",
+            "enabled": true,
+            "label": "Scasso superiore coperchio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 27.5,
+            "width": 97.6,
+            "length": 107.6,
+            "height": 2.52
+          },
+          {
+            "id": "3bd7782c-2185-5211-8f84-ab22308e4560",
+            "enabled": true,
+            "label": "Guida incassata pannello",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 25.5,
+            "width": 68.5,
+            "length": 78.5,
+            "height": 4.52
+          },
+          {
+            "id": "8f37a12e-1616-5872-a1a8-3f21a707bcbe",
+            "enabled": true,
+            "label": "Supporto guida femmina 1",
+            "kind": "prism_add",
+            "plane": "xy",
+            "points": [
+              [
+                37.75,
+                -12.705555555555556
+              ],
+              [
+                50.02,
+                -12.705555555555556
+              ],
+              [
+                50.02,
+                12.705555555555556
+              ],
+              [
+                37.75,
+                12.705555555555556
+              ]
+            ],
+            "z": 0.0,
+            "height": 27.5
+          },
+          {
+            "id": "5266f674-5403-51df-8113-e883e68351d2",
+            "enabled": true,
+            "label": "Cava guida femmina 1",
+            "kind": "prism_cut",
+            "plane": "xy",
+            "points": [
+              [
+                50.02,
+                -5.305555555555555
+              ],
+              [
+                40.75,
+                -7.305555555555555
+              ],
+              [
+                40.75,
+                7.305555555555555
+              ],
+              [
+                50.02,
+                5.305555555555555
+              ]
+            ],
+            "z": 9.75,
+            "height": 20.27
+          },
+          {
+            "id": "a52ee9e3-058d-5fb4-9865-2735741a2b0a",
+            "enabled": true,
+            "label": "Sede cieca baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "diameter": 2.3,
+            "height": 3.02
+          },
+          {
+            "id": "c153c832-e89c-59f6-9b1d-fc309a03df4b",
+            "enabled": true,
+            "label": "Camera rotazione baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "diameter": 3.7542433836454214,
+            "height": 1.2000000000000002
+          },
+          {
+            "id": "b5cbbaf1-9603-5a40-8019-710f337ed4a2",
+            "enabled": true,
+            "label": "Asola ingresso baionetta",
+            "kind": "box_cut",
+            "x": 45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "width": 3.6,
+            "length": 1.4900000000000002,
+            "height": 3.02
+          },
+          {
+            "id": "cfae93bb-82bf-5af3-8b2a-5cc1a5fbf01d",
+            "enabled": true,
+            "label": "Sede cieca baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "diameter": 2.3,
+            "height": 3.02
+          },
+          {
+            "id": "96598394-ebb9-56c9-9684-66fbe00c4068",
+            "enabled": true,
+            "label": "Camera rotazione baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "diameter": 3.7542433836454214,
+            "height": 1.2000000000000002
+          },
+          {
+            "id": "0ecbf786-4637-5361-9492-546dd421bd1f",
+            "enabled": true,
+            "label": "Asola ingresso baionetta",
+            "kind": "box_cut",
+            "x": 45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "width": 3.6,
+            "length": 1.4900000000000002,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "1ea35d7b-4edc-59f7-8801-7ede2bbf9bcb"
+    },
+    {
+      "id": "50c745fe-9f74-5699-9c53-b1542d41f6e0",
+      "name": "Modulo A / Modulo · cornice",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        27.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d5e0e5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 97.1,
+          "length": 107.1
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "3a4e831b-bec5-5a03-81e1-203889bab31f",
+            "enabled": true,
+            "label": "Finestra cornice",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 59.1,
+            "length": 69.1,
+            "height": 2.54
+          },
+          {
+            "id": "6ee7589a-a523-59f2-9991-5365fe5e3955",
+            "enabled": true,
+            "label": "Accesso superiore guida 1",
+            "kind": "prism_cut",
+            "plane": "xy",
+            "points": [
+              [
+                50.02,
+                -5.305555555555555
+              ],
+              [
+                40.75,
+                -7.305555555555555
+              ],
+              [
+                40.75,
+                7.305555555555555
+              ],
+              [
+                50.02,
+                5.305555555555555
+              ]
+            ],
+            "z": -0.02,
+            "height": 2.54
+          },
+          {
+            "id": "09bf33b6-c416-5f8c-94a5-179051e22359",
+            "enabled": true,
+            "label": "Foro coperchio fermo chiave",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": -9.905555555555555,
+            "z": -0.02,
+            "diameter": 4.0,
+            "height": 2.54
+          },
+          {
+            "id": "c4b61735-d0e4-5a60-bc29-7db9d8d2b16d",
+            "enabled": true,
+            "label": "Foro coperchio fermo chiave",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 45.5,
+            "y": 9.905555555555555,
+            "z": -0.02,
+            "diameter": 4.0,
+            "height": 2.54
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          27.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "1ea35d7b-4edc-59f7-8801-7ede2bbf9bcb"
+    },
+    {
+      "id": "ab2feb34-f384-56ce-8367-1fa1e342d7b2",
+      "name": "Modulo A / Pannello intermedio (lastra)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        25.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9fc9d9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 68.0,
+          "length": 78.0
+        },
+        "height": 2.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "panel",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          25.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "1ea35d7b-4edc-59f7-8801-7ede2bbf9bcb"
+    },
+    {
+      "id": "b390c4eb-4767-5467-bd1b-b57692a2c09e",
+      "name": "Modulo B / Modulo · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        100.25,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 110.0
+        },
+        "height": 30.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "7b5fd246-5606-59ca-b25b-74cc8adf5b9d",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 94.0,
+            "length": 104.0,
+            "height": 28.02
+          },
+          {
+            "id": "92da1a48-6c96-5aa4-ac91-a53cab380dfa",
+            "enabled": true,
+            "label": "Materiale battuta coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.5,
+            "width": 100.0,
+            "length": 110.0,
+            "height": 8.5
+          },
+          {
+            "id": "494b4c8e-08f5-56ef-aabf-b8499ce8a82d",
+            "enabled": true,
+            "label": "Apertura battuta coperchio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.5,
+            "width": 59.1,
+            "length": 69.1,
+            "height": 8.52
+          },
+          {
+            "id": "b241a6e6-53ae-594b-be98-a130d6295302",
+            "enabled": true,
+            "label": "Scasso superiore coperchio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 27.5,
+            "width": 97.6,
+            "length": 107.6,
+            "height": 2.52
+          },
+          {
+            "id": "74c1df56-b288-5b78-9734-a0ea52acf984",
+            "enabled": true,
+            "label": "Guida incassata pannello",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 25.5,
+            "width": 68.5,
+            "length": 78.5,
+            "height": 4.52
+          },
+          {
+            "id": "d4eaa1dc-590f-5ff1-ae52-eae96a624464",
+            "enabled": true,
+            "label": "Supporto guida femmina 1",
+            "kind": "prism_add",
+            "plane": "xy",
+            "points": [
+              [
+                -37.75,
+                -12.705555555555556
+              ],
+              [
+                -50.02,
+                -12.705555555555556
+              ],
+              [
+                -50.02,
+                12.705555555555556
+              ],
+              [
+                -37.75,
+                12.705555555555556
+              ]
+            ],
+            "z": 0.0,
+            "height": 27.5
+          },
+          {
+            "id": "e7516acb-383e-5d99-b998-cf7519fa6d4a",
+            "enabled": true,
+            "label": "Cava guida femmina 1",
+            "kind": "prism_cut",
+            "plane": "xy",
+            "points": [
+              [
+                -50.02,
+                -5.305555555555555
+              ],
+              [
+                -40.75,
+                -7.305555555555555
+              ],
+              [
+                -40.75,
+                7.305555555555555
+              ],
+              [
+                -50.02,
+                5.305555555555555
+              ]
+            ],
+            "z": 9.75,
+            "height": 20.27
+          },
+          {
+            "id": "384deedc-d29c-536c-b70c-717832e862a4",
+            "enabled": true,
+            "label": "Sede cieca baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "diameter": 2.3,
+            "height": 3.02
+          },
+          {
+            "id": "66773e77-b830-569c-ac76-ad0b61e22adf",
+            "enabled": true,
+            "label": "Camera rotazione baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "diameter": 3.7542433836454214,
+            "height": 1.2000000000000002
+          },
+          {
+            "id": "851e87b5-b1f8-55cd-908f-16c28c263412",
+            "enabled": true,
+            "label": "Asola ingresso baionetta",
+            "kind": "box_cut",
+            "x": -45.5,
+            "y": -9.905555555555555,
+            "z": 24.5,
+            "width": 3.6,
+            "length": 1.4900000000000002,
+            "height": 3.02
+          },
+          {
+            "id": "0912e50f-55e6-51e6-bf74-f7743819833a",
+            "enabled": true,
+            "label": "Sede cieca baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "diameter": 2.3,
+            "height": 3.02
+          },
+          {
+            "id": "f205f67a-0c99-565d-8d7e-cfd470211711",
+            "enabled": true,
+            "label": "Camera rotazione baionetta",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "diameter": 3.7542433836454214,
+            "height": 1.2000000000000002
+          },
+          {
+            "id": "9cc90918-4e29-5c98-826b-76e35c84e83e",
+            "enabled": true,
+            "label": "Asola ingresso baionetta",
+            "kind": "box_cut",
+            "x": -45.5,
+            "y": 9.905555555555555,
+            "z": 24.5,
+            "width": 3.6,
+            "length": 1.4900000000000002,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          100.25,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6c639f22-0651-5a59-84cf-8ba59e2e5366"
+    },
+    {
+      "id": "b812b38d-1d2f-59f1-b301-9fd2f4bd22c0",
+      "name": "Modulo B / Modulo · cornice",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        100.25,
+        0.0,
+        27.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d5e0e5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 97.1,
+          "length": 107.1
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "32e4d1a7-9ebd-58ad-b300-1d5531ab7504",
+            "enabled": true,
+            "label": "Finestra cornice",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 59.1,
+            "length": 69.1,
+            "height": 2.54
+          },
+          {
+            "id": "84e3bfcb-2b58-54d0-a48b-847411f0c3c2",
+            "enabled": true,
+            "label": "Accesso superiore guida 1",
+            "kind": "prism_cut",
+            "plane": "xy",
+            "points": [
+              [
+                -50.02,
+                -5.305555555555555
+              ],
+              [
+                -40.75,
+                -7.305555555555555
+              ],
+              [
+                -40.75,
+                7.305555555555555
+              ],
+              [
+                -50.02,
+                5.305555555555555
+              ]
+            ],
+            "z": -0.02,
+            "height": 2.54
+          },
+          {
+            "id": "efac5cda-e05b-5184-b3aa-0e3af4521ed1",
+            "enabled": true,
+            "label": "Foro coperchio fermo chiave",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": -9.905555555555555,
+            "z": -0.02,
+            "diameter": 4.0,
+            "height": 2.54
+          },
+          {
+            "id": "cbf1510b-daa7-52d3-bbf8-d4952896a9e2",
+            "enabled": true,
+            "label": "Foro coperchio fermo chiave",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.5,
+            "y": 9.905555555555555,
+            "z": -0.02,
+            "diameter": 4.0,
+            "height": 2.54
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          100.25,
+          0.0,
+          27.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6c639f22-0651-5a59-84cf-8ba59e2e5366"
+    },
+    {
+      "id": "0eafb35e-25e6-5837-a919-19c8b2cb396d",
+      "name": "Modulo B / Pannello intermedio (lastra)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        100.25,
+        0.0,
+        25.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9fc9d9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 68.0,
+          "length": 78.0
+        },
+        "height": 2.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "panel",
+      "assembly_pose": {
+        "position": [
+          100.25,
+          0.0,
+          25.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6c639f22-0651-5a59-84cf-8ba59e2e5366"
+    },
+    {
+      "id": "3efb929e-bf7f-5eaf-99c7-da3d0ad083e2",
+      "name": "Chiave / Chiave doppia removibile",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        50.125,
+        0.0,
+        10.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d6a044",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "polygon",
+          "points": [
+            [
+              -9.125,
+              -7.0
+            ],
+            [
+              -0.125,
+              -5.0
+            ],
+            [
+              0.125,
+              -5.0
+            ],
+            [
+              9.125,
+              -7.0
+            ],
+            [
+              9.125,
+              7.0
+            ],
+            [
+              0.125,
+              5.0
+            ],
+            [
+              -0.125,
+              5.0
+            ],
+            [
+              -9.125,
+              7.0
+            ]
+          ],
+          "constraints": []
+        },
+        "height": 20.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "2b2825e9-290e-590c-935d-fc6cca735bca",
+            "enabled": true,
+            "label": "Presa superiore",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 20.0,
+            "width": 32.25,
+            "length": 28.0,
+            "height": 3.0
+          },
+          {
+            "id": "a201dd92-4b77-59f4-b925-efec47090242",
+            "enabled": true,
+            "label": "Foro passante fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -4.625,
+            "y": -9.905555555555555,
+            "z": 19.98,
+            "diameter": 4.0,
+            "height": 3.04
+          },
+          {
+            "id": "c01a49e1-b633-5231-b215-19a2a3a63b69",
+            "enabled": true,
+            "label": "Foro passante fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -4.625,
+            "y": 9.905555555555555,
+            "z": 19.98,
+            "diameter": 4.0,
+            "height": 3.04
+          },
+          {
+            "id": "b322bf10-b888-5ae8-a30e-fd3b8856beab",
+            "enabled": true,
+            "label": "Foro passante fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 4.625,
+            "y": -9.905555555555555,
+            "z": 19.98,
+            "diameter": 4.0,
+            "height": 3.04
+          },
+          {
+            "id": "b4fb54a6-69d2-56e5-b149-1980b6464b5c",
+            "enabled": true,
+            "label": "Foro passante fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 4.625,
+            "y": 9.905555555555555,
+            "z": 19.98,
+            "diameter": 4.0,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "connector_key",
+      "assembly_pose": {
+        "position": [
+          50.125,
+          0.0,
+          10.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3717085a-105f-5c9f-87c5-b75773e154b0"
+    },
+    {
+      "id": "16df5a3a-9b2e-5f1d-b2de-05295291b3ce",
+      "name": "Chiave / Fermo strutturale a baionetta",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45.5,
+        -9.905555555555555,
+        24.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 0.9
+        },
+        "height": 8.75,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "015c1192-93d9-5323-a2cf-753d29a4279a",
+            "enabled": true,
+            "label": "Traversino baionetta",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.15,
+            "width": 0.9900000000000001,
+            "length": 3.1,
+            "height": 0.8
+          },
+          {
+            "id": "0da61c53-dc4f-5cb2-acbf-61623c88fc55",
+            "enabled": true,
+            "label": "Testa fermo rapido",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 8.73,
+            "diameter": 6.0,
+            "height": 2.52
+          },
+          {
+            "id": "87b43317-bc52-518e-8923-f916430de587",
+            "enabled": true,
+            "label": "Indicatore baionetta",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.85,
+            "width": 0.6,
+            "length": 3.9000000000000004,
+            "height": 0.42
+          }
+        ]
+      },
+      "mechanical_role": "connector_retainer_-1_-1",
+      "assembly_pose": {
+        "position": [
+          45.5,
+          -9.905555555555555,
+          24.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3717085a-105f-5c9f-87c5-b75773e154b0"
+    },
+    {
+      "id": "5c4919cc-2b65-5e67-8744-9bb02917fd50",
+      "name": "Chiave / Fermo strutturale a baionetta",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        45.5,
+        9.905555555555555,
+        24.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 0.9
+        },
+        "height": 8.75,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "461dac51-dad3-5de4-8a57-2cbeb65d6141",
+            "enabled": true,
+            "label": "Traversino baionetta",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.15,
+            "width": 0.9900000000000001,
+            "length": 3.1,
+            "height": 0.8
+          },
+          {
+            "id": "227cb1d3-c4bc-5017-8364-1ec9eb934389",
+            "enabled": true,
+            "label": "Testa fermo rapido",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 8.73,
+            "diameter": 6.0,
+            "height": 2.52
+          },
+          {
+            "id": "3755e7a4-e307-5d5a-bf73-883c16680e54",
+            "enabled": true,
+            "label": "Indicatore baionetta",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.85,
+            "width": 0.6,
+            "length": 3.9000000000000004,
+            "height": 0.42
+          }
+        ]
+      },
+      "mechanical_role": "connector_retainer_-1_1",
+      "assembly_pose": {
+        "position": [
+          45.5,
+          9.905555555555555,
+          24.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3717085a-105f-5c9f-87c5-b75773e154b0"
+    },
+    {
+      "id": "82c6286e-4a54-54b6-9a75-5f5178905772",
+      "name": "Chiave / Fermo strutturale a baionetta",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        54.75,
+        -9.905555555555555,
+        24.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 0.9
+        },
+        "height": 8.75,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "b6d663a6-f6b3-53e7-9039-586f72cb16fb",
+            "enabled": true,
+            "label": "Traversino baionetta",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.15,
+            "width": 0.9900000000000001,
+            "length": 3.1,
+            "height": 0.8
+          },
+          {
+            "id": "856b4544-9efb-5287-9c6d-3c2f5dd30463",
+            "enabled": true,
+            "label": "Testa fermo rapido",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 8.73,
+            "diameter": 6.0,
+            "height": 2.52
+          },
+          {
+            "id": "d339030f-dfa3-5674-99b0-8ba5934f7f6b",
+            "enabled": true,
+            "label": "Indicatore baionetta",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.85,
+            "width": 0.6,
+            "length": 3.9000000000000004,
+            "height": 0.42
+          }
+        ]
+      },
+      "mechanical_role": "connector_retainer_1_-1",
+      "assembly_pose": {
+        "position": [
+          54.75,
+          -9.905555555555555,
+          24.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3717085a-105f-5c9f-87c5-b75773e154b0"
+    },
+    {
+      "id": "3c08cf92-c04f-5b89-98c7-551e90909c06",
+      "name": "Chiave / Fermo strutturale a baionetta",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        54.75,
+        9.905555555555555,
+        24.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 0.9
+        },
+        "height": 8.75,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "2de0a040-1c0e-549d-96f4-9147788a86ca",
+            "enabled": true,
+            "label": "Traversino baionetta",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.15,
+            "width": 0.9900000000000001,
+            "length": 3.1,
+            "height": 0.8
+          },
+          {
+            "id": "5b5633b9-0c83-5ed3-96d8-04c0d3301c0f",
+            "enabled": true,
+            "label": "Testa fermo rapido",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 8.73,
+            "diameter": 6.0,
+            "height": 2.52
+          },
+          {
+            "id": "a1dcd5bf-5fd3-51a1-acdf-fe1a9abe14ec",
+            "enabled": true,
+            "label": "Indicatore baionetta",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 10.85,
+            "width": 0.6,
+            "length": 3.9000000000000004,
+            "height": 0.42
+          }
+        ]
+      },
+      "mechanical_role": "connector_retainer_1_1",
+      "assembly_pose": {
+        "position": [
+          54.75,
+          9.905555555555555,
+          24.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3717085a-105f-5c9f-87c5-b75773e154b0"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "23d8d368-9e9c-5611-acb9-afd0a85cd23d",
+      "name": "ModuloA",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 110.0,
+        "height": 30.0,
+        "wall": 3.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": [
+          {
+            "side": "right",
+            "role": "female",
+            "style": "dovetail",
+            "offset": 0.0,
+            "width": 10.0,
+            "depth": 9.0,
+            "flare": 2.0,
+            "height": 20.0,
+            "z": 10.0,
+            "insertion": "top",
+            "grip_height": 3.0,
+            "grip_overhang": 7.0,
+            "retainer_diameter": 4.0,
+            "retainer_pilot": 1.8,
+            "retainer_depth": 3.0,
+            "retainer_mode": "bayonet",
+            "retainer_lug": 0.65
+          }
+        ],
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 16.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 19.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "a2da3358-cc41-5bb1-a8a1-280556917a4e",
+      "name": "ModuloB",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 110.0,
+        "height": 30.0,
+        "wall": 3.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": [
+          {
+            "side": "left",
+            "role": "female",
+            "style": "dovetail",
+            "offset": 0.0,
+            "width": 10.0,
+            "depth": 9.0,
+            "flare": 2.0,
+            "height": 20.0,
+            "z": 10.0,
+            "insertion": "top",
+            "grip_height": 3.0,
+            "grip_overhang": 7.0,
+            "retainer_diameter": 4.0,
+            "retainer_pilot": 1.8,
+            "retainer_depth": 3.0,
+            "retainer_mode": "bayonet",
+            "retainer_lug": 0.65
+          }
+        ],
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 16.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 19.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "30ba6360-81c7-5dfe-b17c-9e765a9c1a69",
+      "name": "ChiaveRapida",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "joint_key",
+        "style": "dovetail",
+        "width": 10.0,
+        "depth": 9.0,
+        "flare": 2.0,
+        "height": 20.0,
+        "clearance": 0.25,
+        "grip_height": 3.0,
+        "grip_overhang": 7.0,
+        "retainer_diameter": 4.0,
+        "retainer_pilot": 1.8,
+        "retainer_depth": 3.0,
+        "retainer_mode": "bayonet",
+        "retainer_lug": 0.65,
+        "retainer_cover": 2.5
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "1ea35d7b-4edc-59f7-8801-7ede2bbf9bcb",
+      "template_id": "23d8d368-9e9c-5611-acb9-afd0a85cd23d",
+      "name": "Modulo A",
+      "values": {
+        "width": 100.0,
+        "length": 110.0,
+        "height": 30.0,
+        "wall": 3.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "screw_count": 0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 16.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 19.0,
+        "layout": "assembly"
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "aa6fe02e-c6bc-5867-b7a7-7910f5ee22cb",
+        "50c745fe-9f74-5699-9c53-b1542d41f6e0",
+        "ab2feb34-f384-56ce-8367-1fa1e342d7b2"
+      ],
+      "fingerprint": "13e6590f7a4cf2ad8ec64c194ad8522b767d78b85785ee066cb14c5f6530dc24",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "6c639f22-0651-5a59-84cf-8ba59e2e5366",
+      "template_id": "a2da3358-cc41-5bb1-a8a1-280556917a4e",
+      "name": "Modulo B",
+      "values": {
+        "width": 100.0,
+        "length": 110.0,
+        "height": 30.0,
+        "wall": 3.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "screw_count": 0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 16.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 19.0,
+        "layout": "assembly"
+      },
+      "location": [
+        100.25,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "b390c4eb-4767-5467-bd1b-b57692a2c09e",
+        "b812b38d-1d2f-59f1-b301-9fd2f4bd22c0",
+        "0eafb35e-25e6-5837-a919-19c8b2cb396d"
+      ],
+      "fingerprint": "9fe8ccc68fcfa100358d102de6b2773e17e536dc410c645fb602cd720c19e0d1",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "3717085a-105f-5c9f-87c5-b75773e154b0",
+      "template_id": "30ba6360-81c7-5dfe-b17c-9e765a9c1a69",
+      "name": "Chiave",
+      "values": {
+        "style": "dovetail",
+        "width": 10.0,
+        "depth": 9.0,
+        "flare": 2.0,
+        "height": 20.0,
+        "clearance": 0.25,
+        "grip_height": 3.0,
+        "grip_overhang": 7.0,
+        "retainer_diameter": 4.0,
+        "retainer_pilot": 1.8,
+        "retainer_depth": 3.0,
+        "retainer_mode": "bayonet",
+        "retainer_lug": 0.65,
+        "retainer_cover": 2.5
+      },
+      "location": [
+        50.125,
+        0.0,
+        10.0
+      ],
+      "members": [
+        "3efb929e-bf7f-5eaf-99c7-da3d0ad083e2",
+        "16df5a3a-9b2e-5f1d-b2de-05295291b3ce",
+        "5c4919cc-2b65-5e67-8744-9bb02917fd50",
+        "82c6286e-4a54-54b6-9a75-5f5178905772",
+        "3c08cf92-c04f-5b89-98c7-551e90909c06"
+      ],
+      "fingerprint": "a3e8fd8ceb90dc78d9b4374aaaa6eecf86d7813257c81a40f49b49966d8def8d",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

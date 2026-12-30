@@ -1,0 +1,1110 @@
+{
+  "method": "jumper",
+  "settings": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "board": null,
+  "carriers": [
+    {
+      "id": "A",
+      "method": "pcb",
+      "instance_ids": [
+        "ic",
+        "header",
+        "sensor",
+        "header2",
+        "module"
+      ],
+      "bounds": {
+        "xmin": 0.0,
+        "ymin": 0.0,
+        "xmax": 108.0,
+        "ymax": 28.52,
+        "thickness": 1.6,
+        "bottom_z": 2.8
+      },
+      "mounting_z": 4.4,
+      "fabrication_exportable": true
+    }
+  ],
+  "mounting_by_instance": {
+    "ic": 4.4,
+    "header": 4.4,
+    "sensor": 4.4,
+    "header2": 4.4,
+    "module": 4.4
+  },
+  "grouped": true,
+  "pads": [
+    {
+      "endpoint": {
+        "instance_id": "ic",
+        "pin": "1"
+      },
+      "label": "Controllore / VCC",
+      "x": 8.0,
+      "y": 5.46,
+      "net_id": "n1",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "ic",
+        "pin": "2"
+      },
+      "label": "Controllore / GND",
+      "x": 8.0,
+      "y": 8.0,
+      "net_id": "n2",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "ic",
+        "pin": "3"
+      },
+      "label": "Controllore / SIG",
+      "x": 8.0,
+      "y": 10.54,
+      "net_id": "n3",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header",
+        "pin": "1"
+      },
+      "label": "J1 / VCC",
+      "x": 26.54,
+      "y": 5.54,
+      "net_id": "n1",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header",
+        "pin": "2"
+      },
+      "label": "J1 / GND",
+      "x": 26.54,
+      "y": 8.08,
+      "net_id": "n2",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header",
+        "pin": "3"
+      },
+      "label": "J1 / SIG",
+      "x": 26.54,
+      "y": 10.620000000000001,
+      "net_id": "n3",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "1"
+      },
+      "label": "Sensore / VCC",
+      "x": 51.0,
+      "y": 5.46,
+      "net_id": "n1",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "2"
+      },
+      "label": "Sensore / GND",
+      "x": 51.0,
+      "y": 8.0,
+      "net_id": "n2",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "3"
+      },
+      "label": "Sensore / SIG",
+      "x": 51.0,
+      "y": 10.54,
+      "net_id": "n3",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header2",
+        "pin": "1"
+      },
+      "label": "J2 / VCC",
+      "x": 68.54,
+      "y": 5.54,
+      "net_id": "n1",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header2",
+        "pin": "2"
+      },
+      "label": "J2 / GND",
+      "x": 68.54,
+      "y": 8.08,
+      "net_id": "n2",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "header2",
+        "pin": "3"
+      },
+      "label": "J2 / SIG",
+      "x": 68.54,
+      "y": 10.620000000000001,
+      "net_id": "n3",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "module",
+        "pin": "1"
+      },
+      "label": "Modulo USB / VCC",
+      "x": 96.0,
+      "y": 11.719999999999999,
+      "net_id": "n1",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "module",
+        "pin": "2"
+      },
+      "label": "Modulo USB / GND",
+      "x": 96.0,
+      "y": 14.26,
+      "net_id": "n2",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    },
+    {
+      "endpoint": {
+        "instance_id": "module",
+        "pin": "3"
+      },
+      "label": "Modulo USB / SIG",
+      "x": 96.0,
+      "y": 16.8,
+      "net_id": "n3",
+      "hole": null,
+      "width": 1.6,
+      "length": 1.6,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": 0.8,
+      "verified_footprint": true
+    }
+  ],
+  "connections": [
+    {
+      "carrier": "A",
+      "net_id": "n1",
+      "net": "VCC",
+      "color": "#e78763",
+      "start": {
+        "instance_id": "ic",
+        "pin": "1"
+      },
+      "end": {
+        "instance_id": "header",
+        "pin": "1"
+      },
+      "start_label": "Controllore / VCC",
+      "end_label": "J1 / VCC",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          8.0,
+          5.46,
+          4.42
+        ],
+        [
+          8.0,
+          5.54,
+          4.42
+        ],
+        [
+          26.54,
+          5.54,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              8.0,
+              5.46
+            ],
+            [
+              8.0,
+              5.54
+            ],
+            [
+              26.54,
+              5.54
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 18.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n1",
+      "net": "VCC",
+      "color": "#e78763",
+      "start": {
+        "instance_id": "header",
+        "pin": "1"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "1"
+      },
+      "start_label": "J1 / VCC",
+      "end_label": "Sensore / VCC",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          26.54,
+          5.54,
+          4.42
+        ],
+        [
+          26.54,
+          5.46,
+          4.42
+        ],
+        [
+          51.0,
+          5.46,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              26.54,
+              5.54
+            ],
+            [
+              26.54,
+              5.46
+            ],
+            [
+              51.0,
+              5.46
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 24.54,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n1",
+      "net": "VCC",
+      "color": "#e78763",
+      "start": {
+        "instance_id": "sensor",
+        "pin": "1"
+      },
+      "end": {
+        "instance_id": "header2",
+        "pin": "1"
+      },
+      "start_label": "Sensore / VCC",
+      "end_label": "J2 / VCC",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          51.0,
+          5.46,
+          4.42
+        ],
+        [
+          51.0,
+          5.54,
+          4.42
+        ],
+        [
+          68.54,
+          5.54,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              51.0,
+              5.46
+            ],
+            [
+              51.0,
+              5.54
+            ],
+            [
+              68.54,
+              5.54
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 17.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n1",
+      "net": "VCC",
+      "color": "#e78763",
+      "start": {
+        "instance_id": "header2",
+        "pin": "1"
+      },
+      "end": {
+        "instance_id": "module",
+        "pin": "1"
+      },
+      "start_label": "J2 / VCC",
+      "end_label": "Modulo USB / VCC",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          68.54,
+          5.54,
+          4.42
+        ],
+        [
+          96.0,
+          5.54,
+          4.42
+        ],
+        [
+          96.0,
+          11.719999999999999,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              68.54,
+              5.54
+            ],
+            [
+              96.0,
+              5.54
+            ],
+            [
+              96.0,
+              11.719999999999999
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 33.64,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n2",
+      "net": "GND",
+      "color": "#8ca1c6",
+      "start": {
+        "instance_id": "ic",
+        "pin": "2"
+      },
+      "end": {
+        "instance_id": "header",
+        "pin": "2"
+      },
+      "start_label": "Controllore / GND",
+      "end_label": "J1 / GND",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          8.0,
+          8.0,
+          4.42
+        ],
+        [
+          8.0,
+          8.08,
+          4.42
+        ],
+        [
+          26.54,
+          8.08,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              8.0,
+              8.0
+            ],
+            [
+              8.0,
+              8.08
+            ],
+            [
+              26.54,
+              8.08
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 18.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n2",
+      "net": "GND",
+      "color": "#8ca1c6",
+      "start": {
+        "instance_id": "header",
+        "pin": "2"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "2"
+      },
+      "start_label": "J1 / GND",
+      "end_label": "Sensore / GND",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          26.54,
+          8.08,
+          4.42
+        ],
+        [
+          26.54,
+          8.0,
+          4.42
+        ],
+        [
+          51.0,
+          8.0,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              26.54,
+              8.08
+            ],
+            [
+              26.54,
+              8.0
+            ],
+            [
+              51.0,
+              8.0
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 24.54,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n2",
+      "net": "GND",
+      "color": "#8ca1c6",
+      "start": {
+        "instance_id": "sensor",
+        "pin": "2"
+      },
+      "end": {
+        "instance_id": "header2",
+        "pin": "2"
+      },
+      "start_label": "Sensore / GND",
+      "end_label": "J2 / GND",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          51.0,
+          8.0,
+          4.42
+        ],
+        [
+          51.0,
+          8.08,
+          4.42
+        ],
+        [
+          68.54,
+          8.08,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              51.0,
+              8.0
+            ],
+            [
+              51.0,
+              8.08
+            ],
+            [
+              68.54,
+              8.08
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 17.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n2",
+      "net": "GND",
+      "color": "#8ca1c6",
+      "start": {
+        "instance_id": "header2",
+        "pin": "2"
+      },
+      "end": {
+        "instance_id": "module",
+        "pin": "2"
+      },
+      "start_label": "J2 / GND",
+      "end_label": "Modulo USB / GND",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          68.54,
+          8.08,
+          2.78
+        ],
+        [
+          69.5,
+          8.08,
+          2.78
+        ],
+        [
+          69.5,
+          9.5,
+          2.78
+        ],
+        [
+          70.0,
+          9.5,
+          2.78
+        ],
+        [
+          70.0,
+          13.5,
+          2.78
+        ],
+        [
+          95.0,
+          13.5,
+          2.78
+        ],
+        [
+          95.0,
+          14.26,
+          2.78
+        ],
+        [
+          96.0,
+          14.26,
+          2.78
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "B.Cu",
+          "points": [
+            [
+              68.54,
+              8.08
+            ],
+            [
+              69.5,
+              8.08
+            ],
+            [
+              69.5,
+              9.5
+            ],
+            [
+              70.0,
+              9.5
+            ],
+            [
+              70.0,
+              13.5
+            ],
+            [
+              95.0,
+              13.5
+            ],
+            [
+              95.0,
+              14.26
+            ],
+            [
+              96.0,
+              14.26
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 33.64,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n3",
+      "net": "SIG",
+      "color": "#e9c66c",
+      "start": {
+        "instance_id": "ic",
+        "pin": "3"
+      },
+      "end": {
+        "instance_id": "header",
+        "pin": "3"
+      },
+      "start_label": "Controllore / SIG",
+      "end_label": "J1 / SIG",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          8.0,
+          10.54,
+          4.42
+        ],
+        [
+          8.0,
+          10.620000000000001,
+          4.42
+        ],
+        [
+          26.54,
+          10.620000000000001,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              8.0,
+              10.54
+            ],
+            [
+              8.0,
+              10.620000000000001
+            ],
+            [
+              26.54,
+              10.620000000000001
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 18.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n3",
+      "net": "SIG",
+      "color": "#e9c66c",
+      "start": {
+        "instance_id": "header",
+        "pin": "3"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "3"
+      },
+      "start_label": "J1 / SIG",
+      "end_label": "Sensore / SIG",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          26.54,
+          10.620000000000001,
+          4.42
+        ],
+        [
+          26.54,
+          10.54,
+          4.42
+        ],
+        [
+          51.0,
+          10.54,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              26.54,
+              10.620000000000001
+            ],
+            [
+              26.54,
+              10.54
+            ],
+            [
+              51.0,
+              10.54
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 24.54,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n3",
+      "net": "SIG",
+      "color": "#e9c66c",
+      "start": {
+        "instance_id": "sensor",
+        "pin": "3"
+      },
+      "end": {
+        "instance_id": "header2",
+        "pin": "3"
+      },
+      "start_label": "Sensore / SIG",
+      "end_label": "J2 / SIG",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          51.0,
+          10.54,
+          4.42
+        ],
+        [
+          51.0,
+          10.620000000000001,
+          4.42
+        ],
+        [
+          68.54,
+          10.620000000000001,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              51.0,
+              10.54
+            ],
+            [
+              51.0,
+              10.620000000000001
+            ],
+            [
+              68.54,
+              10.620000000000001
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 17.62,
+      "cut_length_mm": null
+    },
+    {
+      "carrier": "A",
+      "net_id": "n3",
+      "net": "SIG",
+      "color": "#e9c66c",
+      "start": {
+        "instance_id": "header2",
+        "pin": "3"
+      },
+      "end": {
+        "instance_id": "module",
+        "pin": "3"
+      },
+      "start_label": "J2 / SIG",
+      "end_label": "Modulo USB / SIG",
+      "status": "planned",
+      "kind": "copper",
+      "points": [
+        [
+          68.54,
+          10.620000000000001,
+          4.42
+        ],
+        [
+          68.54,
+          16.8,
+          4.42
+        ],
+        [
+          96.0,
+          16.8,
+          4.42
+        ]
+      ],
+      "copper": [
+        {
+          "layer": "F.Cu",
+          "points": [
+            [
+              68.54,
+              10.620000000000001
+            ],
+            [
+              68.54,
+              16.8
+            ],
+            [
+              96.0,
+              16.8
+            ]
+          ]
+        }
+      ],
+      "vias": [],
+      "length_mm": 33.64,
+      "cut_length_mm": null
+    }
+  ],
+  "issues": [],
+  "mounting_z": 2.8,
+  "bounds": [
+    0.0,
+    0.0,
+    108.0,
+    28.52
+  ],
+  "max_z": 11.4,
+  "complete": true,
+  "production_ready": false,
+  "fabrication_exportable": false,
+  "note": "Package multi-unità: piste solo entro il proprio carrier, collegamenti inter-unità via terminali dichiarati. Nessun export globale PCB."
+}

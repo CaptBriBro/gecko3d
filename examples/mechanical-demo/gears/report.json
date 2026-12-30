@@ -1,0 +1,25 @@
+{
+  "printable_ids": [
+    "3f32426b-2474-545d-8055-d38e6e240aa2",
+    "d2958434-1297-5426-8240-18bf6c55485b"
+  ],
+  "warnings": [
+    "Fianchi evolventi discretizzati; radice senza raccordo industriale, verificare accoppiamento, gioco, carichi e resistenza. La coppia è in posa nominale, non validata dinamicamente."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "3f32426b-2474-545d-8055-d38e6e240aa2",
+      "name": "Ruota dentata Z24",
+      "role": null,
+      "assembly_pose": null
+    },
+    {
+      "file": "part-02.stl",
+      "id": "d2958434-1297-5426-8240-18bf6c55485b",
+      "name": "Ruota dentata Z18",
+      "role": null,
+      "assembly_pose": null
+    }
+  ]
+}

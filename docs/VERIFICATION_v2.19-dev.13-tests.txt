@@ -1,0 +1,26 @@
+=== Regressione intermedia ===
+........................................................................ [ 72%]
+...........................                                              [100%]
+99 passed in 177.71s (0:02:57)
+
+=== Rete persistente ===
+....                                                                     [100%]
+4 passed in 106.60s (0:01:46)
+
+=== Regressione finale ===
+..................................                                       [100%]
+34 passed in 58.69s
+
+=== TypeScript (mirato, exit 0) ===
+
+=== SvelteKit (tentativo, non disponibile) ===
+
+> forma-maker-studio@2.19.0-dev.12 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found
+
+=== Modelli CAD ===
+nest-frame verified 6 STEP solids
+nest-recess verified 5 STEP solids
+box-frame verified 3 STEP solids

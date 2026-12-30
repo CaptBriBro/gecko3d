@@ -1,0 +1,2 @@
+HTTP 200: real route, actual CAD, injected service
+HTTP 400: invalid position rejected; composition root isolated, no database

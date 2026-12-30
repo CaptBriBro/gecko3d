@@ -1,0 +1,635 @@
+{
+  "id": "2ae104bd-f380-42e4-9fb9-5225b9d0f580",
+  "name": "Torre cilindrica",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "d1beb8c7-ef85-5e12-9af6-b49373f4ea2c",
+      "name": "Torre A / Base torre",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 46.0
+        },
+        "height": 10.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "74e6ca9c-669a-581f-b529-34d37b1b200e",
+            "enabled": true,
+            "label": "Sede tubo e nucleo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 7.0,
+            "diameter": 80.5,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "base",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6212228c-326b-500f-b9ac-6ead1b149e80"
+    },
+    {
+      "id": "28665536-ade9-5f05-8241-0298918b6543",
+      "name": "Torre A / Tubo trasparente (geometria nominale)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 40.0
+        },
+        "height": 120.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "0e56000d-7022-5c36-9e2d-6dd5467d68c9",
+            "enabled": true,
+            "label": "Cavità tubo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 76.0,
+            "height": 120.04
+          }
+        ]
+      },
+      "mechanical_role": "tube",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6212228c-326b-500f-b9ac-6ead1b149e80"
+    },
+    {
+      "id": "7d5e0de3-e012-59c9-b8fe-720d7e37497c",
+      "name": "Torre A / Nucleo a ripiani alternati",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        7.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d7cdb5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 7.0
+        },
+        "height": 109.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "a23f43ce-4588-5528-9307-2c7e60696d58",
+            "enabled": true,
+            "label": "Ripiano 1",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "dfcbdddb-eb0c-5506-8bbe-dc8695b40124",
+            "enabled": true,
+            "label": "Passaggio 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "827ac189-39b0-5b21-bd58-3f3de99cf57b",
+            "enabled": true,
+            "label": "Ripiano 2",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 17.666666666666668,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "4c77f3ab-f09e-5fd3-9b4b-afde92cde71d",
+            "enabled": true,
+            "label": "Passaggio 2",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -24.0,
+            "y": 0.0,
+            "z": 17.64666666666667,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "23e1bd98-0b7c-5680-9397-78f6b85a0e20",
+            "enabled": true,
+            "label": "Ripiano 3",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 35.333333333333336,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "167f59ac-b20c-53bf-9023-4fd83c09acde",
+            "enabled": true,
+            "label": "Passaggio 3",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": 35.31333333333333,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "45caf1c3-6dfc-50bd-be43-19b55f6c9dd8",
+            "enabled": true,
+            "label": "Ripiano 4",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 53.0,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "dcfbe117-ab76-5a85-9d77-52f3ba67ad92",
+            "enabled": true,
+            "label": "Passaggio 4",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -24.0,
+            "y": 0.0,
+            "z": 52.98,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "651497a6-79ff-53cb-9633-2561c280eaac",
+            "enabled": true,
+            "label": "Ripiano 5",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 70.66666666666667,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "d3bd3256-f13f-5414-b1fa-139d9dc4be74",
+            "enabled": true,
+            "label": "Passaggio 5",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": 70.64666666666668,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "77dcede9-7e50-54c2-91b6-a5b1d848fd94",
+            "enabled": true,
+            "label": "Ripiano 6",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 88.33333333333334,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "bd4a52a4-1619-5996-ad6b-f81385df08f0",
+            "enabled": true,
+            "label": "Passaggio 6",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -24.0,
+            "y": 0.0,
+            "z": 88.31333333333335,
+            "diameter": 12.0,
+            "height": 3.04
+          },
+          {
+            "id": "8f1882ec-944f-5b63-94f4-a4af01965e0b",
+            "enabled": true,
+            "label": "Ripiano 7",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 106.0,
+            "diameter": 75.5,
+            "height": 3.0
+          },
+          {
+            "id": "1d266d6a-89d3-5cc0-8fac-ec5a6ec99884",
+            "enabled": true,
+            "label": "Passaggio 7",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 24.0,
+            "y": 0.0,
+            "z": 105.98,
+            "diameter": 12.0,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "core",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          7.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6212228c-326b-500f-b9ac-6ead1b149e80"
+    },
+    {
+      "id": "fb8a8dac-f114-5ca1-94e3-762847701dfa",
+      "name": "Torre A / Tappo superiore",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        127.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 43.0
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "15907d80-1bbc-55f8-ac1e-a73c3e5644cb",
+            "enabled": true,
+            "label": "Battuta tappo",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -3.0,
+            "diameter": 75.5,
+            "height": 3.02
+          },
+          {
+            "id": "56cc7592-5b18-5a63-b430-97b5fd14b355",
+            "enabled": true,
+            "label": "Bocchettone superiore",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.98,
+            "diameter": 16.0,
+            "height": 10.02
+          },
+          {
+            "id": "d170ddb9-f073-5fcc-a5e2-c34390c38d7d",
+            "enabled": true,
+            "label": "Foro superiore passante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -3.02,
+            "diameter": 12.0,
+            "height": 17.04
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          127.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6212228c-326b-500f-b9ac-6ead1b149e80"
+    },
+    {
+      "id": "1edb135d-2c08-52ea-ab9a-cf088341da00",
+      "name": "Torre A / Tappo cieco",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        141.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d6a044",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 8.0
+        },
+        "height": 3.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "fbfa70d8-9fb5-55ac-9a38-d1aa571aea51",
+            "enabled": true,
+            "label": "Perno tappo removibile",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -5.0,
+            "diameter": 11.5,
+            "height": 5.02
+          }
+        ]
+      },
+      "mechanical_role": "plug",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          141.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "6212228c-326b-500f-b9ac-6ead1b149e80"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "ee2d4419-0a7e-5d10-a83e-b153e1fdae3b",
+      "name": "Tower",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "tower_nest",
+        "diameter": 80.0,
+        "tube_height": 120.0,
+        "tube_wall": 2.0,
+        "base_height": 10.0,
+        "base_margin": 6.0,
+        "seat_depth": 3.0,
+        "lid_thickness": 4.0,
+        "clearance": 0.25,
+        "top_chamber_height": 8.0,
+        "levels": 7,
+        "shelf_thickness": 3.0,
+        "shaft_diameter": 14.0,
+        "passage_diameter": 12.0,
+        "passage_offset": 24.0,
+        "top_port": true,
+        "top_port_diameter": 12.0,
+        "top_port_wall": 2.0,
+        "top_port_height": 10.0,
+        "top_port_x": 0.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "6212228c-326b-500f-b9ac-6ead1b149e80",
+      "template_id": "ee2d4419-0a7e-5d10-a83e-b153e1fdae3b",
+      "name": "Torre A",
+      "values": {
+        "diameter": 80.0,
+        "tube_height": 120.0,
+        "tube_wall": 2.0,
+        "base_height": 10.0,
+        "base_margin": 6.0,
+        "seat_depth": 3.0,
+        "lid_thickness": 4.0,
+        "clearance": 0.25,
+        "top_chamber_height": 8.0,
+        "levels": 7,
+        "shelf_thickness": 3.0,
+        "shaft_diameter": 14.0,
+        "passage_diameter": 12.0,
+        "passage_offset": 24.0,
+        "top_port": true,
+        "top_port_diameter": 12.0,
+        "top_port_wall": 2.0,
+        "top_port_height": 10.0,
+        "top_port_x": 0.0,
+        "layout": "assembly"
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "d1beb8c7-ef85-5e12-9af6-b49373f4ea2c",
+        "28665536-ade9-5f05-8241-0298918b6543",
+        "7d5e0de3-e012-59c9-b8fe-720d7e37497c",
+        "fb8a8dac-f114-5ca1-94e3-762847701dfa",
+        "1edb135d-2c08-52ea-ab9a-cf088341da00"
+      ],
+      "fingerprint": "c3e62a857981282c5d972ba001171ef38970186621bd4b4cfea3cfe6181ff5dd",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

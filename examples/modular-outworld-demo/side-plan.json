@@ -1,0 +1,11 @@
+{
+  "offset": [
+    110.25,
+    0,
+    0
+  ],
+  "axis": "x",
+  "samples": 12,
+  "mechanical_only": true,
+  "insertion_direction_z": 1
+}

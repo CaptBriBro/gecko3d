@@ -1,0 +1,115 @@
+{
+  "snapshot": "5e3a14f8ee1ce05a4944f31054b30b1abf0b9cf02d89440122940b33e44d1a4f",
+  "source_sha256": "22eb5b0b9cb61d79c9b5401cec3a48709fa281398469f99395afab45bcdb6489",
+  "recipe": {
+    "center_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "rim_z_mm": -19.42433476448059,
+    "size_mm": [
+      100.0,
+      70.0
+    ],
+    "plate_mm": 3.0,
+    "overlap_mm": 2.0,
+    "anchors": {
+      "xy_mm": [
+        [
+          -44.0,
+          0.0
+        ],
+        [
+          44.0,
+          0.0
+        ],
+        [
+          0.0,
+          -29.0
+        ],
+        [
+          0.0,
+          29.0
+        ]
+      ],
+      "pilot_mm": 2.4,
+      "pilot_depth_mm": 4.0,
+      "clearance_mm": 3.2,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0,
+      "land_mm": 1.0
+    }
+  },
+  "mm_per_unit": 70,
+  "bounds_mm": [
+    -50.0,
+    -35.0,
+    -19.37433476448059,
+    50.0,
+    35.0,
+    -16.37433476448059
+  ],
+  "opening_area_mm2": 2010.7791897076418,
+  "opening_bounds_mm": [
+    -38.22306275367737,
+    -22.827815115451813,
+    38.22306275367737,
+    22.827815115451813
+  ],
+  "plate_volume_mm3": 20903.490273681717,
+  "removed_shell_mm3": 72.26606909034095,
+  "anchor_rows": [
+    {
+      "center_mm": [
+        -44.0,
+        0.0,
+        -19.42433476448059
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 4.0,
+      "clearance_mm": 3.2,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0
+    },
+    {
+      "center_mm": [
+        44.0,
+        0.0,
+        -19.42433476448059
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 4.0,
+      "clearance_mm": 3.2,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0
+    },
+    {
+      "center_mm": [
+        0.0,
+        -29.0,
+        -19.42433476448059
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 4.0,
+      "clearance_mm": 3.2,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0
+    },
+    {
+      "center_mm": [
+        0.0,
+        29.0,
+        -19.42433476448059
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 4.0,
+      "clearance_mm": 3.2,
+      "head_diameter_mm": 5.5,
+      "head_height_mm": 2.0
+    }
+  ],
+  "fastening_geometry_verified": true,
+  "vertical_removal_verified": true,
+  "plate_gap_mm": 0.05,
+  "note": "Sportello su apertura preesistente, bordo superiore +Z. Rimozione verticale con viti rimosse; nessuna nuova apertura, filettatura, serraggio o tenuta fisica verificati. Non usare come barriera idraulica."
+}

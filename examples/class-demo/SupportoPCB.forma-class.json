@@ -1,0 +1,71 @@
+{
+  "id": "a4b55968-9566-506b-a6d2-6287c4efe7c3",
+  "name": "SupportoPCB",
+  "version": 1,
+  "body": {
+    "type": "parametric",
+    "params": {},
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "color": "#83b2d8",
+    "visible": true,
+    "cuts": [],
+    "timeline": {
+      "profile": {
+        "kind": "rectangle",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 40.0,
+        "length": 24.0
+      },
+      "height": 3.0,
+      "features": [
+        {
+          "id": "left",
+          "enabled": true,
+          "label": null,
+          "kind": "hole",
+          "x": -12.0,
+          "y": 0.0,
+          "diameter": 3.2,
+          "through": true,
+          "depth": 2.0
+        },
+        {
+          "id": "right",
+          "enabled": true,
+          "label": null,
+          "kind": "hole",
+          "x": 12.0,
+          "y": 0.0,
+          "diameter": 3.2,
+          "through": true,
+          "depth": 2.0
+        }
+      ]
+    }
+  },
+  "bindings": {
+    "width": [
+      "timeline.profile.width"
+    ],
+    "length": [
+      "timeline.profile.length"
+    ],
+    "height": [
+      "timeline.height"
+    ],
+    "hole_diameter": [
+      "timeline.features.left.diameter",
+      "timeline.features.right.diameter"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "recess": {
+    "warnings": [
+      "Coperchio a battuta incassata, estraibile in Z; nessuna ritenzione positiva.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ],
+    "parts": [
+      {
+        "role": "body",
+        "volume_mm3": 14832.439916319272,
+        "triangles": 1596,
+        "stl_zmin_mm": 0.0
+      },
+      {
+        "role": "lid",
+        "volume_mm3": 5618.94769495192,
+        "triangles": 524,
+        "stl_zmin_mm": 0.0
+      }
+    ],
+    "recipe": {
+      "kind": "box_closure",
+      "style": "recess",
+      "width": 60,
+      "length": 44,
+      "height": 24,
+      "wall": 2.4,
+      "floor": 2,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "corner_radius": 4,
+      "inner_corner_radius": -1,
+      "beam_length": 12,
+      "beam_thickness": 1.5,
+      "beam_width": 10,
+      "hook_depth": 0.8,
+      "pin_diameter": 3,
+      "layout": "print",
+      "replace_group": null
+    }
+  },
+  "slide": {
+    "warnings": [
+      "Coperchio inserito dal fronte lungo +Y; guide aperte e arresto posteriore. Nessun fermo anti-sfilamento.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ],
+    "parts": [
+      {
+        "role": "body",
+        "volume_mm3": 16472.995199999983,
+        "triangles": 68,
+        "stl_zmin_mm": 0.0
+      },
+      {
+        "role": "lid",
+        "volume_mm3": 5831.051999999999,
+        "triangles": 12,
+        "stl_zmin_mm": 0.0
+      }
+    ],
+    "recipe": {
+      "kind": "box_closure",
+      "style": "slide",
+      "width": 60,
+      "length": 44,
+      "height": 24,
+      "wall": 2.4,
+      "floor": 2,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "corner_radius": 0,
+      "inner_corner_radius": -1,
+      "beam_length": 12,
+      "beam_thickness": 1.5,
+      "beam_width": 10,
+      "hook_depth": 0.8,
+      "pin_diameter": 3,
+      "layout": "print",
+      "replace_group": null
+    }
+  },
+  "snap": {
+    "warnings": [
+      "Snap-fit a due linguette esterne con rampa e spalla. Flessione richiesta durante inserimento: non simulata. Verificare materiale, orientamento layer, fatica e forza di apertura; stampare un provino prima dell’uso.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ],
+    "parts": [
+      {
+        "role": "body",
+        "volume_mm3": 15709.214999999984,
+        "triangles": 60,
+        "stl_zmin_mm": 0.0
+      },
+      {
+        "role": "lid",
+        "volume_mm3": 6802.279266055042,
+        "triangles": 92,
+        "stl_zmin_mm": 0.0
+      }
+    ],
+    "recipe": {
+      "kind": "box_closure",
+      "style": "snap",
+      "width": 60,
+      "length": 44,
+      "height": 24,
+      "wall": 2.4,
+      "floor": 2,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "corner_radius": 0,
+      "inner_corner_radius": -1,
+      "beam_length": 12,
+      "beam_thickness": 1.5,
+      "beam_width": 10,
+      "hook_depth": 0.8,
+      "pin_diameter": 3,
+      "layout": "print",
+      "replace_group": null
+    }
+  },
+  "hinge": {
+    "warnings": [
+      "Cerniera a tre nocche e perno separato, asse X. Perno liscio senza fermo assiale: prevedere ritenzione o perno metallico reale.",
+      "Verifica geometrica campionata da 0 a 90°, ogni 15°; non è una simulazione continua.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ],
+    "parts": [
+      {
+        "role": "body",
+        "volume_mm3": 16473.724521506727,
+        "triangles": 1932,
+        "stl_zmin_mm": 0.0
+      },
+      {
+        "role": "lid",
+        "volume_mm3": 6691.044862827567,
+        "triangles": 972,
+        "stl_zmin_mm": 0.00038318955921567976
+      },
+      {
+        "role": "pin",
+        "volume_mm3": 319.49997287008165,
+        "triangles": 500,
+        "stl_zmin_mm": 0.0
+      }
+    ],
+    "recipe": {
+      "kind": "box_closure",
+      "style": "hinge",
+      "width": 60,
+      "length": 44,
+      "height": 24,
+      "wall": 2.4,
+      "floor": 2,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "corner_radius": 0,
+      "inner_corner_radius": -1,
+      "beam_length": 12,
+      "beam_thickness": 1.5,
+      "beam_width": 10,
+      "hook_depth": 0.8,
+      "pin_diameter": 3,
+      "layout": "print",
+      "replace_group": null
+    }
+  }
+}

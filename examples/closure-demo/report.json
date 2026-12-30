@@ -1,0 +1,39 @@
+[
+  {
+    "style": "snap",
+    "parts": 2,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Snap-fit a due linguette esterne con rampa e spalla. Flessione richiesta durante inserimento: non simulata. Verificare materiale, orientamento layer, fatica e forza di apertura; stampare un provino prima dell’uso.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ]
+  },
+  {
+    "style": "hinge",
+    "parts": 3,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Cerniera a tre nocche e perno separato, asse X. Perno liscio senza fermo assiale: prevedere ritenzione o perno metallico reale.",
+      "Verifica geometrica campionata da 0 a 90°, ogni 15°; non è una simulazione continua.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ]
+  },
+  {
+    "style": "recess",
+    "parts": 2,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Coperchio a battuta incassata, estraibile in Z; nessuna ritenzione positiva.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ]
+  },
+  {
+    "style": "slide",
+    "parts": 2,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Coperchio inserito dal fronte lungo +Y; guide aperte e arresto posteriore. Nessun fermo anti-sfilamento.",
+      "Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta."
+    ]
+  }
+]

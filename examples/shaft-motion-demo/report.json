@@ -1,0 +1,208 @@
+{
+  "round": {
+    "solids": 1,
+    "volumes_mm3": [
+      2035.0948711490055
+    ],
+    "command": {
+      "bore_shape": "round",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "d": {
+    "solids": 1,
+    "volumes_mm3": [
+      2062.7331893677065
+    ],
+    "command": {
+      "bore_shape": "d",
+      "bore_flat_depth": 1.5,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "half": {
+    "solids": 1,
+    "volumes_mm3": [
+      2105.780705854778
+    ],
+    "command": {
+      "bore_shape": "d",
+      "bore_flat_depth": 3.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "double_d": {
+    "solids": 1,
+    "volumes_mm3": [
+      2066.0696919501247
+    ],
+    "command": {
+      "bore_shape": "double_d",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "square": {
+    "solids": 1,
+    "volumes_mm3": [
+      1996.466540560547
+    ],
+    "command": {
+      "bore_shape": "square",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "hex": {
+    "solids": 1,
+    "volumes_mm3": [
+      2020.5819678793482
+    ],
+    "command": {
+      "bore_shape": "hex",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "gear",
+      "style": "spur",
+      "teeth": 24,
+      "driven_teeth": 18,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 6.0,
+      "backlash": 0.15
+    }
+  },
+  "rack-0": {
+    "solids": 2,
+    "volumes_mm3": [
+      1040.9174563014465,
+      1390.597951286082
+    ],
+    "command": {
+      "bore_shape": "d",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "drive",
+      "style": "rack_pinion",
+      "teeth": 20,
+      "driven_teeth": 24,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 5.0,
+      "backlash": 0.25,
+      "drive_angle": 0.0,
+      "planet_teeth": 16,
+      "helix_angle": 20.0,
+      "top_scale": 0.65,
+      "center_distance": 45.0,
+      "belt_thickness": 1.5,
+      "clearance": 0.25,
+      "stroke": 30.0,
+      "travel": 10.0,
+      "motor_type": "stepper",
+      "width": 42.0,
+      "length": 42.0,
+      "hole_spacing_x": 31.0,
+      "hole_spacing_y": 31.0,
+      "hole_diameter": 3.4,
+      "center_opening": 22.0,
+      "motor_depth": 35.0,
+      "layout": "assembly"
+    }
+  },
+  "rack-30": {
+    "solids": 2,
+    "volumes_mm3": [
+      1040.9174563014465,
+      1390.597951286082
+    ],
+    "command": {
+      "bore_shape": "d",
+      "bore_flat_depth": 1.0,
+      "bore_clearance": 0.0,
+      "bore_angle": 0.0,
+      "kind": "drive",
+      "style": "rack_pinion",
+      "teeth": 20,
+      "driven_teeth": 24,
+      "module": 1.0,
+      "pressure_angle": 20.0,
+      "thickness": 5.0,
+      "bore": 5.0,
+      "backlash": 0.25,
+      "drive_angle": 30.0,
+      "planet_teeth": 16,
+      "helix_angle": 20.0,
+      "top_scale": 0.65,
+      "center_distance": 45.0,
+      "belt_thickness": 1.5,
+      "clearance": 0.25,
+      "stroke": 30.0,
+      "travel": 10.0,
+      "motor_type": "stepper",
+      "width": 42.0,
+      "length": 42.0,
+      "hole_spacing_x": 31.0,
+      "hole_spacing_y": 31.0,
+      "hole_diameter": 3.4,
+      "center_opening": 22.0,
+      "motor_depth": 35.0,
+      "layout": "assembly"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# SAL — Forma Maker Studio v2.19.0-dev.12
+6 dicembre 2026 | Registro tecnico di avanzamento, non certificazione di prodotto.
+
+## Sintesi
+Il SAL v2.15 riportava stime soggettive di copertura funzionale 86% e maturità 55%. Non esiste una matrice dei requisiti completa e pesata né una suite end-to-end certificata: non estrapolare tali percentuali. La copertura è aumentata soprattutto in CAD, OOP e contenitori; la maturità beta resta non dimostrata. I conteggi dei test delle varie release non sono cumulabili. La presente revisione è mirata, non audit esaustivo.
+
+## Cosa è stato sviluppato e cosa rimane
+| Area | Stato dei sorgenti e delle verifiche mirate | Residui |
+|---|---|---|
+| CAD e Sketch | Estrusioni orientate, rivoluzioni, loft, sweep, shell limitata, misure, pattern di delta, profili misti e fori, vincoli e riferimenti planari | Solver generale, isole e contorni interni in tutte le operazioni, riferimenti spigoli/vertici, editor verificato |
+| OOP | Classi composite, annidamento, formule multi-sorgente, revisioni assembly, migrazione conservativa, transazioni in memoria | Rotazioni figli, ereditarietà, migrazioni avanzate, liste per istanza, persistenza atomica |
+| Meccanica | Librerie di giunti, ingranaggi, trasmissioni, iride, agganci e cinematica storici | Cinematica generale, sequenze di montaggio, carichi e prove fisiche |
+| ECAD e cablaggi | Dimensioni confermate, bridge nominale verso CAD, routing 3D, raggio minimo, guide, rigenerazione case | Fasci multipolari, fermacavi, ritenzione batterie, ingombri orientati, ottimizzazione termica, integrazione PCB avanzata |
+| PCB e simulazione | Schema, millefori, PCB Studio e datasheet intelligence già presenti secondo SAL storico | Completare regole PCB/DRC, netlist, routing, esportazioni produzione e SPICE; non certificati |
+| Box e formicai | Flange, coperchi, colonnine, raggi XY per box, attacchi quattro lati, griglia, pareti rette/arco/Bézier, ingressi multipli | Svasature, inserti/dadi, guarnizioni, raccordi 3D, rete persistente, più porte per lato e in Z, camere a profondità diversa, idratazione/ventilazione, sensori, prova anti-fuga |
+| Produzione | STL/STEP e strumenti di sezionamento esistenti | Orientamento e supporti di stampa, controllo tolleranze/materiali, incastri e prove fisiche |
+| AI e Python | Servizi strutturati condivisi, Python OOP, LLM agnostico | Isolamento Python (critico), test dei provider, approvazioni e flusso AI unificato |
+| UI | Editor sperimentali e wizard Svelte, controlli TS mirati | Dipendenze installabili, build completa, browser e UX |
+| Qualità/persistenza | Test mirati reali del kernel e log storici | SQLModel reale, migrazioni DB, regressione completa, API HTTP ed E2E, performance, backup |
+| Sicurezza/deploy | Prototipo locale | Autenticazione, isolamento utenti, sandbox, installazione riproducibile, deployment beta |
+
+## Evoluzione dopo v2.15
+- v2.16–17: cablaggi avanzati, rigenerazione spaziale, grafo e controllo stato obsoleto.
+- v2.18 dev.1–11: CAD e sketch avanzato, vincoli, profili misti, pattern, contorni interni, riferimenti planari, editor grafico e riparazione riferimenti.
+- v2.19 dev.1–6: link parametrici, classi composite, versioni, formule, CAD/ECAD, transazioni e flange.
+- v2.19 dev.7–12: formicai modulari, labirinti, griglia XY, quattro attacchi, fissaggi e raggi, pareti indipendenti, archi, ingressi multipli e Bézier campionate.
+
+## Prossimi passi, in ordine consigliato
+1. Chiudere l'incremento OOP: rete persistente di moduli con riallineamento, controllo collisioni e rollback; rotazioni figli e liste geometriche per istanza. Conservare compatibilità.
+2. Formicai: camere a profondità variabile, accessibilità, editor grafico, porte indipendenti, idratazione, ventilazione, sensori. Prove fisiche e anti-fuga prima dell'utilizzo con animali.
+3. v2.20 Advanced Electronics & PCB: completare elettronica e PCB, senza riscrivere il kernel CAD.
+4. v2.21 Print & Manufacturing Studio: tolleranze, fissaggi, materiali, stampa e montaggio.
+5. v2.22 Unified AI Designer; v2.23 integrazione interfaccia; v2.24 stabilizzazione e test end-to-end; v3.0 beta solo se verificata.
+
+## Gate critici per la beta (da avviare in parallelo, non rimandare alla fine)
+- Installazione backend/frontend riproducibile, dipendenze reali, build SvelteKit, type checking completo.
+- Persistenza SQLModel reale, migrazioni, backup e ripristino; atomicità database.
+- Isolamento esecuzione Python, autenticazione e isolamento utenti. Non esporre il prototipo direttamente in rete.
+- Regressione completa, API HTTP, browser end-to-end, prestazioni e prove fisiche.
+- Checklist di accettazione per release: copertura dei requisiti, niente bug bloccanti, test e report riproducibili.
+
+## Dati di questa consegna
+1638 file complessivi (precedente 1614); 59 test mirati conclusi, 9 nuovi; 5 STL + 5 STEP verificati con reimportazione; tre immagini di geometrie reali. Report e log inclusi.

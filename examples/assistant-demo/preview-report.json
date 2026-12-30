@@ -1,0 +1,22 @@
+{
+  "result_hash": "1969090b4fe493c13ed18896d94f8950a9dbd1796538cc3d13b3d1cad35000c5",
+  "changes": [
+    "Sposta U2 · I²C: (12.0, 1.0, 0) → (22.0, 5.0, 90°)",
+    "Case · wall: 1.8 → 2.2",
+    "Rigenera corpo e coperchio parametrici"
+  ],
+  "warnings": [
+    "U1 · ESP32: specifiche da confermare.",
+    "U2 · I²C: specifiche da confermare.",
+    "6 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.",
+    "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+    "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+    "U1 · ESP32 USB-C: misura porta da verificare.",
+    "Controllare antenna, cavi, tolleranze e accessibilità prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano.",
+    "Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+    "2 componenti rappresentati con ingombri semplificati.",
+    "ESP32-C3 SuperMini (da verificare): specifiche non confermate.",
+    "Sensore I²C (modello demo): specifiche non confermate."
+  ],
+  "blockers": []
+}

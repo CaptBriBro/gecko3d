@@ -1,0 +1,514 @@
+{
+  "id": "f6980e9b-370a-445a-8ea3-8d7cfe54a764",
+  "name": "Nuovo progetto",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [
+    {
+      "id": "SMD",
+      "name": "SMD",
+      "width": 2.0,
+      "length": 2.0,
+      "height": 2.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": {
+        "name": "SMD",
+        "filename": "SMD.kicad_mod",
+        "width": 2.0,
+        "length": 2.0,
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "pads": [
+          {
+            "number": "1",
+            "kind": "smd",
+            "shape": "circle",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "drill": [],
+            "layers": [
+              "F.Cu"
+            ]
+          }
+        ],
+        "warnings": [],
+        "provisional": false
+      },
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "THT",
+      "name": "THT",
+      "width": 2.0,
+      "length": 2.0,
+      "height": 2.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": {
+        "name": "THT",
+        "filename": "THT.kicad_mod",
+        "width": 2.0,
+        "length": 2.0,
+        "origin": [
+          0.0,
+          0.0
+        ],
+        "pads": [
+          {
+            "number": "1",
+            "kind": "thru_hole",
+            "shape": "circle",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "drill": [
+              0.8
+            ],
+            "layers": [
+              "*.Cu"
+            ]
+          }
+        ],
+        "warnings": [],
+        "provisional": false
+      },
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "external",
+      "name": "external",
+      "width": 2.0,
+      "length": 2.0,
+      "height": 2.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "module",
+      "name": "module",
+      "width": 2.0,
+      "length": 2.0,
+      "height": 2.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "s",
+      "component_id": "SMD",
+      "label": "s",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "t",
+      "component_id": "THT",
+      "label": "t",
+      "x": 10.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "a",
+      "component_id": "external",
+      "label": "a",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "b",
+      "component_id": "external",
+      "label": "b",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "m",
+      "component_id": "module",
+      "label": "m",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "c",
+      "component_id": "external",
+      "label": "c",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [
+    {
+      "id": "n1",
+      "name": "SIG",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "s",
+          "pin": "1"
+        },
+        {
+          "instance_id": "t",
+          "pin": "1"
+        },
+        {
+          "instance_id": "a",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "name": "GND",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "b",
+          "pin": "1"
+        },
+        {
+          "instance_id": "m",
+          "pin": "1"
+        },
+        {
+          "instance_id": "c",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "min_annular_ring": 0.1,
+    "min_drill_clearance": 0.2,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "eb0c9bb2-2fc0-5a6f-ab80-763bf5f5b506",
+      "name": "Case ibrido · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        30.810000000000002,
+        1.2721672920607157,
+        -11.875665415878569
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#759cb7",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "hybrid_enclosure",
+      "generated_role": "body",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 79.62,
+          "length": 26.695665415878572
+        },
+        "height": 38.151330831757136,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "auto-3c57640f-432f-5415-84e5-6aa8047ab9e4",
+            "enabled": true,
+            "label": "Cavità assemblaggio ibrido",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 75.62,
+            "length": 22.695665415878572,
+            "height": 36.17133083175714
+          },
+          {
+            "id": "auto-d54b5a57-7929-54cd-ae89-bfafc36f5a4c",
+            "enabled": true,
+            "label": "Appoggio nominale BB",
+            "kind": "box_add",
+            "x": -9.810000000000002,
+            "y": 2.7278327079392843,
+            "z": 1.98,
+            "width": 4.0,
+            "length": 4.0,
+            "height": 19.895665415878568
+          },
+          {
+            "id": "auto-6526979d-0f84-5892-863a-fc3b6f6054c1",
+            "enabled": true,
+            "label": "Foro pilota appoggio BB",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -9.810000000000002,
+            "y": 2.7278327079392843,
+            "z": 20.87566541587857,
+            "diameter": 1.6,
+            "height": 1.02
+          },
+          {
+            "id": "auto-d427900e-282d-5f92-a209-560c93f30f90",
+            "enabled": true,
+            "label": "Passaggio cavo back",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 12.347832707939286,
+            "z": 8.0,
+            "width": 8.0,
+            "length": 2.04,
+            "height": 4.0
+          }
+        ]
+      },
+      "mechanical_role": "hybrid_body",
+      "assembly_pose": {
+        "position": [
+          30.810000000000002,
+          1.2721672920607157,
+          -11.875665415878569
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "09976ee1-884d-51cf-840a-0308450c7c2b",
+      "name": "Case ibrido · coperchio piano",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        30.810000000000002,
+        1.2721672920607157,
+        26.275665415878567
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#a6c5d9",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "hybrid_enclosure",
+      "generated_role": "lid",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 79.62,
+          "length": 26.695665415878572
+        },
+        "height": 2.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "hybrid_lid",
+      "assembly_pose": {
+        "position": [
+          30.810000000000002,
+          1.2721672920607157,
+          26.275665415878567
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

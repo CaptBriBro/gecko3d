@@ -1,0 +1,54 @@
+{
+  "entries": 11,
+  "assembly_size_mm": [
+    69.62,
+    26.075665415878568,
+    30.15133083175714
+  ],
+  "removed_mm3": 64649.22573577361,
+  "material_mm3": 1540627.8840208878,
+  "source_mm3": 1605277.109756661,
+  "split_mm": -19.424334584121432,
+  "checks": {
+    "enclosure.glb": {
+      "meshes": 2,
+      "nodes": 2,
+      "faces": 5652,
+      "textured_meshes": 1
+    },
+    "body.glb": {
+      "meshes": 3,
+      "nodes": 3,
+      "faces": 2782,
+      "textured_meshes": 1
+    },
+    "lid.glb": {
+      "meshes": 3,
+      "nodes": 3,
+      "faces": 3382,
+      "textured_meshes": 1
+    },
+    "REFERENCE-only.glb": {
+      "meshes": 14,
+      "nodes": 14,
+      "faces": 6346,
+      "textured_meshes": 1
+    },
+    "body.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 687546.3562024639,
+      "faces": 2782
+    },
+    "lid.stl": {
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_mm3": 853081.5085330202,
+      "faces": 3382
+    },
+    "cad-01.step": {
+      "valid": true,
+      "volume_mm3": 141.37166941154075
+    }
+  }
+}

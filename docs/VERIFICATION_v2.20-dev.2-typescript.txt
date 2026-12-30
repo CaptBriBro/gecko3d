@@ -1,0 +1,1 @@
+tsc -p /tmp/f2202-tsconfig.json: exit 0 (modelli/client API, non Svelte)

@@ -1,0 +1,1432 @@
+{
+  "id": "2e95cacd-925f-4377-bee3-aafe1c8f5ab4",
+  "name": "Formicaio con guarnizione",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "c00d2e5d-7e20-5d41-8d61-3e552ebc76d5",
+      "name": "Modulo · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 64.0
+        },
+        "height": 26.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "747dee33-b592-52d5-b612-1bfbdfa1769a",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 88.0,
+            "length": 52.0,
+            "height": 24.02
+          },
+          {
+            "id": "6032f205-031f-5d79-a7fd-f39bb2541ec2",
+            "enabled": true,
+            "label": "Bordo interno coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": -22.51,
+            "z": 22.0,
+            "width": 88.04,
+            "length": 7.02,
+            "height": 4.0
+          },
+          {
+            "id": "60e12212-05f1-5020-bf32-2339e9dcf0de",
+            "enabled": true,
+            "label": "Bordo interno coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 22.51,
+            "z": 22.0,
+            "width": 88.04,
+            "length": 7.02,
+            "height": 4.0
+          },
+          {
+            "id": "fc540c04-087f-5327-9532-9512baff71c3",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": -22.51,
+            "z": 22.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "14e22ea4-7594-5a65-9e43-90b61069746c",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": -22.51,
+            "z": 22.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "f7016558-8974-52c2-8e35-b2c32a858d89",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": 22.51,
+            "z": 22.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "87333fbd-e91d-57a3-9d5e-b997a583955a",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": 22.51,
+            "z": 22.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "2f75dcb1-ba2e-56ef-b9c6-2b0aef120c11",
+            "enabled": true,
+            "label": "Collare femmina",
+            "kind": "box_add",
+            "x": -42.175,
+            "y": 0.0,
+            "z": 2.9499999999999993,
+            "width": 15.65,
+            "length": 22.1,
+            "height": 18.1
+          },
+          {
+            "id": "4ae1ceb6-34bd-53ca-a47f-59325a322c93",
+            "enabled": true,
+            "label": "Sede femmina",
+            "kind": "box_cut",
+            "x": -46.375,
+            "y": 0.0,
+            "z": 5.35,
+            "width": 7.27,
+            "length": 17.3,
+            "height": 13.3
+          },
+          {
+            "id": "bac43225-17cc-531e-8d15-068c4505a796",
+            "enabled": true,
+            "label": "Vite blocco innesto",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -46.75,
+            "y": 0.0,
+            "z": 18.63,
+            "diameter": 2.4,
+            "height": 2.44
+          },
+          {
+            "id": "869c2437-619f-5fe9-b0cb-96d90bb72a24",
+            "enabled": true,
+            "label": "Guida porticina",
+            "kind": "box_add",
+            "x": -31.720000000000002,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 5.3,
+            "length": 18.5,
+            "height": 24.02
+          },
+          {
+            "id": "f51685d1-3116-5b0e-9634-9816345b99c5",
+            "enabled": true,
+            "label": "Passaggio porta",
+            "kind": "box_cut",
+            "x": -39.535000000000004,
+            "y": 0.0,
+            "z": 8.0,
+            "width": 20.97,
+            "length": 12.0,
+            "height": 8.0
+          },
+          {
+            "id": "fadd4253-9233-5f25-a9ee-17a901e596c8",
+            "enabled": true,
+            "label": "Cava porticina",
+            "kind": "box_cut",
+            "x": -31.720000000000002,
+            "y": 0.0,
+            "z": 6.5,
+            "width": 2.3,
+            "length": 15.5,
+            "height": 19.52
+          },
+          {
+            "id": "4628a25b-bc7b-50de-8e37-c2911b8fbb0b",
+            "enabled": true,
+            "label": "Innesto maschio",
+            "kind": "box_add",
+            "x": 53.49,
+            "y": 0.0,
+            "z": 5.6,
+            "width": 7.02,
+            "length": 16.8,
+            "height": 12.8
+          },
+          {
+            "id": "a9d8e181-b149-5c7f-a1a7-7f27bc8a960b",
+            "enabled": true,
+            "label": "Pilota blocco innesto",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 53.5,
+            "y": 0.0,
+            "z": 16.9,
+            "diameter": 1.8,
+            "height": 1.52
+          },
+          {
+            "id": "a2216ddb-f3f3-558a-af3b-1c5d1d1965fb",
+            "enabled": true,
+            "label": "Guida porticina",
+            "kind": "box_add",
+            "x": 41.370000000000005,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 5.3,
+            "length": 18.5,
+            "height": 24.02
+          },
+          {
+            "id": "f14e456e-0188-521f-92cf-74fbc95a592b",
+            "enabled": true,
+            "label": "Passaggio porta",
+            "kind": "box_cut",
+            "x": 47.86,
+            "y": 0.0,
+            "z": 8.0,
+            "width": 18.32,
+            "length": 12.0,
+            "height": 8.0
+          },
+          {
+            "id": "0f299d2a-fe66-51a1-a891-187ad4b554b4",
+            "enabled": true,
+            "label": "Cava porticina",
+            "kind": "box_cut",
+            "x": 41.370000000000005,
+            "y": 0.0,
+            "z": 6.5,
+            "width": 2.3,
+            "length": 15.5,
+            "height": 19.52
+          },
+          {
+            "id": "1f2a7b95-736e-554e-bfdd-b573f02c8b31",
+            "enabled": true,
+            "label": "Paratia camera",
+            "kind": "box_add",
+            "x": -14.666666666666668,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 2.0,
+            "length": 52.04,
+            "height": 24.02
+          },
+          {
+            "id": "53b87762-48af-56ef-9485-7440bf69b09f",
+            "enabled": true,
+            "label": "Passaggio fra camere",
+            "kind": "box_cut",
+            "x": -14.666666666666668,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 2.04,
+            "length": 8.0,
+            "height": 6.02
+          },
+          {
+            "id": "d824bf93-ae29-5a7a-b76e-d8038ff5fe53",
+            "enabled": true,
+            "label": "Paratia camera",
+            "kind": "box_add",
+            "x": 14.666666666666664,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 2.0,
+            "length": 52.04,
+            "height": 24.02
+          },
+          {
+            "id": "8d8798bc-fc1a-5e17-a838-052c6c907b7c",
+            "enabled": true,
+            "label": "Passaggio fra camere",
+            "kind": "box_cut",
+            "x": 14.666666666666664,
+            "y": 0.0,
+            "z": 1.98,
+            "width": 2.04,
+            "length": 8.0,
+            "height": 6.02
+          },
+          {
+            "id": "87abddeb-0524-560c-a076-d0fb6376793e",
+            "enabled": true,
+            "label": "Gola guarnizione integrata",
+            "kind": "oriented_extrude_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  25.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "x_dir": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "o0",
+                    "start": [
+                      -48.0,
+                      -30.0
+                    ],
+                    "end": [
+                      48.0,
+                      -30.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "o1",
+                    "start": [
+                      48.0,
+                      -30.0
+                    ],
+                    "end": [
+                      48.0,
+                      30.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "o2",
+                    "start": [
+                      48.0,
+                      30.0
+                    ],
+                    "end": [
+                      -48.0,
+                      30.0
+                    ]
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "o3",
+                    "start": [
+                      -48.0,
+                      30.0
+                    ],
+                    "end": [
+                      -48.0,
+                      -30.0
+                    ]
+                  }
+                ],
+                "holes": [
+                  [
+                    {
+                      "kind": "segment",
+                      "id": "i0",
+                      "start": [
+                        -46.0,
+                        -28.0
+                      ],
+                      "end": [
+                        46.0,
+                        -28.0
+                      ]
+                    },
+                    {
+                      "kind": "segment",
+                      "id": "i1",
+                      "start": [
+                        46.0,
+                        -28.0
+                      ],
+                      "end": [
+                        46.0,
+                        28.0
+                      ]
+                    },
+                    {
+                      "kind": "segment",
+                      "id": "i2",
+                      "start": [
+                        46.0,
+                        28.0
+                      ],
+                      "end": [
+                        -46.0,
+                        28.0
+                      ]
+                    },
+                    {
+                      "kind": "segment",
+                      "id": "i3",
+                      "start": [
+                        -46.0,
+                        28.0
+                      ],
+                      "end": [
+                        -46.0,
+                        -28.0
+                      ]
+                    }
+                  ]
+                ],
+                "constraints": []
+              }
+            },
+            "height": 1.02,
+            "face_reference": null
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "2859a4d9-c4cb-5b7d-98fe-8540a4892a49",
+      "mechanical_recipe": {
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "seal_width": 2.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 64.0,
+        "height": 26.0,
+        "wall": 6.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": true,
+        "right_enabled": true,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": null,
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "6023e2df-2c1d-5cc7-8a26-b75c23cfb57f",
+      "name": "Modulo · coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        26
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d5e0e5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 64.0
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "a8450cee-ce3a-5e52-a2e6-4941ee5fd876",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": -22.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 2.54
+          },
+          {
+            "id": "e6735f55-ad0c-5cdd-a64f-3b8dd4953e75",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": -22.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 2.54
+          },
+          {
+            "id": "46ce5f96-2350-5de0-af30-e75cd2dddab2",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": 22.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 2.54
+          },
+          {
+            "id": "d9a81dbe-df04-5e25-a7fc-9c5363af5479",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": 22.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 2.54
+          },
+          {
+            "id": "8dc3889d-82e2-5d5e-ade4-7280c7872c26",
+            "enabled": true,
+            "label": "Fessura porticina",
+            "kind": "box_cut",
+            "x": -31.720000000000002,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.3,
+            "length": 15.5,
+            "height": 2.54
+          },
+          {
+            "id": "fd203a38-c58c-5122-b147-6e20791fe662",
+            "enabled": true,
+            "label": "Fessura porticina",
+            "kind": "box_cut",
+            "x": 41.370000000000005,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 2.3,
+            "length": 15.5,
+            "height": 2.54
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          26
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "2859a4d9-c4cb-5b7d-98fe-8540a4892a49",
+      "mechanical_recipe": {
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "seal_width": 2.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 64.0,
+        "height": 26.0,
+        "wall": 6.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": true,
+        "right_enabled": true,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": null,
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "89fed5a8-034e-52f5-965d-03cc7e9c9b1f",
+      "name": "Porticina sinistra",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -31.720000000000002,
+        0,
+        6.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.8,
+          "length": 15.0
+        },
+        "height": 27.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "gate_left",
+      "assembly_pose": {
+        "position": [
+          -31.720000000000002,
+          0,
+          6.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "2859a4d9-c4cb-5b7d-98fe-8540a4892a49",
+      "mechanical_recipe": {
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "seal_width": 2.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 64.0,
+        "height": 26.0,
+        "wall": 6.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": true,
+        "right_enabled": true,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": null,
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "19a0e324-2673-5fe1-8721-e58d1ad65431",
+      "name": "Porticina destra",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        41.370000000000005,
+        0,
+        6.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.8,
+          "length": 15.0
+        },
+        "height": 27.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "gate_right",
+      "assembly_pose": {
+        "position": [
+          41.370000000000005,
+          0,
+          6.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "2859a4d9-c4cb-5b7d-98fe-8540a4892a49",
+      "mechanical_recipe": {
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "seal_width": 2.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 64.0,
+        "height": 26.0,
+        "wall": 6.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": true,
+        "right_enabled": true,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": null,
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "5841f819-b097-5cee-a6e5-8947f6d904ad",
+      "name": "Guarnizione in posa nominale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "mixed",
+          "entities": [
+            {
+              "kind": "segment",
+              "id": "o0",
+              "start": [
+                -47.9,
+                -29.9
+              ],
+              "end": [
+                47.9,
+                -29.9
+              ]
+            },
+            {
+              "kind": "segment",
+              "id": "o1",
+              "start": [
+                47.9,
+                -29.9
+              ],
+              "end": [
+                47.9,
+                29.9
+              ]
+            },
+            {
+              "kind": "segment",
+              "id": "o2",
+              "start": [
+                47.9,
+                29.9
+              ],
+              "end": [
+                -47.9,
+                29.9
+              ]
+            },
+            {
+              "kind": "segment",
+              "id": "o3",
+              "start": [
+                -47.9,
+                29.9
+              ],
+              "end": [
+                -47.9,
+                -29.9
+              ]
+            }
+          ],
+          "holes": [
+            [
+              {
+                "kind": "segment",
+                "id": "i0",
+                "start": [
+                  -46.1,
+                  -28.1
+                ],
+                "end": [
+                  46.1,
+                  -28.1
+                ]
+              },
+              {
+                "kind": "segment",
+                "id": "i1",
+                "start": [
+                  46.1,
+                  -28.1
+                ],
+                "end": [
+                  46.1,
+                  28.1
+                ]
+              },
+              {
+                "kind": "segment",
+                "id": "i2",
+                "start": [
+                  46.1,
+                  28.1
+                ],
+                "end": [
+                  -46.1,
+                  28.1
+                ]
+              },
+              {
+                "kind": "segment",
+                "id": "i3",
+                "start": [
+                  -46.1,
+                  28.1
+                ],
+                "end": [
+                  -46.1,
+                  -28.1
+                ]
+              }
+            ]
+          ],
+          "constraints": []
+        },
+        "height": 1.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "gasket",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "2859a4d9-c4cb-5b7d-98fe-8540a4892a49",
+      "mechanical_recipe": {
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "seal_width": 2.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 64.0,
+        "height": 26.0,
+        "wall": 6.0,
+        "floor": 2.0,
+        "lid": 2.5,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": true,
+        "right_enabled": true,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": null,
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

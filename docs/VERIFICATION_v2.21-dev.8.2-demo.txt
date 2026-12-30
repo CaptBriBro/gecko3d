@@ -1,0 +1,118 @@
+{
+  "seats": [
+    {
+      "id": "closure-1",
+      "kind": "pin",
+      "center_xy_mm": [
+        -62.78517870878944,
+        -16.823237931663847
+      ],
+      "socket_diameter_mm": 6.5,
+      "lower_depth_mm": 5.0,
+      "upper_depth_mm": 5.0
+    },
+    {
+      "id": "closure-2",
+      "kind": "magnet",
+      "center_xy_mm": [
+        62.78517870878944,
+        16.823237931663847
+      ],
+      "socket_diameter_mm": 6.5,
+      "lower_depth_mm": 5.0,
+      "upper_depth_mm": 5.0
+    }
+  ],
+  "removed_mm3": 663.2653134608024,
+  "split_mm": -30.5,
+  "checks": {
+    "closure/organic-lid.glb": {
+      "meshes": 5,
+      "faces": 4642
+    },
+    "closure/closed-sockets.glb": {
+      "meshes": 4,
+      "faces": 8164
+    },
+    "closure/organic-body.glb": {
+      "meshes": 5,
+      "faces": 5722
+    },
+    "closure/organic-body.stl": {
+      "volume_mm3": 2607790.6783974003,
+      "faces": 5722,
+      "closed": true
+    },
+    "closure/REFERENCE-only.glb": {
+      "meshes": 19,
+      "faces": 14866
+    },
+    "closure/organic-lid.stl": {
+      "volume_mm3": 3310082.841281939,
+      "faces": 4642,
+      "closed": true
+    },
+    "closure/hardware-reference/pin-1.step": {
+      "volume_mm3": 265.7787384936966,
+      "valid": true
+    },
+    "closure/hardware-reference/pin-1.stl": {
+      "volume_mm3": 265.62020336222616,
+      "faces": 416,
+      "closed": true
+    },
+    "closure/hardware-reference/magnet-2-upper.step": {
+      "volume_mm3": 132.88936924684845,
+      "valid": true
+    },
+    "closure/hardware-reference/magnet-2-lower.step": {
+      "volume_mm3": 132.88936924684845,
+      "valid": true
+    },
+    "panel/panel.step": {
+      "volume_mm3": 1507.9999999999998,
+      "valid": true
+    },
+    "panel/clip-right.step": {
+      "volume_mm3": 181.38141683086556,
+      "valid": true
+    },
+    "panel/lid.step": {
+      "volume_mm3": 9698.977384623262,
+      "valid": true
+    },
+    "panel/clip-left.stl": {
+      "volume_mm3": 181.3877525299866,
+      "faces": 436,
+      "closed": true
+    },
+    "panel/clip-right.stl": {
+      "volume_mm3": 181.38775184782108,
+      "faces": 436,
+      "closed": true
+    },
+    "panel/body.stl": {
+      "volume_mm3": 30127.588192907217,
+      "faces": 7612,
+      "closed": true
+    },
+    "panel/clip-left.step": {
+      "volume_mm3": 181.38141683086667,
+      "valid": true
+    },
+    "panel/body.step": {
+      "volume_mm3": 30130.31465132562,
+      "valid": true
+    },
+    "panel/panel.stl": {
+      "volume_mm3": 1508.0,
+      "faces": 12,
+      "closed": true
+    },
+    "panel/lid.stl": {
+      "volume_mm3": 9699.026745732963,
+      "faces": 5160,
+      "closed": true
+    }
+  }
+}

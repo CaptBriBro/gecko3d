@@ -1,0 +1,32 @@
+{
+  "kits": {
+    "parts": {
+      "kits-01-gasket_flange": {
+        "volume_mm3": 8848.486647501812,
+        "step_volume_mm3": 8848.486647501957
+      },
+      "kits-02-gasket": {
+        "volume_mm3": 1052.1876019763097,
+        "step_volume_mm3": 1052.187601976329
+      },
+      "kits-03-port_plug": {
+        "volume_mm3": 1611.0330571936777,
+        "step_volume_mm3": 1611.0330571937225
+      },
+      "kits-04-retaining_frame": {
+        "volume_mm3": 3251.490273681722,
+        "step_volume_mm3": 3251.4902736817185
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "plate": {
+    "parts": {
+      "plate-01-parametric": {
+        "volume_mm3": 16594.191500107652,
+        "step_volume_mm3": 16594.19150010768
+      }
+    },
+    "max_pair_intersection_mm3": 0
+  }
+}

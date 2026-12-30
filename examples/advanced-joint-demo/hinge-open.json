@@ -1,0 +1,223 @@
+{
+  "id": "c64fd443-f197-45c1-8730-f16604e206c5",
+  "name": "hinge",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "264b751f-5453-4880-b2ab-f4a0eab45797",
+      "name": "Box",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 30,
+          "length": 30
+        },
+        "height": 12,
+        "features": [
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 16.0,
+            "length": 15.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 60.0,
+            "id": "51ac13b0-3d2f-5056-b674-68090478e1b8",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.5,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "4fdbac88-f42a-54de-bb94-393a7d87bc2f",
+            "role": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "65a4365c-3236-4165-9c8c-8cabd1f7e8d6",
+      "name": "Box",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        19.392304845413264,
+        33.588457268119896
+      ],
+      "rotation": [
+        2.0943951023931953,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "width": 30,
+          "length": 30
+        },
+        "height": 12,
+        "features": [
+          {
+            "style": "hinge",
+            "diameter": 3.0,
+            "width": 16.0,
+            "length": 15.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 1.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "angle": 60.0,
+            "id": "59c422da-4778-56c1-8d28-783cd58bb1ac",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.5,
+                0.5,
+                1.0
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "x_dir": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "coupling_id": "4fdbac88-f42a-54de-bb94-393a7d87bc2f",
+            "role": "b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ee0212a3-4f17-51c4-b4fc-0851ff38fb01",
+      "name": "Perno cerniera",
+      "type": "cylinder",
+      "params": {
+        "radius": 1.5,
+        "height": 18.0
+      },
+      "position": [
+        0.0,
+        18.0,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        1.5707963267948966,
+        -0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "coupling_pin": "4fdbac88-f42a-54de-bb94-393a7d87bc2f"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

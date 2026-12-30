@@ -1,0 +1,110 @@
+{
+  "settings": {
+    "width": 174,
+    "length": 87,
+    "height": 26,
+    "wall": 4.5,
+    "chamber_mode": "paths",
+    "corner_radius": 8,
+    "screw_style": "boss",
+    "screw_count": 4,
+    "opening_width": 11,
+    "left_offset": 18,
+    "right_offset": -18,
+    "right_open": true,
+    "bottom_enabled": true,
+    "bottom_offset": 0,
+    "path_walls": [
+      {
+        "kind": "spline",
+        "points": [
+          [
+            -42,
+            -40
+          ],
+          [
+            -62,
+            -15
+          ],
+          [
+            -20,
+            15
+          ],
+          [
+            -42,
+            40
+          ]
+        ],
+        "thickness": 3,
+        "entrances": [
+          {
+            "position": 21,
+            "width": 9,
+            "height": 7
+          },
+          {
+            "position": 62,
+            "width": 8,
+            "height": 6
+          }
+        ]
+      },
+      {
+        "kind": "spline",
+        "points": [
+          [
+            42,
+            -40
+          ],
+          [
+            22,
+            -15
+          ],
+          [
+            65,
+            15
+          ],
+          [
+            42,
+            40
+          ]
+        ],
+        "thickness": 3,
+        "entrances": [
+          {
+            "position": 22,
+            "width": 8,
+            "height": 6
+          },
+          {
+            "position": 64,
+            "width": 10,
+            "height": 7
+          }
+        ]
+      }
+    ]
+  },
+  "parts": {
+    "A-body": {
+      "volume_mm3": 111205.17518529228,
+      "step_volume_mm3": 111205.17518526969
+    },
+    "A-lid": {
+      "volume_mm3": 37296.680280710556,
+      "step_volume_mm3": 37296.68028071074
+    },
+    "A-gate_left": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.4000000000044
+    },
+    "A-gate_right": {
+      "volume_mm3": 680.4000000000044,
+      "step_volume_mm3": 680.399999999999
+    },
+    "A-gate_bottom": {
+      "volume_mm3": 680.3999999999993,
+      "step_volume_mm3": 680.4000000000003
+    }
+  }
+}

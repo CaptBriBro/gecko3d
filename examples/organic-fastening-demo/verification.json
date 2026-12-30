@@ -1,0 +1,102 @@
+{
+  "kit/organic-body.stl": {
+    "volume_mm3": 2333398.7095311573,
+    "faces": 23364
+  },
+  "kit/organic-lid.stl": {
+    "volume_mm3": 3309794.8428863822,
+    "faces": 4690
+  },
+  "kit/organic-lid.glb": {
+    "meshes": 6,
+    "faces": 4690
+  },
+  "kit/organic-body.glb": {
+    "meshes": 12,
+    "faces": 23364
+  },
+  "kit/REFERENCE-only.glb": {
+    "meshes": 31,
+    "faces": 37596
+  },
+  "kit/parts/port-1.stl": {
+    "volume_mm3": 2212.151314454959,
+    "faces": 3368
+  },
+  "kit/parts/cartridge-lid.step": {
+    "volume_mm3": 12968.287118174932
+  },
+  "kit/parts/cartridge-panel.step": {
+    "volume_mm3": 1507.999999999592
+  },
+  "kit/parts/port-2.stl": {
+    "volume_mm3": 2212.1513349606516,
+    "faces": 3368
+  },
+  "kit/parts/cartridge-body.step": {
+    "volume_mm3": 53436.673153975906
+  },
+  "kit/parts/port-1.step": {
+    "volume_mm3": 2213.4719359398323
+  },
+  "kit/parts/cartridge-body.stl": {
+    "volume_mm3": 53431.5477543417,
+    "faces": 8460
+  },
+  "kit/parts/cartridge-panel.stl": {
+    "volume_mm3": 1507.9999936863096,
+    "faces": 12
+  },
+  "kit/parts/port-2.step": {
+    "volume_mm3": 2213.4719359398323
+  },
+  "kit/parts/cartridge-lid.stl": {
+    "volume_mm3": 12968.33052082945,
+    "faces": 4320
+  },
+  "kit/REFERENCE-closure/seal-closure-2-pin.step": {
+    "volume_mm3": 265.77873849369666
+  },
+  "kit/REFERENCE-closure/seal-closure-1-magnet-lower.step": {
+    "volume_mm3": 132.88936924684825
+  },
+  "kit/REFERENCE-closure/seal-closure-1-magnet-upper.step": {
+    "volume_mm3": 132.88936924684825
+  },
+  "kit/REFERENCE-gasket/gasket-2.stl": {
+    "volume_mm3": 52.7471289747916,
+    "faces": 840
+  },
+  "kit/REFERENCE-gasket/gasket-1.step": {
+    "volume_mm3": 52.77875658030919
+  },
+  "kit/REFERENCE-gasket/gasket-2.step": {
+    "volume_mm3": 52.77875658030919
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-free.step": {
+    "volume_mm3": 2249.999999998936
+  },
+  "kit/REFERENCE-gasket/gasket-1.stl": {
+    "volume_mm3": 52.747133533606814,
+    "faces": 840
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-proxy.step": {
+    "volume_mm3": 2249.999999998837
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-proxy.stl": {
+    "volume_mm3": 2250.0001541957026,
+    "faces": 32
+  },
+  "kit/REFERENCE-gasket/gasket-perimeter-free.stl": {
+    "volume_mm3": 2250.000229670841,
+    "faces": 32
+  },
+  "channel-section.glb": {
+    "meshes": 10,
+    "faces": 12928
+  },
+  "pilot-section.glb": {
+    "meshes": 10,
+    "faces": 4272
+  }
+}

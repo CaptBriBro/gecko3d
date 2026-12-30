@@ -1,0 +1,8 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {checkBundleSize,validateBundleSummary,canRestoreBundle,MAX_BUNDLE_BYTES}=require('../.test-build-graph/workflow/projectBundle.js');
+const s={name:'Demo',assets:3,unique_blobs:2,workflows:1,measurements:2,approvals_to_recheck:2,sha256:'a'.repeat(64)};
+test('bounded upload before transfer',()=>{checkBundleSize(MAX_BUNDLE_BYTES);for(const n of [0,-1,Infinity,NaN,MAX_BUNDLE_BYTES+1,1.1])assert.throws(()=>checkBundleSize(n));});
+test('summary rejects excessive and inconsistent counts',()=>{assert.equal(validateBundleSummary(s),s);for(const p of [{assets:129},{unique_blobs:4},{workflows:33},{measurements:4},{approvals_to_recheck:9},{assets:NaN},{sha256:'fake'}])assert.throws(()=>validateBundleSummary({...s,...p}));});
+test('restore requires verified file, confirmation and name',()=>{assert.equal(canRestoreBundle(s,123,true,'copy',false),true);assert.equal(canRestoreBundle(s,123,false,'copy',false),false);assert.equal(canRestoreBundle(s,123,true,'',false),false);assert.equal(canRestoreBundle(s,123,true,'copy',true),false);assert.equal(canRestoreBundle(null,123,true,'copy',false),false);});
+
+test('document counts are optional for v1 and bounded for v2',()=>{assert.equal(validateBundleSummary({...s,step_files:1,pdf_files:2}).pdf_files,2);for(const x of [{step_files:-1},{pdf_files:129},{step_files:100,pdf_files:29},{pdf_files:1.5}])assert.throws(()=>validateBundleSummary({...s,...x}));});
+test('v3 spatial plans count bounded by project and checkpoint snapshots',()=>{assert.equal(validateBundleSummary({...s,spatial_plans:2}).spatial_plans,2);for(const n of [-1,3,1.5,NaN])assert.throws(()=>validateBundleSummary({...s,spatial_plans:n}));});

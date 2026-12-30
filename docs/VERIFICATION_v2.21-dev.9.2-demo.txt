@@ -1,0 +1,133 @@
+{
+  "sealed": {
+    "removed_fraction": 0.11244398198668377,
+    "removed_mm3": 4210.000009635307,
+    "material_volume_mm3": 33230.86552404775,
+    "closed_void_components": 3,
+    "automatic_drainage": null
+  },
+  "automatic": {
+    "removed_fraction": 0.13014163365550546,
+    "removed_mm3": 4872.615406029621,
+    "material_volume_mm3": 32568.250127653435,
+    "closed_void_components": 0,
+    "automatic_drainage": {
+      "strategy": "bounded_axis_greedy",
+      "candidate_trials": 2,
+      "initial_components": 3,
+      "ports": 2,
+      "unconnected_voxels": 0,
+      "failed_component_ids": [],
+      "drains": [
+        {
+          "start_mm": [
+            -25.756674766540527,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "end_mm": [
+            -9.827000000000002,
+            -5.683,
+            -0.7289999999999992
+          ],
+          "diameter_mm": 6.0
+        },
+        {
+          "start_mm": [
+            28.647805213928223,
+            12.317,
+            -5.728999999999999
+          ],
+          "end_mm": [
+            5.172999999999998,
+            12.317,
+            -5.728999999999999
+          ],
+          "diameter_mm": 6.0
+        }
+      ],
+      "note": "Ricerca assiale limitata a 96 tentativi e 8 linee candidate per direzione/componente; non ottimo globale. Verifica finale identica ai drenaggi manuali."
+    }
+  }
+}
+{
+  "source": {
+    "thickness": {
+      "threshold_mm": 3.0,
+      "flagged_voxels": 59,
+      "flagged_fraction": 0.001576402062682021,
+      "flagged_volume_mm3": 59.0
+    },
+    "support": {
+      "build_axis": "+z",
+      "overhang_deg": 45.0,
+      "flagged_voxels": 83,
+      "flagged_fraction": 0.0022176503593662328
+    },
+    "closed_voids": {
+      "components": 0,
+      "voxels": 0,
+      "volume_mm3": 0.0
+    },
+    "section_coordinate_mm": 0.31700000000000017,
+    "raster_phase": [
+      0.173,
+      0.317,
+      0.271
+    ],
+    "voxelization_error_fraction": 0.00037033154777317394
+  },
+  "sealed": {
+    "thickness": {
+      "threshold_mm": 3.0,
+      "flagged_voxels": 1821,
+      "flagged_fraction": 0.05500015101633997,
+      "flagged_volume_mm3": 1821.0
+    },
+    "support": {
+      "build_axis": "+z",
+      "overhang_deg": 45.0,
+      "flagged_voxels": 164,
+      "flagged_fraction": 0.004953335950949893
+    },
+    "closed_voids": {
+      "components": 3,
+      "voxels": 4318,
+      "volume_mm3": 4318.0
+    },
+    "section_coordinate_mm": 0.31700000000000017,
+    "raster_phase": [
+      0.173,
+      0.317,
+      0.271
+    ],
+    "voxelization_error_fraction": 0.0036672389396407382
+  },
+  "automatic": {
+    "thickness": {
+      "threshold_mm": 3.0,
+      "flagged_voxels": 1890,
+      "flagged_fraction": 0.05813953488372093,
+      "flagged_volume_mm3": 1890.0
+    },
+    "support": {
+      "build_axis": "+z",
+      "overhang_deg": 45.0,
+      "flagged_voxels": 204,
+      "flagged_fraction": 0.006275378368401624
+    },
+    "closed_voids": {
+      "components": 0,
+      "voxels": 0,
+      "volume_mm3": 0.0
+    },
+    "section_coordinate_mm": 0.4289999999999985,
+    "raster_phase": [
+      0.137,
+      0.429,
+      0.293
+    ],
+    "voxelization_error_fraction": 0.0018499651475681917
+  }
+}
+{'sealed.stl': {'faces': 16700, 'volume_mm3': 33230.86561740609}, 'sealed.3mf': {'faces': 16700, 'volume_mm3': 33230.865524041954}, 'sealed-section.stl': {'faces': 10544, 'volume_mm3': 17061.087615118184}, 'sealed.glb': {'meshes': 2, 'faces': 16700}, 'sealed-section.glb': {'meshes': 3, 'faces': 10544}, 'automatic.stl': {'faces': 30836, 'volume_mm3': 32568.249952835333}, 'automatic.3mf': {'faces': 30836, 'volume_mm3': 32568.250127660507}, 'automatic-section.stl': {'faces': 18152, 'volume_mm3': 16727.76925208643}, 'automatic.glb': {'meshes': 1, 'faces': 30836}, 'automatic-section.glb': {'meshes': 2, 'faces': 18152}}

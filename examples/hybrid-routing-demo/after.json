@@ -1,0 +1,300 @@
+{
+  "boards": [
+    {
+      "id": "BB1",
+      "kind": "breadboard",
+      "rows": 10,
+      "columns": 10,
+      "pitch": 2.54,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_positions": [
+        0.0,
+        2.54,
+        5.08,
+        7.62,
+        10.16,
+        17.78,
+        20.32,
+        22.86,
+        25.4,
+        27.94
+      ],
+      "y_positions": null,
+      "rotation": 0,
+      "margin": 2.0,
+      "thickness": 8.0,
+      "hole_diameter": 1.0,
+      "split": 5,
+      "groups": null,
+      "cuts": []
+    },
+    {
+      "id": "MF1",
+      "kind": "perfboard",
+      "rows": 8,
+      "columns": 12,
+      "pitch": 2.54,
+      "origin": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "x_positions": null,
+      "y_positions": null,
+      "rotation": 0,
+      "margin": 2.0,
+      "thickness": 1.6,
+      "hole_diameter": 1.0,
+      "split": null,
+      "groups": null,
+      "cuts": []
+    },
+    {
+      "id": "ST1",
+      "kind": "stripboard",
+      "rows": 8,
+      "columns": 9,
+      "pitch": 2.54,
+      "origin": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "x_positions": null,
+      "y_positions": null,
+      "rotation": 90,
+      "margin": 2.0,
+      "thickness": 1.6,
+      "hole_diameter": 1.0,
+      "split": null,
+      "groups": null,
+      "cuts": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "endpoint": {
+        "instance_id": "T5a",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 6,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T5b",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 6,
+        "column": 1
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T6a",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 7,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T6b",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "MF1",
+        "row": 7,
+        "column": 5
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T7a",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "ST1",
+        "row": 0,
+        "column": 0
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T7b",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "ST1",
+        "row": 0,
+        "column": 1
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T8a",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "ST1",
+        "row": 0,
+        "column": 4
+      }
+    },
+    {
+      "endpoint": {
+        "instance_id": "T8b",
+        "pin": "1"
+      },
+      "hole": {
+        "board": "ST1",
+        "row": 0,
+        "column": 5
+      }
+    }
+  ],
+  "mounts": [
+    {
+      "instance_id": "U1",
+      "anchor": {
+        "board": "BB1",
+        "row": 2,
+        "column": 4
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "top",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    },
+    {
+      "instance_id": "P1",
+      "anchor": {
+        "board": "MF1",
+        "row": 3,
+        "column": 3
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "top",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    },
+    {
+      "instance_id": "S1",
+      "anchor": {
+        "board": "ST1",
+        "row": 3,
+        "column": 3
+      },
+      "anchor_pin": "1",
+      "source": "pins",
+      "rotation": 0,
+      "side": "bottom",
+      "tolerance": 0.15,
+      "lead_diameter": 0.6,
+      "standoff": 0.0
+    }
+  ],
+  "wires": [
+    {
+      "first": {
+        "board": "BB1",
+        "row": 2,
+        "column": 3
+      },
+      "second": {
+        "board": "MF1",
+        "row": 3,
+        "column": 3
+      },
+      "kind": "jumper"
+    },
+    {
+      "first": {
+        "board": "BB1",
+        "row": 3,
+        "column": 3
+      },
+      "second": {
+        "board": "MF1",
+        "row": 3,
+        "column": 4
+      },
+      "kind": "hybrid_wire"
+    },
+    {
+      "first": {
+        "board": "BB1",
+        "row": 3,
+        "column": 9
+      },
+      "second": {
+        "board": "ST1",
+        "row": 3,
+        "column": 2
+      },
+      "kind": "hybrid_wire"
+    },
+    {
+      "first": {
+        "board": "BB1",
+        "row": 2,
+        "column": 9
+      },
+      "second": {
+        "board": "ST1",
+        "row": 4,
+        "column": 2
+      },
+      "kind": "hybrid_wire"
+    },
+    {
+      "first": {
+        "board": "MF1",
+        "row": 6,
+        "column": 0
+      },
+      "second": {
+        "board": "MF1",
+        "row": 6,
+        "column": 1
+      },
+      "kind": "solder_bridge"
+    },
+    {
+      "first": {
+        "board": "MF1",
+        "row": 7,
+        "column": 0
+      },
+      "second": {
+        "board": "MF1",
+        "row": 7,
+        "column": 5
+      },
+      "kind": "soldered_wire"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "ad8a9d68-ab52-4b84-88b5-85ea5f8e85ff",
+  "name": "Nuovo progetto",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "aef5bf79-523f-4fc9-9aaf-011d475d829b",
+      "name": "Master",
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 10,
+        "height": 10
+      },
+      "position": [
+        -100,
+        0,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": []
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 10,
+        "height": 10
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Fixed / Master",
+      "id": "736c5781-d4d3-5a1d-ab27-3b75b2778a62",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "1db39969-6567-55d1-9938-56176b497b5a"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 10,
+        "height": 10
+      },
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Moving / Master",
+      "id": "63573c10-462b-51dc-94cf-d13345c0a958",
+      "position": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "fe6ae69c-607f-556c-bbce-9023311743da"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "2ee29c87-b0e5-52e1-9661-5396b82fdd2f",
+      "name": "Block",
+      "version": 1,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "box",
+          "params": {
+            "width": 10,
+            "depth": 10,
+            "height": 10
+          },
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Master",
+          "id": "m1",
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {
+        "m1_height": "m1_width"
+      },
+      "bindings": {
+        "m1_width": [
+          "members.m1.params.width"
+        ],
+        "m1_depth": [
+          "members.m1.params.depth"
+        ],
+        "m1_height": [
+          "members.m1.params.height"
+        ]
+      }
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "1db39969-6567-55d1-9938-56176b497b5a",
+      "template_id": "2ee29c87-b0e5-52e1-9661-5396b82fdd2f",
+      "name": "Fixed",
+      "values": {
+        "m1_width": 10,
+        "m1_depth": 10,
+        "m1_height": 10
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "736c5781-d4d3-5a1d-ab27-3b75b2778a62"
+      ],
+      "fingerprint": "cb436e1c3e3b8a1bb554a0a5079d0f677614352b0ef3f7b866538c6efa91ad27",
+      "parent": null,
+      "slider": null
+    },
+    {
+      "id": "fe6ae69c-607f-556c-bbce-9023311743da",
+      "template_id": "2ee29c87-b0e5-52e1-9661-5396b82fdd2f",
+      "name": "Moving",
+      "values": {
+        "m1_width": 10,
+        "m1_depth": 10,
+        "m1_height": 10
+      },
+      "location": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "63573c10-462b-51dc-94cf-d13345c0a958"
+      ],
+      "fingerprint": "99a93c5a4eb2f487b4bc0a91611678660f96ba9ee55b9e7c6665b818d092c9e7",
+      "parent": "1db39969-6567-55d1-9938-56176b497b5a",
+      "slider": {
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "minimum": 0.0,
+        "maximum": 20.0,
+        "travel": 15.0
+      }
+    }
+  ],
+  "assistant_history": []
+}

@@ -1,0 +1,3 @@
+# Obsoleto da v2.23.0-dev.16: l'SDK MCP è in backend/requirements.txt e Tripo vive in mimir (tripo3d).
+# Terminale: python -m tripo3d.cli --ricorda
+mcp>=1.30,<2

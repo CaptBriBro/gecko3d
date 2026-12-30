@@ -1,0 +1,619 @@
+{
+  "method": "jumper",
+  "settings": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "min_annular_ring": 0.1,
+    "min_drill_clearance": 0.2,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "board": null,
+  "carriers": [],
+  "mounting_by_instance": {},
+  "grouped": false,
+  "pads": [
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "3V3"
+      },
+      "label": "U1 · ESP32 / 3V3",
+      "x": -18.0,
+      "y": 8.0,
+      "net_id": "net-3V3",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "GND"
+      },
+      "label": "U1 · ESP32 / GND",
+      "x": -18.0,
+      "y": 5.46,
+      "net_id": "net-GND",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "GPIO8"
+      },
+      "label": "U1 · ESP32 / GPIO8",
+      "x": -2.0,
+      "y": 8.0,
+      "net_id": null,
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "GPIO9"
+      },
+      "label": "U1 · ESP32 / GPIO9",
+      "x": -2.0,
+      "y": 5.46,
+      "net_id": null,
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "GPIO4"
+      },
+      "label": "U1 · ESP32 / GPIO4",
+      "x": -2.0,
+      "y": 2.92,
+      "net_id": "net-SDA",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "controller",
+        "pin": "GPIO5"
+      },
+      "label": "U1 · ESP32 / GPIO5",
+      "x": -2.0,
+      "y": 0.38,
+      "net_id": "net-SCL",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "VCC"
+      },
+      "label": "U2 · I²C / VCC",
+      "x": 8.19,
+      "y": -3.5,
+      "net_id": "net-3V3",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "GND"
+      },
+      "label": "U2 · I²C / GND",
+      "x": 10.73,
+      "y": -3.5,
+      "net_id": "net-GND",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "SDA"
+      },
+      "label": "U2 · I²C / SDA",
+      "x": 13.27,
+      "y": -3.5,
+      "net_id": "net-SDA",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor",
+        "pin": "SCL"
+      },
+      "label": "U2 · I²C / SCL",
+      "x": 15.81,
+      "y": -3.5,
+      "net_id": "net-SCL",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor2",
+        "pin": "VCC"
+      },
+      "label": "U3 · Sensore I²C (modello demo) / VCC",
+      "x": 28.19,
+      "y": -4.5,
+      "net_id": "net-3V3",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor2",
+        "pin": "GND"
+      },
+      "label": "U3 · Sensore I²C (modello demo) / GND",
+      "x": 30.73,
+      "y": -4.5,
+      "net_id": "net-GND",
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor2",
+        "pin": "SDA"
+      },
+      "label": "U3 · Sensore I²C (modello demo) / SDA",
+      "x": 33.27,
+      "y": -4.5,
+      "net_id": null,
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    },
+    {
+      "endpoint": {
+        "instance_id": "sensor2",
+        "pin": "SCL"
+      },
+      "label": "U3 · Sensore I²C (modello demo) / SCL",
+      "x": 35.81,
+      "y": -4.5,
+      "net_id": null,
+      "hole": null,
+      "width": 1.3,
+      "length": 1.3,
+      "rotation": 0.0,
+      "shape": "circle",
+      "layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "drill": null,
+      "verified_footprint": false
+    }
+  ],
+  "connections": [
+    {
+      "carrier": null,
+      "net_id": "net-3V3",
+      "net": "3V3",
+      "color": "#ed9c70",
+      "start": {
+        "instance_id": "controller",
+        "pin": "3V3"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "VCC"
+      },
+      "start_label": "U1 · ESP32 / 3V3",
+      "end_label": "U2 · I²C / VCC",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          -18.0,
+          8.0,
+          3.8
+        ],
+        [
+          -18.0,
+          8.0,
+          11.2
+        ],
+        [
+          8.19,
+          -3.5,
+          11.2
+        ],
+        [
+          8.19,
+          -3.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 43.404,
+      "cut_length_mm": 50.0
+    },
+    {
+      "carrier": null,
+      "net_id": "net-3V3",
+      "net": "3V3",
+      "color": "#ed9c70",
+      "start": {
+        "instance_id": "sensor",
+        "pin": "VCC"
+      },
+      "end": {
+        "instance_id": "sensor2",
+        "pin": "VCC"
+      },
+      "start_label": "U2 · I²C / VCC",
+      "end_label": "U3 · Sensore I²C (modello demo) / VCC",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          8.19,
+          -3.5,
+          3.8
+        ],
+        [
+          8.19,
+          -3.5,
+          11.2
+        ],
+        [
+          28.19,
+          -4.5,
+          11.2
+        ],
+        [
+          28.19,
+          -4.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 34.825,
+      "cut_length_mm": 41.0
+    },
+    {
+      "carrier": null,
+      "net_id": "net-GND",
+      "net": "GND",
+      "color": "#9da7bb",
+      "start": {
+        "instance_id": "controller",
+        "pin": "GND"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "GND"
+      },
+      "start_label": "U1 · ESP32 / GND",
+      "end_label": "U2 · I²C / GND",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          -18.0,
+          5.46,
+          3.8
+        ],
+        [
+          -18.0,
+          5.46,
+          11.2
+        ],
+        [
+          10.73,
+          -3.5,
+          11.2
+        ],
+        [
+          10.73,
+          -3.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 44.895,
+      "cut_length_mm": 52.0
+    },
+    {
+      "carrier": null,
+      "net_id": "net-GND",
+      "net": "GND",
+      "color": "#9da7bb",
+      "start": {
+        "instance_id": "sensor",
+        "pin": "GND"
+      },
+      "end": {
+        "instance_id": "sensor2",
+        "pin": "GND"
+      },
+      "start_label": "U2 · I²C / GND",
+      "end_label": "U3 · Sensore I²C (modello demo) / GND",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          10.73,
+          -3.5,
+          3.8
+        ],
+        [
+          10.73,
+          -3.5,
+          11.2
+        ],
+        [
+          30.73,
+          -4.5,
+          11.2
+        ],
+        [
+          30.73,
+          -4.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 34.825,
+      "cut_length_mm": 41.0
+    },
+    {
+      "carrier": null,
+      "net_id": "net-SDA",
+      "net": "SDA",
+      "color": "#65c5b2",
+      "start": {
+        "instance_id": "controller",
+        "pin": "GPIO4"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "SDA"
+      },
+      "start_label": "U1 · ESP32 / GPIO4",
+      "end_label": "U2 · I²C / SDA",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          -2.0,
+          2.92,
+          3.8
+        ],
+        [
+          -2.0,
+          2.92,
+          11.2
+        ],
+        [
+          13.27,
+          -3.5,
+          11.2
+        ],
+        [
+          13.27,
+          -3.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 31.365,
+      "cut_length_mm": 37.0
+    },
+    {
+      "carrier": null,
+      "net_id": "net-SCL",
+      "net": "SCL",
+      "color": "#e4c676",
+      "start": {
+        "instance_id": "controller",
+        "pin": "GPIO5"
+      },
+      "end": {
+        "instance_id": "sensor",
+        "pin": "SCL"
+      },
+      "start_label": "U1 · ESP32 / GPIO5",
+      "end_label": "U2 · I²C / SCL",
+      "status": "planned",
+      "kind": "jumper",
+      "points": [
+        [
+          -2.0,
+          0.38,
+          3.8
+        ],
+        [
+          -2.0,
+          0.38,
+          11.2
+        ],
+        [
+          15.81,
+          -3.5,
+          11.2
+        ],
+        [
+          15.81,
+          -3.5,
+          3.8
+        ]
+      ],
+      "copper": [],
+      "vias": [],
+      "length_mm": 33.028,
+      "cut_length_mm": 38.0
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U1 · ESP32: specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U2 · I²C: specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "UNVERIFIED",
+      "message": "U3 · Sensore I²C (modello demo): specifiche da confermare."
+    },
+    {
+      "severity": "warning",
+      "code": "WIRE_CROSSINGS",
+      "message": "11 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza."
+    }
+  ],
+  "mounting_z": 2.8,
+  "bounds": [
+    -19.0,
+    -11.26,
+    39.5,
+    11.26
+  ],
+  "max_z": 11.799999999999999,
+  "complete": true,
+  "production_ready": false,
+  "fabrication_exportable": false,
+  "note": "Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative."
+}

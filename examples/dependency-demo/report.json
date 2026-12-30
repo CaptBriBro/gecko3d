@@ -1,0 +1,244 @@
+{
+  "initial": {
+    "stages": [
+      "cable:link",
+      "case"
+    ],
+    "edges": [
+      [
+        "module:a",
+        "cable:link"
+      ],
+      [
+        "module:b",
+        "cable:link"
+      ],
+      [
+        "module:a",
+        "case"
+      ],
+      [
+        "module:b",
+        "case"
+      ],
+      [
+        "cable:link",
+        "case"
+      ]
+    ],
+    "case": {
+      "outer_dimensions": [
+        77.0,
+        26.0,
+        18.001
+      ],
+      "printable_ids": [
+        "64966c16-4995-5873-a25f-f643bd57674d",
+        "7afa730b-cbec-5d89-9980-035789ce4d9c"
+      ],
+      "mounting": {
+        "supports": [],
+        "guides": [],
+        "cable_saddles": [
+          "link"
+        ],
+        "openings": [],
+        "warnings": [],
+        "extraction": [],
+        "cables": []
+      },
+      "warnings": [
+        "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+        "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+        "Il coperchio è in posa montata; rigenerazione non automatica."
+      ]
+    },
+    "warnings": [
+      "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+      "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+      "Il coperchio è in posa montata; rigenerazione non automatica.",
+      "Rigenerazione esplicita, atomica; nessun solver continuo. I terminali sono punti liberi a distanza dichiarata dalle porte, non modelli di spine o collegamenti elettrici.",
+      "Le modifiche esterne al comando rendono lo studio obsoleto; ricalcolare prima della produzione."
+    ],
+    "cable": [
+      {
+        "name": "link",
+        "length_mm": 48.002,
+        "clear": true,
+        "obstacles": [],
+        "points": [
+          [
+            15.0,
+            0.0,
+            5.3
+          ],
+          [
+            15.0,
+            0.0,
+            1.799
+          ],
+          [
+            56.0,
+            0.0,
+            1.799
+          ],
+          [
+            56.0,
+            0.0,
+            5.3
+          ]
+        ],
+        "centerline": [
+          [
+            15.0,
+            0.0,
+            5.3
+          ],
+          [
+            15.0,
+            0.0,
+            1.799
+          ],
+          [
+            56.0,
+            0.0,
+            1.799
+          ],
+          [
+            56.0,
+            0.0,
+            5.3
+          ]
+        ],
+        "diameter": 1.0,
+        "min_bend_radius": 0.0,
+        "bends": 0,
+        "sagitta_mm": 0.0,
+        "complete": true
+      }
+    ],
+    "dependencies": {
+      "stale": false,
+      "mates": 0,
+      "cables": 1,
+      "managed_case": true
+    },
+    "collisions": []
+  },
+  "updated": {
+    "stages": [
+      "cable:link",
+      "case"
+    ],
+    "edges": [
+      [
+        "module:a",
+        "cable:link"
+      ],
+      [
+        "module:b",
+        "cable:link"
+      ],
+      [
+        "module:a",
+        "case"
+      ],
+      [
+        "module:b",
+        "case"
+      ],
+      [
+        "cable:link",
+        "case"
+      ]
+    ],
+    "case": {
+      "outer_dimensions": [
+        77.0,
+        41.0,
+        16.0
+      ],
+      "printable_ids": [
+        "64966c16-4995-5873-a25f-f643bd57674d",
+        "7afa730b-cbec-5d89-9980-035789ce4d9c"
+      ],
+      "mounting": {
+        "supports": [],
+        "guides": [],
+        "cable_saddles": [
+          "link"
+        ],
+        "openings": [],
+        "warnings": [],
+        "extraction": [],
+        "cables": []
+      },
+      "warnings": [
+        "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+        "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+        "Il coperchio è in posa montata; rigenerazione non automatica."
+      ]
+    },
+    "warnings": [
+      "Studio statico: appoggi non sono fissaggi; nessuna verifica di forza, mating, piegatura o montaggio reale.",
+      "Ingombri conservativi senza keepout; estrazione rettilinea +Z con coperchio rimosso; percorsi cavi dichiarati, non collegamenti elettrici.",
+      "Il coperchio è in posa montata; rigenerazione non automatica.",
+      "Rigenerazione esplicita, atomica; nessun solver continuo. I terminali sono punti liberi a distanza dichiarata dalle porte, non modelli di spine o collegamenti elettrici.",
+      "Le modifiche esterne al comando rendono lo studio obsoleto; ricalcolare prima della produzione."
+    ],
+    "cable": [
+      {
+        "name": "link",
+        "length_mm": 59.0,
+        "clear": true,
+        "obstacles": [],
+        "points": [
+          [
+            15.0,
+            0.0,
+            5.3
+          ],
+          [
+            56.0,
+            0.0,
+            5.3
+          ],
+          [
+            56.0,
+            18.0,
+            5.3
+          ]
+        ],
+        "centerline": [
+          [
+            15.0,
+            0.0,
+            5.3
+          ],
+          [
+            56.0,
+            0.0,
+            5.3
+          ],
+          [
+            56.0,
+            18.0,
+            5.3
+          ]
+        ],
+        "diameter": 1.0,
+        "min_bend_radius": 0.0,
+        "bends": 0,
+        "sagitta_mm": 0.0,
+        "complete": true
+      }
+    ],
+    "dependencies": {
+      "stale": false,
+      "mates": 0,
+      "cables": 1,
+      "managed_case": true
+    },
+    "collisions": []
+  }
+}

@@ -1,0 +1,10 @@
+# Run in Forma's Python console in a new project.
+Timing = cad.define_assembly_generator('Timing', 'drive', style='timing_pulley', teeth=20, driven_teeth=24, timing_pitch=3, timing_depth=.8, thickness=7, bore=5, bore_shape='d')
+pulleys = Timing(name='Pulegge')
+Screw = cad.define_assembly_generator('Screw', 'drive', style='lead_screw', bore=6, width=16, stroke=6, travel=0, thread_profile='trapezoid')
+screw = Screw(name='Vite',location=(80,0,0))
+screw.update(travel=1.5)
+Iris = cad.define_assembly_generator('Iris', 'iris', layout='assembly', actuation=0, blades=6)
+iris = Iris(name='Iride',location=(0,100,0))
+iris.update(actuation=1)
+print(len(iris.parts), iris.parameters['actuation'])

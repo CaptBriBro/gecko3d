@@ -1,0 +1,25 @@
+{
+  "python": "3.13.5",
+  "interpreter": "/opt/pyvenv/bin/python",
+  "missing_python": [
+    "sqlmodel"
+  ],
+  "commands": {
+    "node": "v22.16.0",
+    "npm": "10.9.2"
+  },
+  "missing_frontend": [
+    "@sveltejs/adapter-static",
+    "@sveltejs/kit",
+    "@sveltejs/vite-plugin-svelte",
+    "@types/three",
+    "svelte",
+    "svelte-check",
+    "three",
+    "typescript",
+    "vite"
+  ],
+  "build_present": false,
+  "ready_for_verification": false
+}
+exit=1

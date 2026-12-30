@@ -1,0 +1,1717 @@
+{
+  "snapshot": "da84a819cb38f00309779b00e4799b90033ded08575a53128d11e4139ce47698",
+  "status": "complete",
+  "physical": {
+    "boards": 4,
+    "placed_pins": 6,
+    "wires": [
+      {
+        "index": 0,
+        "kind": "hybrid_wire",
+        "straight_mm": 20.972,
+        "termination_mm": 20.972
+      },
+      {
+        "index": 1,
+        "kind": "jumper",
+        "straight_mm": 33.539
+      },
+      {
+        "index": 2,
+        "kind": "hybrid_wire",
+        "straight_mm": 51.869,
+        "termination_mm": 52.446
+      }
+    ],
+    "nets": [
+      {
+        "net_id": "n1",
+        "name": "SIG",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net_id": "n2",
+        "name": "GND",
+        "groups": 1,
+        "missing": [],
+        "connected": true
+      }
+    ],
+    "issues": [],
+    "geometry": {
+      "boards": [
+        {
+          "id": "BB",
+          "kind": "breadboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62,
+            10.16,
+            12.7,
+            15.24,
+            17.78,
+            20.32,
+            22.86
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            24.86,
+            9.620000000000001
+          ],
+          "bounds": [
+            -2.0,
+            -2.0,
+            10.0,
+            24.86,
+            9.620000000000001,
+            18.0
+          ],
+          "rotation": 0,
+          "origin": [
+            0.0,
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "id": "MF",
+          "kind": "perfboard",
+          "x_positions": [
+            0.0,
+            2.54,
+            5.08,
+            7.62
+          ],
+          "y_positions": [
+            0.0,
+            2.54,
+            5.08
+          ],
+          "rect": [
+            -2.0,
+            -2.0,
+            9.620000000000001,
+            7.08
+          ],
+          "bounds": [
+            54.0,
+            -2.0,
+            -1.6,
+            65.62,
+            7.08,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            56.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "PCB",
+          "kind": "terminal_block",
+          "x_positions": [
+            0.0,
+            2.54
+          ],
+          "y_positions": [
+            0.0
+          ],
+          "rect": [
+            -4.0,
+            -4.0,
+            14.0,
+            4.0
+          ],
+          "bounds": [
+            -4.0,
+            -4.0,
+            -1.6,
+            14.0,
+            4.0,
+            2.0
+          ],
+          "rotation": 0,
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminals": [
+            {
+              "column": 0,
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "mode": "internal"
+            },
+            {
+              "column": 1,
+              "position": [
+                10.0,
+                0.0,
+                -1.6
+              ],
+              "mode": "solder"
+            }
+          ]
+        },
+        {
+          "id": "MOD",
+          "kind": "terminal_block",
+          "x_positions": [
+            0.0
+          ],
+          "y_positions": [
+            0.0
+          ],
+          "rect": [
+            -1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "bounds": [
+            37.0,
+            -1.0,
+            -2.0,
+            39.0,
+            1.0,
+            0.0
+          ],
+          "rotation": 0,
+          "origin": [
+            38.0,
+            0.0,
+            0.0
+          ],
+          "terminals": [
+            {
+              "column": 0,
+              "position": [
+                38.0,
+                0.0,
+                0.0
+              ],
+              "mode": "plug"
+            }
+          ]
+        }
+      ],
+      "bodies": [
+        {
+          "instance_id": "a",
+          "label": "a",
+          "board": "BB",
+          "side": "top",
+          "rect": [
+            -1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "bounds": [
+            -1.0,
+            -1.0,
+            18.0,
+            1.0,
+            1.0,
+            20.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 0,
+              "column": 0
+            }
+          ]
+        },
+        {
+          "instance_id": "b",
+          "label": "b",
+          "board": "BB",
+          "side": "top",
+          "rect": [
+            -1.0,
+            4.08,
+            1.0,
+            6.08
+          ],
+          "bounds": [
+            -1.0,
+            4.08,
+            18.0,
+            1.0,
+            6.08,
+            20.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 2,
+              "column": 0
+            }
+          ]
+        },
+        {
+          "instance_id": "c",
+          "label": "c",
+          "board": "MF",
+          "side": "top",
+          "rect": [
+            -1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "bounds": [
+            55.0,
+            -1.0,
+            0.0,
+            57.0,
+            1.0,
+            2.0
+          ],
+          "rotation": 0,
+          "pins": [
+            {
+              "pin": "1",
+              "row": 0,
+              "column": 0
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "code": "LEAD_FIT_UNKNOWN",
+          "message": "Diametri terminale/foro non entrambi dichiarati",
+          "severity": "warning",
+          "instance_id": "a"
+        },
+        {
+          "code": "LEAD_FIT_UNKNOWN",
+          "message": "Diametri terminale/foro non entrambi dichiarati",
+          "severity": "warning",
+          "instance_id": "b"
+        },
+        {
+          "code": "LEAD_FIT_UNKNOWN",
+          "message": "Diametri terminale/foro non entrambi dichiarati",
+          "severity": "warning",
+          "instance_id": "c"
+        }
+      ],
+      "valid": true,
+      "unmodeled_instances": [],
+      "note": "Ingombri parallelepipedi nominali; nessun controllo di piegatura terminali, qualità contatti, accessibilità, saldatura o incastri reali. Margini e spessori devono essere misurati.",
+      "pins": [
+        {
+          "instance_id": "a",
+          "pin": "1",
+          "board": "BB",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "b",
+          "pin": "1",
+          "board": "BB",
+          "row": 2,
+          "column": 0
+        },
+        {
+          "instance_id": "c",
+          "pin": "1",
+          "board": "MF",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "m",
+          "pin": "1",
+          "board": "MOD",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "s",
+          "pin": "1",
+          "board": "PCB",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "instance_id": "t",
+          "pin": "1",
+          "board": "PCB",
+          "row": 0,
+          "column": 1
+        }
+      ]
+    },
+    "complete": true,
+    "note": "Continuità nominale del cablaggio dichiarato; controlli di ingombro separati in geometry; nessuna saldatura reale, portata o simulazione elettrica. straight_mm misura le superfici superiori per compatibilità; termination_mm, se presente, usa le facce di terminazione nominali. Non lunghezze di taglio."
+  },
+  "erc": {
+    "issues": [],
+    "net_count": 2,
+    "pin_count": 6,
+    "error_count": 0,
+    "warning_count": 0,
+    "note": "ERC nominale, non simulazione: nessun modello di corrente, limiti assoluti o comportamento dinamico."
+  },
+  "carriers": [
+    {
+      "id": "PCB",
+      "kind": "pcb",
+      "terminals": [
+        {
+          "column": 0,
+          "endpoint": {
+            "instance_id": "s",
+            "pin": "1"
+          },
+          "mode": "internal"
+        },
+        {
+          "column": 1,
+          "endpoint": {
+            "instance_id": "t",
+            "pin": "1"
+          },
+          "mode": "solder"
+        }
+      ],
+      "internal_groups": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "layout": {
+        "method": "pcb",
+        "settings": {
+          "pcb_layers": 2,
+          "via_diameter": 0.8,
+          "via_drill": 0.4,
+          "min_annular_ring": 0.1,
+          "min_drill_clearance": 0.2,
+          "board_margin": 3.0,
+          "board_thickness": 1.6,
+          "track_width": 0.4,
+          "clearance": 0.35,
+          "pad_diameter": 1.3,
+          "wire_diameter": 1.2,
+          "wire_slack": 0.15,
+          "perf_pitch": 2.54,
+          "perf_tolerance": 0.25
+        },
+        "board": {
+          "xmin": -4.0,
+          "ymin": -4.0,
+          "xmax": 14.0,
+          "ymax": 4.0,
+          "thickness": 1.6,
+          "bottom_z": 2.8
+        },
+        "carriers": [],
+        "mounting_by_instance": {},
+        "grouped": false,
+        "pads": [
+          {
+            "endpoint": {
+              "instance_id": "s",
+              "pin": "1"
+            },
+            "label": "s / 1",
+            "x": 0.0,
+            "y": 0.0,
+            "net_id": "n1",
+            "hole": null,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "shape": "circle",
+            "layers": [
+              "F.Cu"
+            ],
+            "drill": null,
+            "verified_footprint": true
+          },
+          {
+            "endpoint": {
+              "instance_id": "t",
+              "pin": "1"
+            },
+            "label": "t / 1",
+            "x": 10.0,
+            "y": 0.0,
+            "net_id": "n1",
+            "hole": null,
+            "width": 1.6,
+            "length": 1.6,
+            "rotation": 0.0,
+            "shape": "circle",
+            "layers": [
+              "F.Cu",
+              "B.Cu"
+            ],
+            "drill": 0.8,
+            "verified_footprint": true
+          }
+        ],
+        "connections": [
+          {
+            "carrier": null,
+            "net_id": "n1",
+            "net": "SIG",
+            "color": "#64b9e8",
+            "start": {
+              "instance_id": "s",
+              "pin": "1"
+            },
+            "end": {
+              "instance_id": "t",
+              "pin": "1"
+            },
+            "start_label": "s / 1",
+            "end_label": "t / 1",
+            "status": "planned",
+            "kind": "copper",
+            "points": [
+              [
+                0.0,
+                0.0,
+                4.42
+              ],
+              [
+                10.0,
+                0.0,
+                4.42
+              ]
+            ],
+            "copper": [
+              {
+                "layer": "F.Cu",
+                "points": [
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    10.0,
+                    0.0
+                  ]
+                ]
+              }
+            ],
+            "vias": [],
+            "length_mm": 10.0,
+            "cut_length_mm": null
+          }
+        ],
+        "issues": [],
+        "mounting_z": 4.4,
+        "bounds": [
+          -4.0,
+          -4.0,
+          14.0,
+          4.0
+        ],
+        "max_z": 6.4,
+        "complete": true,
+        "production_ready": false,
+        "fabrication_exportable": true,
+        "note": "Routing preliminare su uno o due strati, vias passanti e DRC geometrico di base. Non certificato per fabbricazione."
+      }
+    },
+    {
+      "id": "MOD",
+      "kind": "module",
+      "terminals": [
+        {
+          "column": 0,
+          "endpoint": {
+            "instance_id": "m",
+            "pin": "1"
+          },
+          "mode": "plug"
+        }
+      ],
+      "internal_groups": [],
+      "layout": null
+    }
+  ],
+  "routes": [
+    {
+      "index": 0,
+      "kind": "hybrid_wire",
+      "first": {
+        "board": "BB",
+        "row": 0,
+        "column": 1
+      },
+      "second": {
+        "board": "PCB",
+        "row": 0,
+        "column": 1
+      },
+      "attempts": 76,
+      "status": "routed",
+      "path": {
+        "name": "wire-0",
+        "points": [
+          [
+            2.54,
+            0.0,
+            18.0
+          ],
+          [
+            2.54,
+            0.0,
+            22.25
+          ],
+          [
+            2.54,
+            -6.05,
+            22.25
+          ],
+          [
+            2.54,
+            -6.05,
+            -5.85
+          ],
+          [
+            2.54,
+            0.0,
+            -5.85
+          ],
+          [
+            10.0,
+            0.0,
+            -5.85
+          ],
+          [
+            10.0,
+            0.0,
+            -1.6
+          ]
+        ],
+        "diameter": 1.0,
+        "clearance": 0.5,
+        "min_bend_radius": 3.0
+      },
+      "centerline": [
+        [
+          2.54,
+          0.0,
+          18.0
+        ],
+        [
+          2.54,
+          0.0,
+          19.25
+        ],
+        [
+          2.54,
+          -0.10222252113279495,
+          20.026457135307563
+        ],
+        [
+          2.54,
+          -0.401923788646684,
+          20.75
+        ],
+        [
+          2.54,
+          -0.8786796564403572,
+          21.371320343559642
+        ],
+        [
+          2.54,
+          -1.4999999999999996,
+          21.848076211353316
+        ],
+        [
+          2.54,
+          -2.223542864692438,
+          22.147777478867205
+        ],
+        [
+          2.54,
+          -3.0,
+          22.25
+        ],
+        [
+          2.54,
+          -3.0500000000000003,
+          22.25
+        ],
+        [
+          2.54,
+          -3.826457135307563,
+          22.147777478867205
+        ],
+        [
+          2.54,
+          -4.550000000000001,
+          21.848076211353316
+        ],
+        [
+          2.54,
+          -5.171320343559643,
+          21.371320343559642
+        ],
+        [
+          2.54,
+          -5.648076211353317,
+          20.75
+        ],
+        [
+          2.54,
+          -5.947777478867206,
+          20.026457135307563
+        ],
+        [
+          2.54,
+          -6.050000000000001,
+          19.25
+        ],
+        [
+          2.54,
+          -6.05,
+          -2.85
+        ],
+        [
+          2.54,
+          -5.947777478867205,
+          -3.6264571353075628
+        ],
+        [
+          2.54,
+          -5.648076211353316,
+          -4.35
+        ],
+        [
+          2.54,
+          -5.171320343559643,
+          -4.9713203435596425
+        ],
+        [
+          2.54,
+          -4.550000000000001,
+          -5.448076211353316
+        ],
+        [
+          2.54,
+          -3.826457135307562,
+          -5.747777478867205
+        ],
+        [
+          2.54,
+          -3.05,
+          -5.85
+        ],
+        [
+          2.54,
+          -2.9999999999999996,
+          -5.85
+        ],
+        [
+          2.642222521132795,
+          -2.223542864692437,
+          -5.85
+        ],
+        [
+          2.941923788646684,
+          -1.4999999999999996,
+          -5.85
+        ],
+        [
+          3.418679656440357,
+          -0.8786796564403572,
+          -5.85
+        ],
+        [
+          4.039999999999999,
+          -0.40192378864668354,
+          -5.85
+        ],
+        [
+          4.763542864692438,
+          -0.10222252113279451,
+          -5.85
+        ],
+        [
+          5.54,
+          4.440892098500626e-16,
+          -5.85
+        ],
+        [
+          7.0,
+          0.0,
+          -5.85
+        ],
+        [
+          7.776457135307562,
+          0.0,
+          -5.747777478867205
+        ],
+        [
+          8.5,
+          0.0,
+          -5.448076211353316
+        ],
+        [
+          9.121320343559642,
+          0.0,
+          -4.9713203435596425
+        ],
+        [
+          9.598076211353316,
+          0.0,
+          -4.35
+        ],
+        [
+          9.897777478867205,
+          0.0,
+          -3.626457135307562
+        ],
+        [
+          10.0,
+          0.0,
+          -2.8499999999999996
+        ],
+        [
+          10.0,
+          0.0,
+          -1.6
+        ]
+      ],
+      "length_mm": 49.72194490192345,
+      "bends": 5,
+      "bounds": [
+        1.514334584121431,
+        -7.07566541587857,
+        -6.875665415878569,
+        11.025665415878569,
+        1.0256654158785694,
+        23.27566541587857
+      ],
+      "envelope_radius": 1.025665415878569
+    },
+    {
+      "index": 1,
+      "kind": "jumper",
+      "first": {
+        "board": "BB",
+        "row": 2,
+        "column": 4
+      },
+      "second": {
+        "board": "MOD",
+        "row": 0,
+        "column": 0
+      },
+      "attempts": 244,
+      "status": "routed",
+      "path": {
+        "name": "wire-1",
+        "points": [
+          [
+            10.16,
+            5.08,
+            18.0
+          ],
+          [
+            10.16,
+            5.08,
+            22.25
+          ],
+          [
+            10.16,
+            -6.05,
+            22.25
+          ],
+          [
+            38.0,
+            -6.05,
+            22.25
+          ],
+          [
+            38.0,
+            0.0,
+            22.25
+          ],
+          [
+            38.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "diameter": 1.0,
+        "clearance": 0.5,
+        "min_bend_radius": 3.0
+      },
+      "centerline": [
+        [
+          10.16,
+          5.08,
+          18.0
+        ],
+        [
+          10.16,
+          5.08,
+          19.25
+        ],
+        [
+          10.16,
+          4.977777478867205,
+          20.026457135307563
+        ],
+        [
+          10.16,
+          4.678076211353316,
+          20.75
+        ],
+        [
+          10.16,
+          4.201320343559643,
+          21.371320343559642
+        ],
+        [
+          10.16,
+          3.5800000000000005,
+          21.848076211353316
+        ],
+        [
+          10.16,
+          2.8564571353075623,
+          22.147777478867205
+        ],
+        [
+          10.16,
+          2.08,
+          22.25
+        ],
+        [
+          10.16,
+          -3.0500000000000003,
+          22.25
+        ],
+        [
+          10.262222521132795,
+          -3.826457135307563,
+          22.25
+        ],
+        [
+          10.561923788646684,
+          -4.550000000000001,
+          22.25
+        ],
+        [
+          11.038679656440358,
+          -5.171320343559643,
+          22.25
+        ],
+        [
+          11.66,
+          -5.648076211353317,
+          22.25
+        ],
+        [
+          12.383542864692437,
+          -5.947777478867206,
+          22.25
+        ],
+        [
+          13.16,
+          -6.050000000000001,
+          22.25
+        ],
+        [
+          35.0,
+          -6.05,
+          22.25
+        ],
+        [
+          35.77645713530756,
+          -5.947777478867205,
+          22.25
+        ],
+        [
+          36.5,
+          -5.648076211353316,
+          22.25
+        ],
+        [
+          37.121320343559645,
+          -5.171320343559643,
+          22.25
+        ],
+        [
+          37.598076211353316,
+          -4.550000000000001,
+          22.25
+        ],
+        [
+          37.897777478867205,
+          -3.826457135307562,
+          22.25
+        ],
+        [
+          38.0,
+          -3.05,
+          22.25
+        ],
+        [
+          38.0,
+          -2.9999999999999996,
+          22.25
+        ],
+        [
+          38.0,
+          -2.223542864692437,
+          22.147777478867205
+        ],
+        [
+          38.0,
+          -1.4999999999999996,
+          21.848076211353316
+        ],
+        [
+          38.0,
+          -0.8786796564403572,
+          21.371320343559642
+        ],
+        [
+          38.0,
+          -0.40192378864668354,
+          20.75
+        ],
+        [
+          38.0,
+          -0.10222252113279451,
+          20.026457135307563
+        ],
+        [
+          38.0,
+          4.440892098500626e-16,
+          19.25
+        ],
+        [
+          38.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "length_mm": 66.36955592153876,
+      "bends": 4,
+      "bounds": [
+        9.134334584121431,
+        -7.07566541587857,
+        -1.025665415878569,
+        39.02566541587857,
+        6.105665415878569,
+        23.27566541587857
+      ],
+      "envelope_radius": 1.025665415878569
+    },
+    {
+      "index": 2,
+      "kind": "hybrid_wire",
+      "first": {
+        "board": "BB",
+        "row": 2,
+        "column": 3
+      },
+      "second": {
+        "board": "MF",
+        "row": 0,
+        "column": 0
+      },
+      "attempts": 494,
+      "status": "routed",
+      "path": {
+        "name": "wire-2",
+        "points": [
+          [
+            7.62,
+            5.08,
+            18.0
+          ],
+          [
+            7.62,
+            5.08,
+            22.25
+          ],
+          [
+            7.62,
+            -6.05,
+            22.25
+          ],
+          [
+            7.62,
+            -6.05,
+            -5.85
+          ],
+          [
+            56.0,
+            -6.05,
+            -5.85
+          ],
+          [
+            56.0,
+            0.0,
+            -5.85
+          ],
+          [
+            56.0,
+            0.0,
+            -1.6
+          ]
+        ],
+        "diameter": 1.0,
+        "clearance": 0.5,
+        "min_bend_radius": 3.0
+      },
+      "centerline": [
+        [
+          7.62,
+          5.08,
+          18.0
+        ],
+        [
+          7.62,
+          5.08,
+          19.25
+        ],
+        [
+          7.62,
+          4.977777478867205,
+          20.026457135307563
+        ],
+        [
+          7.62,
+          4.678076211353316,
+          20.75
+        ],
+        [
+          7.62,
+          4.201320343559643,
+          21.371320343559642
+        ],
+        [
+          7.62,
+          3.5800000000000005,
+          21.848076211353316
+        ],
+        [
+          7.62,
+          2.8564571353075623,
+          22.147777478867205
+        ],
+        [
+          7.62,
+          2.08,
+          22.25
+        ],
+        [
+          7.62,
+          -3.0500000000000003,
+          22.25
+        ],
+        [
+          7.62,
+          -3.826457135307563,
+          22.147777478867205
+        ],
+        [
+          7.62,
+          -4.550000000000001,
+          21.848076211353316
+        ],
+        [
+          7.62,
+          -5.171320343559643,
+          21.371320343559642
+        ],
+        [
+          7.62,
+          -5.648076211353317,
+          20.75
+        ],
+        [
+          7.62,
+          -5.947777478867206,
+          20.026457135307563
+        ],
+        [
+          7.62,
+          -6.050000000000001,
+          19.25
+        ],
+        [
+          7.620000000000001,
+          -6.05,
+          -2.85
+        ],
+        [
+          7.722222521132796,
+          -6.05,
+          -3.6264571353075628
+        ],
+        [
+          8.021923788646685,
+          -6.05,
+          -4.35
+        ],
+        [
+          8.498679656440359,
+          -6.05,
+          -4.9713203435596425
+        ],
+        [
+          9.120000000000001,
+          -6.05,
+          -5.448076211353316
+        ],
+        [
+          9.843542864692438,
+          -6.05,
+          -5.747777478867205
+        ],
+        [
+          10.620000000000001,
+          -6.05,
+          -5.85
+        ],
+        [
+          53.0,
+          -6.05,
+          -5.85
+        ],
+        [
+          53.77645713530756,
+          -5.947777478867205,
+          -5.85
+        ],
+        [
+          54.5,
+          -5.648076211353316,
+          -5.85
+        ],
+        [
+          55.121320343559645,
+          -5.171320343559643,
+          -5.85
+        ],
+        [
+          55.598076211353316,
+          -4.550000000000001,
+          -5.85
+        ],
+        [
+          55.897777478867205,
+          -3.826457135307562,
+          -5.85
+        ],
+        [
+          56.0,
+          -3.05,
+          -5.85
+        ],
+        [
+          56.0,
+          -2.9999999999999996,
+          -5.85
+        ],
+        [
+          56.0,
+          -2.223542864692437,
+          -5.747777478867205
+        ],
+        [
+          56.0,
+          -1.4999999999999996,
+          -5.448076211353316
+        ],
+        [
+          56.0,
+          -0.8786796564403572,
+          -4.9713203435596425
+        ],
+        [
+          56.0,
+          -0.40192378864668354,
+          -4.35
+        ],
+        [
+          56.0,
+          -0.10222252113279451,
+          -3.626457135307562
+        ],
+        [
+          56.0,
+          4.440892098500626e-16,
+          -2.8499999999999996
+        ],
+        [
+          56.0,
+          0.0,
+          -1.6
+        ]
+      ],
+      "length_mm": 95.72194490192345,
+      "bends": 5,
+      "bounds": [
+        6.594334584121431,
+        -7.07566541587857,
+        -6.875665415878569,
+        57.02566541587857,
+        6.105665415878569,
+        23.27566541587857
+      ],
+      "envelope_radius": 1.025665415878569
+    }
+  ],
+  "diagnostics": [],
+  "case": {
+    "outer_dimensions": [
+      79.62,
+      26.695665415878572,
+      40.151330831757136
+    ],
+    "inner_bounds": [
+      -7.0,
+      -10.07566541587857,
+      -9.875665415878569,
+      68.62,
+      12.620000000000001,
+      26.27566541587857
+    ],
+    "supports": [
+      {
+        "board": "BB",
+        "bounds": [
+          19.0,
+          2.0,
+          -9.875665415878569,
+          23.0,
+          6.0,
+          10.0
+        ],
+        "pilot_diameter": 1.6,
+        "pilot_depth": 1.0
+      }
+    ],
+    "openings": [
+      {
+        "side": "back",
+        "offset": 0.0,
+        "z": 8.0,
+        "width": 8.0,
+        "height": 4.0
+      }
+    ],
+    "cad_objects": [
+      {
+        "id": "eb0c9bb2-2fc0-5a6f-ab80-763bf5f5b506",
+        "name": "Case ibrido · corpo",
+        "type": "parametric",
+        "params": {},
+        "position": [
+          30.810000000000002,
+          1.2721672920607157,
+          -11.875665415878569
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "color": "#759cb7",
+        "visible": true,
+        "cuts": [],
+        "generated_group": "hybrid_enclosure",
+        "generated_role": "body",
+        "timeline": {
+          "profile": {
+            "kind": "rectangle",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 79.62,
+            "length": 26.695665415878572
+          },
+          "height": 38.151330831757136,
+          "twist_degrees": 0.0,
+          "top_scale": 1.0,
+          "features": [
+            {
+              "id": "auto-3c57640f-432f-5415-84e5-6aa8047ab9e4",
+              "enabled": true,
+              "label": "Cavità assemblaggio ibrido",
+              "kind": "box_cut",
+              "x": 0.0,
+              "y": 0.0,
+              "z": 2.0,
+              "width": 75.62,
+              "length": 22.695665415878572,
+              "height": 36.17133083175714
+            },
+            {
+              "id": "auto-d54b5a57-7929-54cd-ae89-bfafc36f5a4c",
+              "enabled": true,
+              "label": "Appoggio nominale BB",
+              "kind": "box_add",
+              "x": -9.810000000000002,
+              "y": 2.7278327079392843,
+              "z": 1.98,
+              "width": 4.0,
+              "length": 4.0,
+              "height": 19.895665415878568
+            },
+            {
+              "id": "auto-6526979d-0f84-5892-863a-fc3b6f6054c1",
+              "enabled": true,
+              "label": "Foro pilota appoggio BB",
+              "kind": "cylinder_cut",
+              "axis": "z",
+              "x": -9.810000000000002,
+              "y": 2.7278327079392843,
+              "z": 20.87566541587857,
+              "diameter": 1.6,
+              "height": 1.02
+            },
+            {
+              "id": "auto-d427900e-282d-5f92-a209-560c93f30f90",
+              "enabled": true,
+              "label": "Passaggio cavo back",
+              "kind": "box_cut",
+              "x": 0.0,
+              "y": 12.347832707939286,
+              "z": 8.0,
+              "width": 8.0,
+              "length": 2.04,
+              "height": 4.0
+            }
+          ]
+        },
+        "mechanical_role": "hybrid_body",
+        "assembly_pose": {
+          "position": [
+            30.810000000000002,
+            1.2721672920607157,
+            -11.875665415878569
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "09976ee1-884d-51cf-840a-0308450c7c2b",
+        "name": "Case ibrido · coperchio piano",
+        "type": "parametric",
+        "params": {},
+        "position": [
+          30.810000000000002,
+          1.2721672920607157,
+          26.275665415878567
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "color": "#a6c5d9",
+        "visible": true,
+        "cuts": [],
+        "generated_group": "hybrid_enclosure",
+        "generated_role": "lid",
+        "timeline": {
+          "profile": {
+            "kind": "rectangle",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 79.62,
+            "length": 26.695665415878572
+          },
+          "height": 2.0,
+          "twist_degrees": 0.0,
+          "top_scale": 1.0,
+          "features": []
+        },
+        "mechanical_role": "hybrid_lid",
+        "assembly_pose": {
+          "position": [
+            30.810000000000002,
+            1.2721672920607157,
+            26.275665415878567
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "cad_project": {
+      "id": "6ecc3e3b-781d-50c7-9718-810da779f8e8",
+      "name": "Nuovo progetto / Case ibrido",
+      "revision": 0,
+      "method": "jumper",
+      "package_mode": false,
+      "package_poses": {},
+      "spatial_cables": [],
+      "spatial_dependencies": null,
+      "components": [],
+      "instances": [],
+      "nets": [],
+      "enclosure": {
+        "seal_width": 0.0,
+        "seal_inset": 3.0,
+        "seal_depth": 1.0,
+        "seal_clearance": 0.1,
+        "lid_countersink_diameter": 0.0,
+        "lid_countersink_depth": 1.0,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "clearance": 0.4,
+        "wall": 1.8,
+        "floor": 1.6,
+        "headroom": 3.0,
+        "support": 1.2,
+        "retention": false,
+        "retention_clearance": 0.25,
+        "retention_width": 1.2,
+        "lid": 1.8,
+        "lid_style": "lip",
+        "lip_height": 1.4,
+        "lid_clearance": 0.25,
+        "screw_diameter": 3.0,
+        "snap_beam_length": 12.0,
+        "snap_beam_thickness": 1.5,
+        "snap_beam_width": 10.0,
+        "snap_hook_depth": 0.8,
+        "hinge_pin_diameter": 3.0,
+        "cable_opening": null
+      },
+      "layout": {
+        "pcb_layers": 2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "min_annular_ring": 0.1,
+        "min_drill_clearance": 0.2,
+        "board_margin": 3.0,
+        "board_thickness": 1.6,
+        "track_width": 0.4,
+        "clearance": 0.35,
+        "pad_diameter": 1.3,
+        "wire_diameter": 1.2,
+        "wire_slack": 0.15,
+        "perf_pitch": 2.54,
+        "perf_tolerance": 0.25
+      },
+      "cad_objects": [
+        {
+          "id": "eb0c9bb2-2fc0-5a6f-ab80-763bf5f5b506",
+          "name": "Case ibrido · corpo",
+          "type": "parametric",
+          "params": {},
+          "position": [
+            30.810000000000002,
+            1.2721672920607157,
+            -11.875665415878569
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#759cb7",
+          "visible": true,
+          "cuts": [],
+          "generated_group": "hybrid_enclosure",
+          "generated_role": "body",
+          "timeline": {
+            "profile": {
+              "kind": "rectangle",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 79.62,
+              "length": 26.695665415878572
+            },
+            "height": 38.151330831757136,
+            "twist_degrees": 0.0,
+            "top_scale": 1.0,
+            "features": [
+              {
+                "id": "auto-3c57640f-432f-5415-84e5-6aa8047ab9e4",
+                "enabled": true,
+                "label": "Cavità assemblaggio ibrido",
+                "kind": "box_cut",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 2.0,
+                "width": 75.62,
+                "length": 22.695665415878572,
+                "height": 36.17133083175714
+              },
+              {
+                "id": "auto-d54b5a57-7929-54cd-ae89-bfafc36f5a4c",
+                "enabled": true,
+                "label": "Appoggio nominale BB",
+                "kind": "box_add",
+                "x": -9.810000000000002,
+                "y": 2.7278327079392843,
+                "z": 1.98,
+                "width": 4.0,
+                "length": 4.0,
+                "height": 19.895665415878568
+              },
+              {
+                "id": "auto-6526979d-0f84-5892-863a-fc3b6f6054c1",
+                "enabled": true,
+                "label": "Foro pilota appoggio BB",
+                "kind": "cylinder_cut",
+                "axis": "z",
+                "x": -9.810000000000002,
+                "y": 2.7278327079392843,
+                "z": 20.87566541587857,
+                "diameter": 1.6,
+                "height": 1.02
+              },
+              {
+                "id": "auto-d427900e-282d-5f92-a209-560c93f30f90",
+                "enabled": true,
+                "label": "Passaggio cavo back",
+                "kind": "box_cut",
+                "x": 0.0,
+                "y": 12.347832707939286,
+                "z": 8.0,
+                "width": 8.0,
+                "length": 2.04,
+                "height": 4.0
+              }
+            ]
+          },
+          "mechanical_role": "hybrid_body",
+          "assembly_pose": {
+            "position": [
+              30.810000000000002,
+              1.2721672920607157,
+              -11.875665415878569
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "09976ee1-884d-51cf-840a-0308450c7c2b",
+          "name": "Case ibrido · coperchio piano",
+          "type": "parametric",
+          "params": {},
+          "position": [
+            30.810000000000002,
+            1.2721672920607157,
+            26.275665415878567
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#a6c5d9",
+          "visible": true,
+          "cuts": [],
+          "generated_group": "hybrid_enclosure",
+          "generated_role": "lid",
+          "timeline": {
+            "profile": {
+              "kind": "rectangle",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 79.62,
+              "length": 26.695665415878572
+            },
+            "height": 2.0,
+            "twist_degrees": 0.0,
+            "top_scale": 1.0,
+            "features": []
+          },
+          "mechanical_role": "hybrid_lid",
+          "assembly_pose": {
+            "position": [
+              30.810000000000002,
+              1.2721672920607157,
+              26.275665415878567
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "cad_templates": [],
+      "cad_assembly_templates": [],
+      "cad_assembly_instances": [],
+      "assistant_history": []
+    },
+    "note": "Due solidi CAD autonomi; appoggi integrali e piloti dichiarati, passaggi esterni opzionali (nessun filo esterno instradato). Coperchio appoggiato; hardware e ritenzione da verificare. Nessun aggiornamento automatico del progetto.",
+    "provisional": false
+  },
+  "note": "Studio nominale su inviluppi AABB; nessuna verifica di forza, accessibilità di montaggio, saldabilità o capacità elettrica. Ricalcolare dopo ogni modifica.",
+  "candidate_checks": 814
+}

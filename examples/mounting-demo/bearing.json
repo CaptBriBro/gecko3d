@@ -1,0 +1,339 @@
+{
+  "id": "6e77a76a-c48c-4a1e-8b07-c660e55c5f6c",
+  "name": "bearing",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "804c75be-8f92-5b15-855a-b91ce9572291",
+      "name": "Supporto cuscinetto con battuta",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#5cae9a",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 42.0,
+          "length": 42.0
+        },
+        "height": 10.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "b3e10913-67f4-5f5b-a61f-ad034553bd49",
+            "enabled": true,
+            "label": "Sede anello esterno",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "diameter": 22.3,
+            "height": 7.1
+          },
+          {
+            "id": "95f135e1-3740-587b-a38f-20ca7f41feae",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 0.0,
+            "y": 0.0,
+            "diameter": 10.0,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "9145a9ec-f789-58a6-8b8b-2d152a74fafe",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -15.5,
+            "y": -15.5,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "7da5fd08-b9fa-55fc-9194-79d25996797a",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -15.5,
+            "y": 15.5,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "cf08b8d7-a2a7-576b-996c-30f6c7e83bd7",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 15.5,
+            "y": -15.5,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "65b9c51a-2569-5297-8ce2-b1f1c4c7a109",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 15.5,
+            "y": 15.5,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "mechanical_role": "bearing_mount",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "69d76f1c-668d-559a-b7b1-c6c6b9309722",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "bearing_mount",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 5.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "triangle",
+        "clamp_gap": 1.2,
+        "clamp_screw": 3.2,
+        "bearing_outer": 22.0,
+        "bearing_inner": 8.0,
+        "bearing_height": 7.0,
+        "bearing_backing": 3.0,
+        "bearing_clearance": 0.15,
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 42.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "36f2911a-eb59-54a5-bb27-e0c9c8f9622b",
+      "name": "Cuscinetto nominale (riferimento)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#b9c9d4",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 11.0
+        },
+        "height": 7.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "e48fd4a4-da57-54c3-9651-0b845746034f",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 0.0,
+            "y": 0.0,
+            "diameter": 8.0,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "mechanical_role": "bearing_reference",
+      "manufacturing_reference": true,
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "69d76f1c-668d-559a-b7b1-c6c6b9309722",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "bearing_mount",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 5.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "triangle",
+        "clamp_gap": 1.2,
+        "clamp_screw": 3.2,
+        "bearing_outer": 22.0,
+        "bearing_inner": 8.0,
+        "bearing_height": 7.0,
+        "bearing_backing": 3.0,
+        "bearing_clearance": 0.15,
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 42.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

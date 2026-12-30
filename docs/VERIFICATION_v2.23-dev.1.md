@@ -1,0 +1,5 @@
+# Verifiche v2.23-dev.1
+
+- 16/16 nuovi test Node (npm run test:workflow): controllo strutturale, archi tipizzati, input compatibili, rinomina e aggiornamento riferimenti, riordino, rimozione, limite otto nodi, immutabilità e roundtrip. Log incluso.
+- 9/9 test backend esistenti: `PYTHONPATH=/tmp/forma23shim:backend python -m pytest -q backend/tests/test_unified_workflow.py -k bad_graph`; shim SQLModel esterno `from pydantic import BaseModel; SQLModel=BaseModel`, non distribuito. Demo: due piani validati dal modello Pydantic. Nessun ricalcolo geometrico nuovo. Il tentativo della suite precedente da 105 casi è stato interrotto prima del riepilogo; log parziale incluso e non conteggiato. Nessuna regressione integrale.
+- TypeScript mirato API/modelli e motore del grafo riuscito. `npm run build` exit 127 (Vite assente), Svelte non compilato/collaudato nel browser. CI aggiornata ma non eseguita. Nessuna pubblicazione live: non è stato identificato un ambiente Forma Maker Studio collegato. Non è stato modificato nessun altro progetto.

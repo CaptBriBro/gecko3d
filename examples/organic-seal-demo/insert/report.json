@@ -1,0 +1,33 @@
+{
+  "snapshot": "da32f4f7be192ed9a79a5bd66281eb6e27516268a29a70aa164e8dbbcc18d1c8",
+  "recipe": {
+    "center_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "floor_z_mm": -51.07566541587857,
+    "size_mm": [
+      30.0,
+      15.0
+    ],
+    "plate_mm": 2.0,
+    "rail_height_mm": 5.0,
+    "rail_width_mm": 3.0,
+    "clearance_mm": 1.0
+  },
+  "source_sha256": "3932c5829361dd9a7e5cc116f31dfcd4119617387f075f1a6e371475523c1962",
+  "mm_per_unit": 70,
+  "bounds_mm": [
+    -15.0,
+    -7.5,
+    -51.02566541587857,
+    15.0,
+    7.5,
+    -44.02566541587857
+  ],
+  "volume_mm3": 1800.0,
+  "floor_gap_mm": 0.05,
+  "vertical_insertion_verified": true,
+  "anchored": false,
+  "note": "Inserto a due guide separato e removibile. Fondo planare e percorso verticale conservativo verificati; appoggio nominale con 0,05 mm di gioco. Nessuna fusione, fissaggio o verifica di carico. Modello sorgente immutato."
+}

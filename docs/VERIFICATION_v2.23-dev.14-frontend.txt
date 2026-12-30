@@ -1,0 +1,812 @@
+
+> forma-maker-studio@2.23.0-dev.13 test:workflow
+> tsc -p tests/tsconfig.workflow-graph.json && node -e "require('fs').writeFileSync('.test-build-graph/package.json', JSON.stringify({type:'commonjs'}))" && node --test tests/workflowGraph.test.cjs tests/workflowInspector.test.cjs tests/workflowGuide.test.cjs tests/quickStart.test.cjs tests/easyKit.test.cjs tests/easyElectronics.test.cjs tests/derivedSurface.test.cjs tests/surfaceOpening.test.cjs tests/caseAccess.test.cjs tests/guidedDraft.test.cjs tests/portableBackup.test.cjs tests/projectBundle.test.cjs
+
+TAP version 13
+# Subtest: no guessed dimensions for new access
+ok 1 - no guessed dimensions for new access
+  ---
+  duration_ms: 1.128991
+  type: 'test'
+  ...
+# Subtest: circle uses diameter for both axes
+ok 2 - circle uses diameter for both axes
+  ---
+  duration_ms: 0.205143
+  type: 'test'
+  ...
+# Subtest: rectangle requires independent height
+ok 3 - rectangle requires independent height
+  ---
+  duration_ms: 0.18216
+  type: 'test'
+  ...
+# Subtest: invalid sizes and side rejected
+ok 4 - invalid sizes and side rejected
+  ---
+  duration_ms: 0.389206
+  type: 'test'
+  ...
+# Subtest: maximum eight, no mutation
+ok 5 - maximum eight, no mutation
+  ---
+  duration_ms: 0.519749
+  type: 'test'
+  ...
+# Subtest: editing access or project invalidates preview
+ok 6 - editing access or project invalidates preview
+  ---
+  duration_ms: 0.161208
+  type: 'test'
+  ...
+# Subtest: new guided grid waits for a real surface after approved shell
+ok 7 - new guided grid waits for a real surface after approved shell
+  ---
+  duration_ms: 2.485578
+  type: 'test'
+  ...
+# Subtest: pick and binding travel together in a plan edit
+ok 8 - pick and binding travel together in a plan edit
+  ---
+  duration_ms: 1.104384
+  type: 'test'
+  ...
+# Subtest: reject binding on unrelated node, invalid hash and invalid scale
+ok 9 - reject binding on unrelated node, invalid hash and invalid scale
+  ---
+  duration_ms: 0.649742
+  type: 'test'
+  ...
+# Subtest: changing upstream recipe retains binding for backend rejection instead of silent detachment
+ok 10 - changing upstream recipe retains binding for backend rejection instead of silent detachment
+  ---
+  duration_ms: 0.321966
+  type: 'test'
+  ...
+# Subtest: enclosure draft uses existing layout, changes only explicit settings and is immutable
+ok 11 - enclosure draft uses existing layout, changes only explicit settings and is immutable
+  ---
+  duration_ms: 0.656792
+  type: 'test'
+  ...
+# Subtest: enclosure requires components and refuses managed cases or advanced settings
+ok 12 - enclosure requires components and refuses managed cases or advanced settings
+  ---
+  duration_ms: 0.308677
+  type: 'test'
+  ...
+# Subtest: enclosure range checks missing and invalid dimensions
+ok 13 - enclosure range checks missing and invalid dimensions
+  ---
+  duration_ms: 0.440852
+  type: 'test'
+  ...
+# Subtest: result must identify separate body and lid with positive dimensions
+ok 14 - result must identify separate body and lid with positive dimensions
+  ---
+  duration_ms: 0.259464
+  type: 'test'
+  ...
+# Subtest: enclosure preflight reports only known error-severity findings
+ok 15 - enclosure preflight reports only known error-severity findings
+  ---
+  duration_ms: 0.422896
+  type: 'test'
+  ...
+# Subtest: project definitions win, then private library, then examples
+ok 16 - project definitions win, then private library, then examples
+  ---
+  duration_ms: 1.555672
+  type: 'test'
+  ...
+# Subtest: suggest placement uses rotated nominal envelopes and a gap
+ok 17 - suggest placement uses rotated nominal envelopes and a gap
+  ---
+  duration_ms: 0.442154
+  type: 'test'
+  ...
+# Subtest: explicit placement rejects overlap, missing and nonfinite coordinates
+ok 18 - explicit placement rejects overlap, missing and nonfinite coordinates
+  ---
+  duration_ms: 0.222319
+  type: 'test'
+  ...
+# Subtest: insertion reuses definition and preserves original project and nets
+ok 19 - insertion reuses definition and preserves original project and nets
+  ---
+  duration_ms: 1.140016
+  type: 'test'
+  ...
+# Subtest: new definition added once with fresh instance, not modified
+ok 20 - new definition added once with fresh instance, not modified
+  ---
+  duration_ms: 0.56108
+  type: 'test'
+  ...
+# Subtest: spatial and dependent physical projects use advanced editor
+ok 21 - spatial and dependent physical projects use advanced editor
+  ---
+  duration_ms: 0.197062
+  type: 'test'
+  ...
+# Subtest: extend one network preserves its ID, color, name, prior endpoints
+ok 22 - extend one network preserves its ID, color, name, prior endpoints
+  ---
+  duration_ms: 0.321927
+  type: 'test'
+  ...
+# Subtest: duplicate, missing pin and network forbidden; no automatic merging
+ok 23 - duplicate, missing pin and network forbidden; no automatic merging
+  ---
+  duration_ms: 0.25008
+  type: 'test'
+  ...
+# Subtest: network cap and project restrictions
+ok 24 - network cap and project restrictions
+  ---
+  duration_ms: 0.310699
+  type: 'test'
+  ...
+# Subtest: network labels list actual contacts
+ok 25 - network labels list actual contacts
+  ---
+  duration_ms: 0.550645
+  type: 'test'
+  ...
+# Subtest: all four closure recipes use the real mechanical command
+ok 26 - all four closure recipes use the real mechanical command
+  ---
+  duration_ms: 1.408814
+  type: 'test'
+  ...
+# Subtest: missing invalid and nonfinite sizes blocked
+ok 27 - missing invalid and nonfinite sizes blocked
+  ---
+  duration_ms: 0.292863
+  type: 'test'
+  ...
+# Subtest: thin walls and oversized radius rejected early
+ok 28 - thin walls and oversized radius rejected early
+  ---
+  duration_ms: 0.154579
+  type: 'test'
+  ...
+# Subtest: fingerprint invalidates any dimension or style change
+ok 29 - fingerprint invalidates any dimension or style change
+  ---
+  duration_ms: 1.661228
+  type: 'test'
+  ...
+# Subtest: nominal interior and independent project
+ok 30 - nominal interior and independent project
+  ---
+  duration_ms: 0.757491
+  type: 'test'
+  ...
+# Subtest: kit only accepts full printable parts and assembled poses
+ok 31 - kit only accepts full printable parts and assembled poses
+  ---
+  duration_ms: 0.315737
+  type: 'test'
+  ...
+# Subtest: connection is a draft and only changes nets
+ok 32 - connection is a draft and only changes nets
+  ---
+  duration_ms: 0.320594
+  type: 'test'
+  ...
+# Subtest: used or missing pins and duplicates rejected
+ok 33 - used or missing pins and duplicates rejected
+  ---
+  duration_ms: 0.342517
+  type: 'test'
+  ...
+# Subtest: spatial dependencies require complete editor
+ok 34 - spatial dependencies require complete editor
+  ---
+  duration_ms: 0.382415
+  type: 'test'
+  ...
+# Subtest: apply requires confirmation and unchanged project and no errors
+ok 35 - apply requires confirmation and unchanged project and no errors
+  ---
+  duration_ms: 0.431869
+  type: 'test'
+  ...
+# Subtest: all three activities roundtrip independently and retain dimensions
+ok 36 - all three activities roundtrip independently and retain dimensions
+  ---
+  duration_ms: 5.662799
+  type: 'test'
+  ...
+# Subtest: project scope and activity key prevent mixed drafts
+ok 37 - project scope and activity key prevent mixed drafts
+  ---
+  duration_ms: 0.502103
+  type: 'test'
+  ...
+# Subtest: incomplete access remains unset and is not executable
+ok 38 - incomplete access remains unset and is not executable
+  ---
+  duration_ms: 0.609151
+  type: 'test'
+  ...
+# Subtest: blank CAD value does not turn into zero or default
+ok 39 - blank CAD value does not turn into zero or default
+  ---
+  duration_ms: 0.223581
+  type: 'test'
+  ...
+# Subtest: revision stored as metadata, restoration does not change inputs
+ok 40 - revision stored as metadata, restoration does not change inputs
+  ---
+  duration_ms: 0.39233
+  type: 'test'
+  ...
+# Subtest: replacing and deleting require expected latest slot
+ok 41 - replacing and deleting require expected latest slot
+  ---
+  duration_ms: 0.666116
+  type: 'test'
+  ...
+# Subtest: corrupt local data fails explicitly and can be replaced only using exact raw
+ok 42 - corrupt local data fails explicitly and can be replaced only using exact raw
+  ---
+  duration_ms: 0.315467
+  type: 'test'
+  ...
+# Subtest: wrong version, kind, project and unknown fields rejected
+ok 43 - wrong version, kind, project and unknown fields rejected
+  ---
+  duration_ms: 0.511256
+  type: 'test'
+  ...
+# Subtest: non-finite and out-of-budget numbers or arrays rejected
+ok 44 - non-finite and out-of-budget numbers or arrays rejected
+  ---
+  duration_ms: 0.457987
+  type: 'test'
+  ...
+# Subtest: same valid box command and CAD solid after restoring
+ok 45 - same valid box command and CAD solid after restoring
+  ---
+  duration_ms: 0.865931
+  type: 'test'
+  ...
+# Subtest: storage errors do not claim a save
+ok 46 - storage errors do not claim a save
+  ---
+  duration_ms: 0.233666
+  type: 'test'
+  ...
+# Subtest: draft fingerprints stable for reordered fields, distinguish changed aperture
+ok 47 - draft fingerprints stable for reordered fields, distinguish changed aperture
+  ---
+  duration_ms: 0.172345
+  type: 'test'
+  ...
+# Subtest: SHA-256 standard digest
+ok 48 - SHA-256 standard digest
+  ---
+  duration_ms: 6.522652
+  type: 'test'
+  ...
+# Subtest: portable roundtrip all three draft types, incomplete preserved and history omitted
+ok 49 - portable roundtrip all three draft types, incomplete preserved and history omitted
+  ---
+  duration_ms: 3.599206
+  type: 'test'
+  ...
+# Subtest: backup with no drafts, current project preserved
+ok 50 - backup with no drafts, current project preserved
+  ---
+  duration_ms: 1.368815
+  type: 'test'
+  ...
+# Subtest: other project draft excluded
+ok 51 - other project draft excluded
+  ---
+  duration_ms: 0.838511
+  type: 'test'
+  ...
+# Subtest: corrupt local draft blocks backup instead of silent omission
+ok 52 - corrupt local draft blocks backup instead of silent omission
+  ---
+  duration_ms: 0.402336
+  type: 'test'
+  ...
+# Subtest: tampered payload fails checksum
+ok 53 - tampered payload fails checksum
+  ---
+  duration_ms: 4.402234
+  type: 'test'
+  ...
+# Subtest: invalid envelope, version and excess data rejected
+ok 54 - invalid envelope, version and excess data rejected
+  ---
+  duration_ms: 8.472317
+  type: 'test'
+  ...
+# Subtest: valid checksum still requires shape and unique source-matched records
+ok 55 - valid checksum still requires shape and unique source-matched records
+  ---
+  duration_ms: 18.99643
+  type: 'test'
+  ...
+# Subtest: restore explicit to new target, only selected draft and revision
+ok 56 - restore explicit to new target, only selected draft and revision
+  ---
+  duration_ms: 1.16903
+  type: 'test'
+  ...
+# Subtest: explicit overwrite requires correct original slot, newer writes protected
+ok 57 - explicit overwrite requires correct original slot, newer writes protected
+  ---
+  duration_ms: 7.635468
+  type: 'test'
+  ...
+# Subtest: missing activity and quota failure never report success
+ok 58 - missing activity and quota failure never report success
+  ---
+  duration_ms: 4.216319
+  type: 'test'
+  ...
+# Subtest: export refuses non-finite unsaved project values
+ok 59 - export refuses non-finite unsaved project values
+  ---
+  duration_ms: 0.509514
+  type: 'test'
+  ...
+# Subtest: checksum-valid numeric overflow in nested project refused
+ok 60 - checksum-valid numeric overflow in nested project refused
+  ---
+  duration_ms: 6.771931
+  type: 'test'
+  ...
+# Subtest: bounded upload before transfer
+ok 61 - bounded upload before transfer
+  ---
+  duration_ms: 0.799162
+  type: 'test'
+  ...
+# Subtest: summary rejects excessive and inconsistent counts
+ok 62 - summary rejects excessive and inconsistent counts
+  ---
+  duration_ms: 0.39162
+  type: 'test'
+  ...
+# Subtest: restore requires verified file, confirmation and name
+ok 63 - restore requires verified file, confirmation and name
+  ---
+  duration_ms: 0.275738
+  type: 'test'
+  ...
+# Subtest: document counts are optional for v1 and bounded for v2
+ok 64 - document counts are optional for v1 and bounded for v2
+  ---
+  duration_ms: 0.273454
+  type: 'test'
+  ...
+# Subtest: box uses requested dimensions and rests on Z=0
+ok 65 - box uses requested dimensions and rests on Z=0
+  ---
+  duration_ms: 1.228278
+  type: 'test'
+  ...
+# Subtest: cylinder uses radius half of user diameter
+ok 66 - cylinder uses radius half of user diameter
+  ---
+  duration_ms: 0.167668
+  type: 'test'
+  ...
+# Subtest: empty or invalid sizes do not become zero
+ok 67 - empty or invalid sizes do not become zero
+  ---
+  duration_ms: 0.357298
+  type: 'test'
+  ...
+# Subtest: only relevant dimension fields matter
+ok 68 - only relevant dimension fields matter
+  ---
+  duration_ms: 0.136642
+  type: 'test'
+  ...
+# Subtest: changed dimensions or shape invalidate an earlier review
+ok 69 - changed dimensions or shape invalidate an earlier review
+  ---
+  duration_ms: 0.191814
+  type: 'test'
+  ...
+# Subtest: electrical problems are separated and unverified components retained
+ok 70 - electrical problems are separated and unverified components retained
+  ---
+  duration_ms: 1.193646
+  type: 'test'
+  ...
+# Subtest: empty circuit cannot be represented as checked and functional
+ok 71 - empty circuit cannot be represented as checked and functional
+  ---
+  duration_ms: 0.113498
+  type: 'test'
+  ...
+# Subtest: GLB import requires explicit scale and consent
+ok 72 - GLB import requires explicit scale and consent
+  ---
+  duration_ms: 0.25023
+  type: 'test'
+  ...
+# Subtest: GLB size and extension checked locally
+ok 73 - GLB size and extension checked locally
+  ---
+  duration_ms: 0.31796
+  type: 'test'
+  ...
+# Subtest: opening guide requires mesh and explicit surface
+ok 74 - opening guide requires mesh and explicit surface
+  ---
+  duration_ms: 3.161488
+  type: 'test'
+  ...
+# Subtest: opening picker preserves shape and dimensions and scales position only
+ok 75 - opening picker preserves shape and dimensions and scales position only
+  ---
+  duration_ms: 0.849407
+  type: 'test'
+  ...
+# Subtest: ports attach earlier mesh output immutably
+ok 76 - ports attach earlier mesh output immutably
+  ---
+  duration_ms: 0.731132
+  type: 'test'
+  ...
+# Subtest: ports attach project and order independently
+ok 77 - ports attach project and order independently
+  ---
+  duration_ms: 0.241147
+  type: 'test'
+  ...
+# Subtest: invalid incompatible future same and duplicate ports blocked
+ok 78 - invalid incompatible future same and duplicate ports blocked
+  ---
+  duration_ms: 0.440031
+  type: 'test'
+  ...
+# Subtest: outputs reflect action types
+ok 79 - outputs reflect action types
+  ---
+  duration_ms: 0.275738
+  type: 'test'
+  ...
+# Subtest: rewiring retains binding for stale geometry rejection
+ok 80 - rewiring retains binding for stale geometry rejection
+  ---
+  duration_ms: 0.565747
+  type: 'test'
+  ...
+# Subtest: valid graph and typed edge separation
+ok 81 - valid graph and typed edge separation
+  ---
+  duration_ms: 1.610072
+  type: 'test'
+  ...
+# Subtest: invalid JSON remains unmodified
+ok 82 - invalid JSON remains unmodified
+  ---
+  duration_ms: 0.271372
+  type: 'test'
+  ...
+# Subtest: invalid action and reserved ID
+ok 83 - invalid action and reserved ID
+  ---
+  duration_ms: 1.005518
+  type: 'test'
+  ...
+# Subtest: reject future/self project and mesh references
+ok 84 - reject future/self project and mesh references
+  ---
+  duration_ms: 0.739134
+  type: 'test'
+  ...
+# Subtest: input choices only earlier compatible outputs
+ok 85 - input choices only earlier compatible outputs
+  ---
+  duration_ms: 0.339262
+  type: 'test'
+  ...
+# Subtest: report and zip cannot become mesh/project input
+ok 86 - report and zip cannot become mesh/project input
+  ---
+  duration_ms: 0.20946
+  type: 'test'
+  ...
+# Subtest: rename preserves references and original
+ok 87 - rename preserves references and original
+  ---
+  duration_ms: 0.245293
+  type: 'test'
+  ...
+# Subtest: rename updates project and after
+ok 88 - rename updates project and after
+  ---
+  duration_ms: 0.192915
+  type: 'test'
+  ...
+# Subtest: delete referenced node fails; leaf deletion works
+ok 89 - delete referenced node fails; leaf deletion works
+  ---
+  duration_ms: 0.506049
+  type: 'test'
+  ...
+# Subtest: reorder protects topological order
+ok 90 - reorder protects topological order
+  ---
+  duration_ms: 0.457928
+  type: 'test'
+  ...
+# Subtest: transitive descendants and independent branches
+ok 91 - transitive descendants and independent branches
+  ---
+  duration_ms: 0.673177
+  type: 'test'
+  ...
+# Subtest: all action skeletons have correct input type
+ok 92 - all action skeletons have correct input type
+  ---
+  duration_ms: 1.938248
+  type: 'test'
+  ...
+# Subtest: cap at eight nodes and unique IDs
+ok 93 - cap at eight nodes and unique IDs
+  ---
+  duration_ms: 0.377038
+  type: 'test'
+  ...
+# Subtest: reject duplicate order edges and malformed title
+ok 94 - reject duplicate order edges and malformed title
+  ---
+  duration_ms: 0.171954
+  type: 'test'
+  ...
+# Subtest: questions remain a draft, not an executable plan
+ok 95 - questions remain a draft, not an executable plan
+  ---
+  duration_ms: 0.125004
+  type: 'test'
+  ...
+# Subtest: round trip preserves unedited action options
+ok 96 - round trip preserves unedited action options
+  ---
+  duration_ms: 0.173166
+  type: 'test'
+  ...
+# Subtest: all three guided samples have valid graph and fresh independent data
+ok 97 - all three guided samples have valid graph and fresh independent data
+  ---
+  duration_ms: 2.549542
+  type: 'test'
+  ...
+# Subtest: shell sample links analysis and print to the derived shell
+ok 98 - shell sample links analysis and print to the derived shell
+  ---
+  duration_ms: 0.370538
+  type: 'test'
+  ...
+# Subtest: guided empty state does not calculate
+ok 99 - guided empty state does not calculate
+  ---
+  duration_ms: 0.269068
+  type: 'test'
+  ...
+# Subtest: invalid plan stays blocked
+ok 100 - invalid plan stays blocked
+  ---
+  duration_ms: 0.113348
+  type: 'test'
+  ...
+# Subtest: questions remain unresolved and not executable
+ok 101 - questions remain unresolved and not executable
+  ---
+  duration_ms: 0.193897
+  type: 'test'
+  ...
+# Subtest: root asset requirement is explicit
+ok 102 - root asset requirement is explicit
+  ---
+  duration_ms: 0.180667
+  type: 'test'
+  ...
+# Subtest: tube sample can start without mesh, requires instruction
+ok 103 - tube sample can start without mesh, requires instruction
+  ---
+  duration_ms: 0.127419
+  type: 'test'
+  ...
+# Subtest: review stage reflects blocker and completion
+ok 104 - review stage reflects blocker and completion
+  ---
+  duration_ms: 0.259785
+  type: 'test'
+  ...
+# Subtest: historical preview uses approved prefix without mutating original
+ok 105 - historical preview uses approved prefix without mutating original
+  ---
+  duration_ms: 0.414263
+  type: 'test'
+  ...
+# Subtest: current preview and unavailable outputs
+ok 106 - current preview and unavailable outputs
+  ---
+  duration_ms: 0.445159
+  type: 'test'
+  ...
+# Subtest: historical report and zip cannot be shown as GLB
+ok 107 - historical report and zip cannot be shown as GLB
+  ---
+  duration_ms: 0.229659
+  type: 'test'
+  ...
+# Subtest: layout positions distinct and bounded
+ok 108 - layout positions distinct and bounded
+  ---
+  duration_ms: 0.201979
+  type: 'test'
+  ...
+# Subtest: drag respects zoom and bounds
+ok 109 - drag respects zoom and bounds
+  ---
+  duration_ms: 0.201118
+  type: 'test'
+  ...
+# Subtest: zoom clamped and path updates independently of recipe
+ok 110 - zoom clamped and path updates independently of recipe
+  ---
+  duration_ms: 0.144905
+  type: 'test'
+  ...
+# Subtest: friendly labels clarify shell resolution, no change to stored parameter names
+ok 111 - friendly labels clarify shell resolution, no change to stored parameter names
+  ---
+  duration_ms: 0.162521
+  type: 'test'
+  ...
+# Subtest: all action contracts map to server schema
+ok 112 - all action contracts map to server schema
+  ---
+  duration_ms: 1.055091
+  type: 'test'
+  ...
+# Subtest: defaults visible without mutating sparse recipe
+ok 113 - defaults visible without mutating sparse recipe
+  ---
+  duration_ms: 1.029493
+  type: 'test'
+  ...
+# Subtest: explicit seed and immutable edit
+ok 114 - explicit seed and immutable edit
+  ---
+  duration_ms: 0.518137
+  type: 'test'
+  ...
+# Subtest: number parsing does not turn empty input into zero
+ok 115 - number parsing does not turn empty input into zero
+  ---
+  duration_ms: 0.239064
+  type: 'test'
+  ...
+# Subtest: exclusive and inclusive numerical bounds
+ok 116 - exclusive and inclusive numerical bounds
+  ---
+  duration_ms: 0.29751
+  type: 'test'
+  ...
+# Subtest: integer fields reject fractional and nonnumeric values
+ok 117 - integer fields reject fractional and nonnumeric values
+  ---
+  duration_ms: 0.126878
+  type: 'test'
+  ...
+# Subtest: enum and boolean checked
+ok 118 - enum and boolean checked
+  ---
+  duration_ms: 0.183862
+  type: 'test'
+  ...
+# Subtest: nullable number explicit selection remains editable before entry
+ok 119 - nullable number explicit selection remains editable before entry
+  ---
+  duration_ms: 0.37889
+  type: 'test'
+  ...
+# Subtest: optional nested auto drain defaults not materialized implicitly
+ok 120 - optional nested auto drain defaults not materialized implicitly
+  ---
+  duration_ms: 0.470146
+  type: 'test'
+  ...
+# Subtest: required tube point array is not invented
+ok 121 - required tube point array is not invented
+  ---
+  duration_ms: 0.532628
+  type: 'test'
+  ...
+# Subtest: tuple lengths and valid coordinates
+ok 122 - tuple lengths and valid coordinates
+  ---
+  duration_ms: 0.29056
+  type: 'test'
+  ...
+# Subtest: nested required keepout data missing
+ok 123 - nested required keepout data missing
+  ---
+  duration_ms: 0.193075
+  type: 'test'
+  ...
+# Subtest: array append and removal do not mutate siblings
+ok 124 - array append and removal do not mutate siblings
+  ---
+  duration_ms: 0.123823
+  type: 'test'
+  ...
+# Subtest: reject unsafe prototype and sparse array paths
+ok 125 - reject unsafe prototype and sparse array paths
+  ---
+  duration_ms: 0.14182
+  type: 'test'
+  ...
+# Subtest: unknown fields preserved and signaled
+ok 126 - unknown fields preserved and signaled
+  ---
+  duration_ms: 0.241698
+  type: 'test'
+  ...
+# Subtest: discriminated CAD operation variant carries const kind only
+ok 127 - discriminated CAD operation variant carries const kind only
+  ---
+  duration_ms: 0.383998
+  type: 'test'
+  ...
+# Subtest: enclosure fields at action root are visible
+ok 128 - enclosure fields at action root are visible
+  ---
+  duration_ms: 0.14194
+  type: 'test'
+  ...
+# Subtest: row budget and collapsed groups preserve action
+ok 129 - row budget and collapsed groups preserve action
+  ---
+  duration_ms: 0.102142
+  type: 'test'
+  ...
+# Subtest: invalid action never silently changes family
+ok 130 - invalid action never silently changes family
+  ---
+  duration_ms: 0.092267
+  type: 'test'
+  ...
+# Subtest: apply into graph retains dependency references
+ok 131 - apply into graph retains dependency references
+  ---
+  duration_ms: 0.514241
+  type: 'test'
+  ...
+# Subtest: grid surface pick converts only point to millimetres and preserves parameters
+ok 132 - grid surface pick converts only point to millimetres and preserves parameters
+  ---
+  duration_ms: 0.276759
+  type: 'test'
+  ...
+# Subtest: grid pick rejects invalid frames and scales
+ok 133 - grid pick rejects invalid frames and scales
+  ---
+  duration_ms: 0.266565
+  type: 'test'
+  ...
+1..133
+# tests 133
+# suites 0
+# pass 133
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 403.877181

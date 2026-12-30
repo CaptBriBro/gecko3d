@@ -1,0 +1,1 @@
+tsc -p config mirato: exit 0

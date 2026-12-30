@@ -1,0 +1,375 @@
+{
+  "edits": [
+    [
+      "inner_diameter_mm",
+      "6"
+    ],
+    [
+      "wall_mm",
+      "2.5"
+    ],
+    [
+      "bend_radius_mm",
+      "12"
+    ]
+  ],
+  "fields": [
+    {
+      "path": [
+        "options"
+      ],
+      "key": "options",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "bend_radius_mm": {
+            "default": 10,
+            "exclusiveMinimum": 0,
+            "maximum": 500,
+            "title": "Bend Radius Mm",
+            "type": "number"
+          },
+          "inner_diameter_mm": {
+            "default": 4,
+            "maximum": 80,
+            "minimum": 0.5,
+            "title": "Inner Diameter Mm",
+            "type": "number"
+          },
+          "points_mm": {
+            "items": {
+              "maxItems": 3,
+              "minItems": 3,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            "maxItems": 24,
+            "minItems": 2,
+            "title": "Points Mm",
+            "type": "array"
+          },
+          "separation_mm": {
+            "default": 2,
+            "maximum": 100,
+            "minimum": 0.5,
+            "title": "Separation Mm",
+            "type": "number"
+          },
+          "wall_mm": {
+            "default": 2,
+            "maximum": 30,
+            "minimum": 0.5,
+            "title": "Wall Mm",
+            "type": "number"
+          }
+        },
+        "required": [
+          "points_mm"
+        ],
+        "title": "BendRecipe",
+        "type": "object"
+      },
+      "value": {
+        "points_mm": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            30,
+            0,
+            0
+          ],
+          [
+            30,
+            30,
+            0
+          ]
+        ],
+        "inner_diameter_mm": 6,
+        "wall_mm": 2.5,
+        "bend_radius_mm": 12,
+        "separation_mm": 2
+      },
+      "required": true,
+      "depth": 0,
+      "kind": "group",
+      "optional": false,
+      "canRemove": false,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "bend_radius_mm"
+      ],
+      "key": "bend_radius_mm",
+      "schema": {
+        "default": 10,
+        "exclusiveMinimum": 0,
+        "maximum": 500,
+        "title": "Bend Radius Mm",
+        "type": "number"
+      },
+      "value": 12,
+      "required": false,
+      "depth": 1,
+      "kind": "number",
+      "optional": true,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "inner_diameter_mm"
+      ],
+      "key": "inner_diameter_mm",
+      "schema": {
+        "default": 4,
+        "maximum": 80,
+        "minimum": 0.5,
+        "title": "Inner Diameter Mm",
+        "type": "number"
+      },
+      "value": 6,
+      "required": false,
+      "depth": 1,
+      "kind": "number",
+      "optional": true,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "points_mm"
+      ],
+      "key": "points_mm",
+      "schema": {
+        "items": {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        },
+        "maxItems": 24,
+        "minItems": 2,
+        "title": "Points Mm",
+        "type": "array"
+      },
+      "value": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0
+        ],
+        [
+          30,
+          30,
+          0
+        ]
+      ],
+      "required": true,
+      "depth": 1,
+      "kind": "group",
+      "optional": false,
+      "canRemove": false,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "points_mm",
+        0
+      ],
+      "key": "[1]",
+      "schema": {
+        "maxItems": 3,
+        "minItems": 3,
+        "prefixItems": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "type": "array"
+      },
+      "value": [
+        0,
+        0,
+        0
+      ],
+      "required": true,
+      "depth": 2,
+      "kind": "group",
+      "optional": false,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "points_mm",
+        1
+      ],
+      "key": "[2]",
+      "schema": {
+        "maxItems": 3,
+        "minItems": 3,
+        "prefixItems": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "type": "array"
+      },
+      "value": [
+        30,
+        0,
+        0
+      ],
+      "required": true,
+      "depth": 2,
+      "kind": "group",
+      "optional": false,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "points_mm",
+        2
+      ],
+      "key": "[3]",
+      "schema": {
+        "maxItems": 3,
+        "minItems": 3,
+        "prefixItems": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "type": "array"
+      },
+      "value": [
+        30,
+        30,
+        0
+      ],
+      "required": true,
+      "depth": 2,
+      "kind": "group",
+      "optional": false,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "separation_mm"
+      ],
+      "key": "separation_mm",
+      "schema": {
+        "default": 2,
+        "maximum": 100,
+        "minimum": 0.5,
+        "title": "Separation Mm",
+        "type": "number"
+      },
+      "value": 2,
+      "required": false,
+      "depth": 1,
+      "kind": "number",
+      "optional": true,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    },
+    {
+      "path": [
+        "options",
+        "wall_mm"
+      ],
+      "key": "wall_mm",
+      "schema": {
+        "default": 2,
+        "maximum": 30,
+        "minimum": 0.5,
+        "title": "Wall Mm",
+        "type": "number"
+      },
+      "value": 2.5,
+      "required": false,
+      "depth": 1,
+      "kind": "number",
+      "optional": true,
+      "canRemove": true,
+      "variants": [],
+      "selected": -1,
+      "unknown": false
+    }
+  ],
+  "advisory_errors": [],
+  "approved": [],
+  "note": "Generated by actual inspector functions; no provider call."
+}

@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": "..",
+    "paths": {
+      "$lib/*": [
+        "src/lib/*"
+      ]
+    }
+  },
+  "files": [
+    "../src/lib/models/assemblyClasses.ts",
+    "../src/lib/services/api.ts",
+    "../src/lib/models/mechanical.ts",
+    "../src/lib/sketch/nestSpline.ts"
+  ]
+}

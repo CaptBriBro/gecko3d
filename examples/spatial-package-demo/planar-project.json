@@ -1,0 +1,675 @@
+{
+  "id": "799e442e-654d-4cb8-9fee-70fd8a11538a",
+  "name": "Studio spaziale dimostrativo",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": true,
+  "package_poses": {},
+  "components": [
+    {
+      "id": "controller",
+      "name": "Controller dimostrativo",
+      "width": 18.0,
+      "length": 18.0,
+      "height": 5.0,
+      "pcb_thickness": 1.6,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "header",
+      "name": "Modulo I/O",
+      "width": 8.0,
+      "length": 12.0,
+      "height": 4.0,
+      "pcb_thickness": 1.6,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "sensor",
+      "name": "Scheda sensore",
+      "width": 26.0,
+      "length": 34.0,
+      "height": 5.0,
+      "pcb_thickness": 1.6,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [
+        {
+          "name": "Connettore",
+          "side": "front",
+          "offset": 0.0,
+          "width": 6.0,
+          "height": 3.0,
+          "bottom": 1.0,
+          "confirmed": false,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "battery",
+      "name": "Ingombro batteria",
+      "width": 26.0,
+      "length": 22.0,
+      "height": 7.0,
+      "pcb_thickness": 1.6,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "SIG",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "ctrl",
+      "component_id": "controller",
+      "label": "Controller",
+      "x": -23.0,
+      "y": -15.0,
+      "rotation": 0,
+      "carrier": "Main",
+      "carrier_method": "pcb",
+      "cable_pins": [
+        "1"
+      ],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "io",
+      "component_id": "header",
+      "label": "I/O",
+      "x": -7.0,
+      "y": -15.0,
+      "rotation": 0,
+      "carrier": "Main",
+      "carrier_method": "pcb",
+      "cable_pins": [
+        "1"
+      ],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "sensor",
+      "component_id": "sensor",
+      "label": "Sensore",
+      "x": 25.0,
+      "y": -12.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "battery",
+      "component_id": "battery",
+      "label": "Batteria",
+      "x": 25.0,
+      "y": 19.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [
+    {
+      "id": "internal",
+      "name": "Bus locale",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "ctrl",
+          "pin": "1"
+        },
+        {
+          "instance_id": "io",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "external",
+      "name": "Collegamento da definire",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "sensor",
+          "pin": "1"
+        },
+        {
+          "instance_id": "battery",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "frame",
+      "name": "Piastra telaio",
+      "type": "box",
+      "params": {
+        "width": 100,
+        "depth": 75,
+        "height": 1.6
+      },
+      "position": [
+        0,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8396a9",
+      "visible": true,
+      "cuts": []
+    },
+    {
+      "id": "3e3c0aac-c978-544b-8e5d-730e76a6fc03",
+      "name": "Flangia stepper",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -24,
+        22,
+        17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#5cae9a",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "length": 24.0
+        },
+        "height": 3.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "8eb0ca12-25eb-5bb6-8855-86c9505ce1a7",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 0.0,
+            "y": 0.0,
+            "diameter": 10.0,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "3f01ac8c-6d89-502f-9ef2-75be85892a97",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -9.0,
+            "y": -9.0,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "047145ef-88b0-52e1-9dc9-b223c458e052",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": -9.0,
+            "y": 9.0,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "e9afa254-69a5-5912-9466-bacd6cfd4ad7",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 9.0,
+            "y": -9.0,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          },
+          {
+            "id": "05b97d34-bec9-545e-87f0-9b01b683bd8e",
+            "enabled": true,
+            "label": null,
+            "kind": "hole",
+            "x": 9.0,
+            "y": 9.0,
+            "diameter": 3.4,
+            "through": true,
+            "depth": 2.0
+          }
+        ]
+      },
+      "mechanical_role": "mount",
+      "assembly_pose": {
+        "position": [
+          -24,
+          22,
+          17
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "7cebc212-2962-5082-85d0-2089b91633af",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "motor_kit",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 3.0,
+        "bore": 4.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "triangle",
+        "clamp_gap": 1.2,
+        "clamp_screw": 3.2,
+        "bearing_outer": 22.0,
+        "bearing_inner": 8.0,
+        "bearing_height": 7.0,
+        "bearing_backing": 3.0,
+        "bearing_retainer": 0.0,
+        "belt_teeth": 52,
+        "bearing_clearance": 0.15,
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 24.0,
+        "length": 24.0,
+        "hole_spacing_x": 18.0,
+        "hole_spacing_y": 18.0,
+        "hole_diameter": 3.4,
+        "center_opening": 10.0,
+        "motor_depth": 15.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "9788aedb-ec8f-5614-bdec-bb0c144dddc7",
+      "name": "Ingombro motore (riferimento)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -24,
+        22,
+        2.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729fc4",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 24.0,
+          "length": 24.0
+        },
+        "height": 15.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "manufacturing_reference": true,
+      "mechanical_role": "motor_reference",
+      "assembly_pose": {
+        "position": [
+          -24,
+          22,
+          2.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "7cebc212-2962-5082-85d0-2089b91633af",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "motor_kit",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 3.0,
+        "bore": 4.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "triangle",
+        "clamp_gap": 1.2,
+        "clamp_screw": 3.2,
+        "bearing_outer": 22.0,
+        "bearing_inner": 8.0,
+        "bearing_height": 7.0,
+        "bearing_backing": 3.0,
+        "bearing_retainer": 0.0,
+        "belt_teeth": 52,
+        "bearing_clearance": 0.15,
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 24.0,
+        "length": 24.0,
+        "hole_spacing_x": 18.0,
+        "hole_spacing_y": 18.0,
+        "hole_diameter": 3.4,
+        "center_opening": 10.0,
+        "motor_depth": 15.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "2e7fb53b-96f4-5438-924e-2a4b5537231b",
+      "name": "Albero motore (riferimento)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -24,
+        22,
+        17
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#c6a06b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 2.0
+        },
+        "height": 13.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "manufacturing_reference": true,
+      "mechanical_role": "shaft_reference",
+      "assembly_pose": {
+        "position": [
+          -24,
+          22,
+          17
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "7cebc212-2962-5082-85d0-2089b91633af",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "motor_kit",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 3.0,
+        "bore": 4.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "triangle",
+        "clamp_gap": 1.2,
+        "clamp_screw": 3.2,
+        "bearing_outer": 22.0,
+        "bearing_inner": 8.0,
+        "bearing_height": 7.0,
+        "bearing_backing": 3.0,
+        "bearing_retainer": 0.0,
+        "belt_teeth": 52,
+        "bearing_clearance": 0.15,
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 30.0,
+        "travel": 10.0,
+        "motor_type": "stepper",
+        "width": 24.0,
+        "length": 24.0,
+        "hole_spacing_x": 18.0,
+        "hole_spacing_y": 18.0,
+        "hole_diameter": 3.4,
+        "center_opening": 10.0,
+        "motor_depth": 15.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

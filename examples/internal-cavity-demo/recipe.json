@@ -1,0 +1,63 @@
+{
+  "wall_mm": 2.0,
+  "partition_mm": 2.0,
+  "cavities": [
+    {
+      "id": "pcb",
+      "name": "PCB nominale",
+      "kind": "box",
+      "center_mm": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "size_mm": [
+        12.0,
+        15.0,
+        5.0
+      ],
+      "clearance_mm": 0.5,
+      "angle_deg": 0.0,
+      "support_height_mm": 3.0,
+      "posts": [
+        {
+          "xy_mm": [
+            -3.0,
+            -5.0
+          ],
+          "diameter_mm": 3.0,
+          "pilot_mm": 1.2,
+          "pilot_depth_mm": 2.0
+        },
+        {
+          "xy_mm": [
+            3.0,
+            5.0
+          ],
+          "diameter_mm": 3.0,
+          "pilot_mm": 0.0,
+          "pilot_depth_mm": 0.0
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "name": "Sensore cilindrico nominale",
+      "kind": "cylinder",
+      "center_mm": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "size_mm": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "clearance_mm": 0.5,
+      "angle_deg": 0.0,
+      "support_height_mm": 0.0,
+      "posts": []
+    }
+  ]
+}

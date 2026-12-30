@@ -1,0 +1,68 @@
+{
+  "pair": {
+    "parts": {
+      "pair-01-body": {
+        "volume_mm3": 127452.42618652919,
+        "step_volume_mm3": 127452.4261865165
+      },
+      "pair-02-lid": {
+        "volume_mm3": 23291.91326446291,
+        "step_volume_mm3": 23291.91326446311
+      },
+      "pair-03-panel": {
+        "volume_mm3": 18592.1239199482,
+        "step_volume_mm3": 18592.12391994826
+      },
+      "pair-04-body": {
+        "volume_mm3": 65652.15722349187,
+        "step_volume_mm3": 65652.1572234919
+      },
+      "pair-05-lid": {
+        "volume_mm3": 23903.490273681717,
+        "step_volume_mm3": 23903.490273681724
+      },
+      "pair-06-adapter": {
+        "volume_mm3": 2914.6125843679306,
+        "step_volume_mm3": 2914.6125843679924
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "tower": {
+    "parts": {
+      "tower-01-body": {
+        "volume_mm3": 67201.38028691622,
+        "step_volume_mm3": 67201.38028691706
+      },
+      "tower-02-lid": {
+        "volume_mm3": 27470.10234565512,
+        "step_volume_mm3": 27470.10234565517
+      },
+      "tower-03-base": {
+        "volume_mm3": 50657.59249051287,
+        "step_volume_mm3": 50657.592490513365
+      },
+      "tower-04-tube": {
+        "volume_mm3": 58810.614475201,
+        "step_volume_mm3": 58810.614475202165
+      },
+      "tower-05-core": {
+        "volume_mm3": 105187.78697519768,
+        "step_volume_mm3": 105187.78697520087
+      },
+      "tower-06-lid": {
+        "volume_mm3": 36754.08150296953,
+        "step_volume_mm3": 36754.08150297029
+      },
+      "tower-07-plug": {
+        "volume_mm3": 1122.5303250358031,
+        "step_volume_mm3": 1122.5303250358022
+      },
+      "tower-08-adapter": {
+        "volume_mm3": 1354.026433697201,
+        "step_volume_mm3": 1354.0264336972298
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

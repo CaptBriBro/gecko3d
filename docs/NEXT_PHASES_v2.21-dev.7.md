@@ -1,0 +1,33 @@
+# Roadmap — v2.21-dev.7
+
+| Versione | Obiettivo |
+|---|---|
+| v2.20-dev.4.2 | RLC, deck semiconduttori, ngspice adapter, fondazione MCP; residui SPICE live e non lineare |
+| v2.21-dev.1 | CLI MCP, OAuth, grant, archivio GLB e job; consegnata con residui live/GUI |
+| v2.21-dev.2 | Segmentazione geometrica locale/remota, texture e parti GLB — consegnata con residui |
+| v2.21-dev.2.1 | Taglio planare, cap/repair planari, topologia per spigoli, UV e sorgente preservati — consegnata; misure/spessori, riparazione volumetrica e autointersezioni residui |
+| v2.21-dev.3 | Skeleton & Rigging: cinematica rigida locale, proposta MST, overlay, ricetta e pose GLB consegnati; skinning locale e Tripo live residui |
+| v2.21-dev.4 | Cerniera e guida CAD, studio e overlay a pivot, STEP/STL; consegnata con residui: ancoraggi reali, altri giunti e collisioni mesh/CAD |
+| v2.21-dev.5 | Guscio organico e rinforzi locali, taglio accesso, griglia CAD piana parametrica — consegnati con residui |
+| v2.21-dev.5.1 | Surface Grid avanzato: sei pattern CAD, densità a due zone, keepout; perforazione organica proiettata voxel, API e GUI sorgenti. Non conformale geodetica, non UV sul derivato |
+| v2.21-dev.6 | Internal Cavity Designer: vani chiusi, ingombri nominali, distanziali, pilot, API e GUI sorgenti consegnati; accessi, montabilità, import ECAD e supporti in vuoti esistenti residui |
+| v2.21-dev.7 | Fluidic: tubi e distributori CAD a rete, porte aperte, canali organici sigillati e margini conservativi — consegnato primo incremento |
+| v2.21-dev.7.1 | Aperture organiche, raccordi, curve tangenti e raggio minimo, serbatoi, diametri variabili e ulteriori verifiche |
+| v2.21-dev.8 | Organic Enclosure: integrazione mesh/CAD/ECAD, giunti, ancoraggio reale dei kit, giunti aggiuntivi, assemblaggio e varianti |
+| v2.21-dev.9 | Print & Manufacturing Studio, prove materiali e fisiche |
+| v2.22 | Unified AI Designer, provider agnostici |
+| v2.23 | Interfaccia completa, browser e UI provider |
+| v2.24 | Stabilizzazione, sicurezza, backup, SQLModel, migrazioni e regressione integrale |
+| v3.0 | Beta solo a gate superati |
+
+Criteri in ORGANIC_FUNCTIONAL_CAD_REQUIREMENTS.md. Conservare tutti i residui storici. Validare OAuth e SDK reali, upload/download effettivi con account autorizzato, nessun job a pagamento senza consenso; UI sessione e revoca, quote e backup asset. REST developer alternativa non ancora implementata. Nessuna falsa equivalenza fra rig e giunti meccanici o geometria e tenuta idraulica.
+
+Requisito aggiunto: scelta locale/Tripo MCP e texture visibile su originali e derivati. Valutare CGAL SDF e segmentazione semantica locale, decoder compressioni; nessun costo remoto senza consenso.
+
+Requisito aggiunto: cornice, spessore nervature, passo/densità, pattern, spessore parete, orientamento, volume risparmiato. Reticoli interni e pelle impermeabile separati dalle griglie passanti.
+
+Residui specifici: mappatura conformale vera e misura geodetica delle nervature, trasferimento UV su derivati volumetrici, reticoli gyroid/TPMS con pelle continua, gradiente densità continuo e analisi strutturale; mantenerli in backlog della dev.8/dev.9 senza bloccare camere e fluidica.
+
+Dev.7: iniziare da canali parametrici in materiale pieno, tubi separati e raccordi; controllo separazione fra rete acqua e vano elettronico, porte esplicite; tenuta e pressione richiedono collaudo fisico.
+
+Residui fluidici: nessuna portata o tenuta certificata; rete ad albero a diametro uniforme, giunzioni locali, canali organici sigillati. Prima di dichiarare assemblaggio idraulico funzionale occorrono porte, guarnizioni, verifiche di montaggio e collaudo fisico.

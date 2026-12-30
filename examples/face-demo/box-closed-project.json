@@ -1,0 +1,193 @@
+{
+  "id": "546b64fd-4580-4ec5-9853-e0cab166e3a3",
+  "name": "Scatola con sportello laterale",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "fe1f9e9d-e252-4e58-a1e5-f6f354f99cb6",
+      "name": "Scatola esistente",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 55.0,
+          "length": 100.0
+        },
+        "height": 80.0,
+        "features": [
+          {
+            "id": "c6520b35-0480-4de7-819c-18df7aa0302b",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.0,
+            "width": 47.0,
+            "length": 92.0,
+            "height": 78.0
+          },
+          {
+            "opening_width": 36.0,
+            "opening_length": 24.0,
+            "overlap": 6.0,
+            "frame_thickness": 4.0,
+            "panel_thickness": 3.0,
+            "rail_wall": 2.4,
+            "clearance": 0.25,
+            "stop": "screw",
+            "magnet": "round",
+            "magnet_diameter": 4.0,
+            "magnet_thickness": 1.5,
+            "glue_clearance": 0.15,
+            "layout": "assembly",
+            "id": "555a7f33-83c1-5188-b03d-4c16495c9f57",
+            "enabled": true,
+            "label": "Sportello su faccia",
+            "kind": "face_hatch",
+            "reference": {
+              "fractions": [
+                1.0,
+                0.5,
+                0.5
+              ],
+              "normal": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "69f2d001-dd7e-5ffa-947c-070a5b7f20f1",
+      "name": "Sportellino collegato",
+      "type": "face_part",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "face_part_recipe": {
+        "host_id": "fe1f9e9d-e252-4e58-a1e5-f6f354f99cb6",
+        "feature_id": "555a7f33-83c1-5188-b03d-4c16495c9f57",
+        "role": "panel"
+      }
+    },
+    {
+      "id": "2b931c97-a0c1-55d0-bece-fa07beb5d7ad",
+      "name": "Fermo collegato",
+      "type": "face_part",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "face_part_recipe": {
+        "host_id": "fe1f9e9d-e252-4e58-a1e5-f6f354f99cb6",
+        "feature_id": "555a7f33-83c1-5188-b03d-4c16495c9f57",
+        "role": "stop"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

@@ -1,0 +1,99 @@
+{
+  "source_sha256": "9465253781bf678cbd3299aaf5f5134b21e8f8476f6e4e9f8382914114a0cf53",
+  "options": {
+    "center_mm": [
+      20.0,
+      20.0,
+      40.0
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "x_dir": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "width_mm": 30.0,
+    "height_mm": 30.0,
+    "front_mm": 3.0,
+    "depth_mm": 14.0,
+    "voxel_mm": 0.6,
+    "pitch_mm": 8.0,
+    "pitch_right_mm": null,
+    "web_mm": 2.0,
+    "border_mm": 2.0,
+    "angle_deg": 0.0,
+    "pattern": "square",
+    "seed": 0,
+    "keepouts": []
+  },
+  "mm_per_unit": 20,
+  "holes": 9,
+  "skipped": 0,
+  "centers_mm": [
+    [
+      -8.0,
+      -8.0
+    ],
+    [
+      -0.0,
+      -8.0
+    ],
+    [
+      8.0,
+      -8.0
+    ],
+    [
+      -8.0,
+      -0.0
+    ],
+    [
+      -0.0,
+      -0.0
+    ],
+    [
+      8.0,
+      -0.0
+    ],
+    [
+      -8.0,
+      8.0
+    ],
+    [
+      -0.0,
+      8.0
+    ],
+    [
+      8.0,
+      8.0
+    ]
+  ],
+  "grid": [
+    75,
+    75,
+    74
+  ],
+  "source_volume_mm3": 40127.54044646307,
+  "voxelization_error_fraction": 7.265671747655408e-06,
+  "voxel_before_mm3": 40127.831999999995,
+  "removed_voxel_mm3": 1749.5999999999997,
+  "removed_fraction": 0.04360066100755206,
+  "output_volume_mm3": 38362.07882643395,
+  "reconstruction_delta_mm3": -16.153173566046462,
+  "topology": {
+    "faces": 83880,
+    "vertices": 41926,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "closed_edge_manifold": true,
+    "signed_volume_local3": 4.795259853304235
+  },
+  "texture_preserved": false,
+  "note": "Griglia proiettata su prima parete del guscio; ricostruzione voxel approssimata, materiale neutro, originale texturizzato conservato. Non è una mappa conforme geodetica né una verifica strutturale o di tenuta."
+}

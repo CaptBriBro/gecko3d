@@ -1,0 +1,7 @@
+# Verifiche v2.21-dev.8.4
+
+- Suite mirata cumulativa: **493/493** in 141,11 s. 15 nuovi test e 478 regressioni. Comando `PYTHONPATH=/tmp/f83shim bash docs/VERIFICATION_v2.21-dev.8.4-suite.sh`. SQLModel assente: shim di test esterno `from pydantic import BaseModel; SQLModel=BaseModel`, non incluso. Non è regressione integrale né collaudo DB reale.
+- Suite dedicata: 15/15 in 10,26 s. Gola, volume e compressione, UV/BIN/primitive, parametri incompatibili, margini, isolamento idraulico e winding, approvazione e ZIP; inserto con fondo planare e percorso verticale, rifiuto del fondo errato, inviluppo non valido, accesso chiuso e token obsoleto; API e archivi immutati.
+- Demo: 6 STEP validi, 8 STL chiusi/orientati/volume positivo e 6 GLB reimportati (inclusi overlay e sezione reale). 20 file, esclusi i due sorgenti. Gola CAD 2880 mm³, volume mesh rimosso 2879,9974 mm³; squeeze 20%, fill 78,125%; canale sigillato 211,931 mm³ sottratti; inserto 1800 mm³. Cartuccia con 11 riferimenti CAD/ECAD. Rendering CPU delle geometrie effettive, non screenshot del browser.
+- Controllo TypeScript mirato client API/modelli: exit 0. `npm run build`: exit 127, Vite non installato. Componenti Svelte non collaudati nel browser.
+- Non verificati: tenuta, comportamento elastomero, pressione, portata, serraggio, isolamento elettrico effettivo, carico, ritenzione inserto, montaggio fisico, ngspice e Tripo MCP live. Nessun credito remoto. Non combinati automaticamente con cerniera, magneti e clip. Nessun accesso idraulico esterno; inserto removibile separato.

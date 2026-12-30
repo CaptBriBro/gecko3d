@@ -1,0 +1,7 @@
+# SAL — v2.21-dev.5.1
+
+- CAD piani: sei pattern, doppio passo per zone separate, zona circolare piena, orientamento, bordo e nervatura. Compatibilità con ricette precedenti; booleani esatti, verifica volume e parete opposta. Pattern condivisi in `cad/grid_patterns.py`.
+- Mesh curve: nuova griglia proiettata locale con ray raster su gusci già cavi, limitata alla prima parete e a una regione orientata, keepout e densità a due zone; ricostruzione voxel, topologia, report e ricetta SHA persistente in GLB. API preview/save e pannello GUI con selezione di punto/normale; originale texturizzato conservato, derivato neutro senza UV. Non ancora conformalità geodetica.
+- 351 test mirati (22 nuovi + 329 regressioni). 3 STEP validi e 7 STL chiusi/orientati reimportati; demo 4 GLB derivati. Pannelli 60×40×3 mm: rombi 6 fori/17.64%, triangoli 30/28.28%, Voronoi 14/21.84% materiale rimosso. Guscio organico reale: 4 fori hex e 17 triangoli, ~2.26% e 2.65% del materiale voxelizzato; Voronoi a due zone su ellissoide 6 fori/2.81%.
+- Residui: mappatura conformale vera, controllo spessori geodetici e trasferimento UV del derivato, reticoli interni e densità continua, calcolo strutturale. Prossimo incremento dev.6: camere interne, supporti, sedi per elettronica e componenti. Restano fluidica, integrazione mesh/CAD/ECAD, giunti aggiuntivi, produzione e tutti i residui precedenti.
+- Nessun credito Tripo consumato. Build Vite, WebGL/browser, SQLModel reale, MCP live, regressione integrale e prove fisiche ancora aperti.

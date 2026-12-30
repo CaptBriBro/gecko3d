@@ -1,0 +1,251 @@
+{
+  "objects": [
+    {
+      "id": "4c7f4a34-7a9c-56a7-9535-a2c09f36201d",
+      "name": "Case \u00b7 corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        26.0,
+        15.299999999999999,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#759cb7",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "body",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 57.6,
+          "length": 36.199999999999996
+        },
+        "height": 33.5,
+        "features": [
+          {
+            "id": "auto-1120920e-7c54-547c-a788-73d3a64fff7f",
+            "enabled": true,
+            "label": "Cavit\u00e0 interna",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.6,
+            "width": 54.0,
+            "length": 32.599999999999994,
+            "height": 32.0
+          },
+          {
+            "id": "auto-5a4e6a08-c187-5e7d-abcf-d5dfe1300eb3",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 16.65,
+            "y": -10.299999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 10.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-bd0877f9-4a48-5a29-908d-8c35a8d49ee5",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 25.35,
+            "y": -10.299999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 10.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-44777f72-b582-5350-bd16-64b66cce1510",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -20.92,
+            "y": 10.87,
+            "z": 1.59,
+            "width": 10.16,
+            "length": 1.3,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-9f24e611-1db4-5d2d-97d0-5649e9785db4",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -20.92,
+            "y": 14.65,
+            "z": 1.59,
+            "width": 10.16,
+            "length": 1.3,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-81ae67f7-9359-531b-a4d4-eb8e29f02b9b",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -4.350000000000001,
+            "y": -10.299999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 10.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-67c79c8c-1700-5173-b781-b01b7392f726",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 6.350000000000001,
+            "y": -10.299999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 10.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-5420dcc5-cb0a-54a0-be61-bb1718e1c73d",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 0.0799999999999983,
+            "y": 10.87,
+            "z": 1.59,
+            "width": 10.16,
+            "length": 1.3,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-88913ef4-3f7e-512c-9f90-89a8f18422e2",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 0.0799999999999983,
+            "y": 14.65,
+            "z": 1.59,
+            "width": 10.16,
+            "length": 1.3,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-7ccdc8b6-e2cd-57c5-b6c0-37d259c26bb0",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -25.35,
+            "y": -4.039999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 22.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-78a008c8-0b85-5d8c-9839-0d2468656c63",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -8.649999999999999,
+            "y": -4.039999999999999,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 22.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-35d5e702-675c-553c-b1ce-eb5f9725f470",
+            "enabled": true,
+            "label": "Modulo USB USB",
+            "kind": "box_cut",
+            "x": -17.0,
+            "y": -17.2,
+            "z": 3.0000000000000004,
+            "width": 9.8,
+            "length": 3.8,
+            "height": 4.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "c853d56d-2481-5523-9fd6-e8f4c0b94dea",
+      "name": "Case \u00b7 coperchio (orientato per stampa)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        88.6,
+        15.299999999999999,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9bb7cc",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "lid",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 57.6,
+          "length": 36.199999999999996
+        },
+        "height": 1.8,
+        "features": [
+          {
+            "id": "auto-5ab02c73-c113-50b9-8fed-973079b18006",
+            "enabled": true,
+            "label": "Labbro di centraggio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.79,
+            "width": 53.5,
+            "length": 32.099999999999994,
+            "height": 1.41
+          }
+        ]
+      }
+    }
+  ],
+  "printable_ids": [
+    "4c7f4a34-7a9c-56a7-9535-a2c09f36201d",
+    "c853d56d-2481-5523-9fd6-e8f4c0b94dea"
+  ],
+  "dimensions_mm": [
+    57.6,
+    36.2,
+    35.3
+  ],
+  "warnings": [
+    "Cablaggi inter-unit\u00e0: quote verticali conservative, verificare terminazioni, connettori reali, raggi di curvatura e accesso durante il montaggio.",
+    "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+    "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+    "Controllare antenna, cavi, tolleranze e accessibilit\u00e0 prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano."
+  ]
+}

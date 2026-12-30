@@ -1,0 +1,496 @@
+{
+  "organic-hex": {
+    "source_sha256": "2707a68953e404dd5a31b79d85d8dbfd5c29c1306a07d48a85f1fe36f5cd05ba",
+    "options": {
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width_mm": 30.0,
+      "height_mm": 40.0,
+      "front_mm": 40.0,
+      "depth_mm": 20.0,
+      "voxel_mm": 0.6,
+      "pitch_mm": 7.0,
+      "pitch_right_mm": null,
+      "web_mm": 2.0,
+      "border_mm": 2.0,
+      "angle_deg": 0.0,
+      "pattern": "hex",
+      "seed": 0,
+      "keepouts": []
+    },
+    "mm_per_unit": 20,
+    "holes": 4,
+    "skipped": 13,
+    "centers_mm": [
+      [
+        -0.0,
+        -8.204640795236539e-17
+      ],
+      [
+        -3.5,
+        6.062177826491071
+      ],
+      [
+        3.5,
+        6.062177826491071
+      ],
+      [
+        -5.469760530157692e-17,
+        12.124355652982139
+      ]
+    ],
+    "grid": [
+      78,
+      115,
+      81
+    ],
+    "source_volume_mm3": 26589.935965575023,
+    "voxelization_error_fraction": 0.000466644013022009,
+    "voxel_before_mm3": 26602.343999999997,
+    "removed_voxel_mm3": 601.992,
+    "removed_fraction": 0.022629284096168368,
+    "output_volume_mm3": 25993.529685478516,
+    "reconstruction_delta_mm3": -6.822314521479711,
+    "topology": {
+      "faces": 78352,
+      "vertices": 39156,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.249191210684815
+    },
+    "texture_preserved": false,
+    "note": "Griglia proiettata su prima parete del guscio; ricostruzione voxel approssimata, materiale neutro, originale texturizzato conservato. Non è una mappa conforme geodetica né una verifica strutturale o di tenuta.",
+    "stl_watertight": true,
+    "stl_volume_mm3": 25993.529309699312,
+    "reimport_faces": 78352
+  },
+  "organic-triangle": {
+    "source_sha256": "2707a68953e404dd5a31b79d85d8dbfd5c29c1306a07d48a85f1fe36f5cd05ba",
+    "options": {
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width_mm": 30.0,
+      "height_mm": 40.0,
+      "front_mm": 40.0,
+      "depth_mm": 20.0,
+      "voxel_mm": 0.6,
+      "pitch_mm": 7.0,
+      "pitch_right_mm": null,
+      "web_mm": 2.0,
+      "border_mm": 2.0,
+      "angle_deg": 0.0,
+      "pattern": "triangle",
+      "seed": 0,
+      "keepouts": []
+    },
+    "mm_per_unit": 20,
+    "holes": 17,
+    "skipped": 25,
+    "centers_mm": [
+      [
+        -0.0,
+        -8.082903768654761
+      ],
+      [
+        -3.5000000000000004,
+        -2.0207259421636903
+      ],
+      [
+        -0.0,
+        -4.041451884327381
+      ],
+      [
+        3.5000000000000004,
+        -2.0207259421636903
+      ],
+      [
+        -7.0,
+        4.041451884327381
+      ],
+      [
+        -3.5000000000000004,
+        2.0207259421636903
+      ],
+      [
+        -0.0,
+        4.041451884327381
+      ],
+      [
+        3.5000000000000004,
+        2.0207259421636903
+      ],
+      [
+        7.0,
+        4.041451884327381
+      ],
+      [
+        -7.0,
+        8.082903768654761
+      ],
+      [
+        -3.5000000000000004,
+        10.10362971081845
+      ],
+      [
+        -0.0,
+        8.082903768654761
+      ],
+      [
+        3.5000000000000004,
+        10.10362971081845
+      ],
+      [
+        7.0,
+        8.082903768654761
+      ],
+      [
+        -3.4999999999999996,
+        14.145081595145829
+      ],
+      [
+        -0.0,
+        16.165807537309522
+      ],
+      [
+        3.4999999999999996,
+        14.145081595145829
+      ]
+    ],
+    "grid": [
+      78,
+      115,
+      81
+    ],
+    "source_volume_mm3": 26589.935965575023,
+    "voxelization_error_fraction": 0.000466644013022009,
+    "voxel_before_mm3": 26602.343999999997,
+    "removed_voxel_mm3": 705.0239999999999,
+    "removed_fraction": 0.026502326261174578,
+    "output_volume_mm3": 25895.096695229484,
+    "reconstruction_delta_mm3": -2.2233047705121862,
+    "topology": {
+      "faces": 83198,
+      "vertices": 41527,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.2368870869036854
+    },
+    "texture_preserved": false,
+    "note": "Griglia proiettata su prima parete del guscio; ricostruzione voxel approssimata, materiale neutro, originale texturizzato conservato. Non è una mappa conforme geodetica né una verifica strutturale o di tenuta.",
+    "stl_watertight": true,
+    "stl_volume_mm3": 25895.09639788934,
+    "reimport_faces": 83198
+  },
+  "organic-variable": {
+    "source_sha256": "2707a68953e404dd5a31b79d85d8dbfd5c29c1306a07d48a85f1fe36f5cd05ba",
+    "options": {
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width_mm": 30.0,
+      "height_mm": 40.0,
+      "front_mm": 40.0,
+      "depth_mm": 20.0,
+      "voxel_mm": 0.6,
+      "pitch_mm": 8.0,
+      "pitch_right_mm": 6.0,
+      "web_mm": 2.0,
+      "border_mm": 2.0,
+      "angle_deg": 0.0,
+      "pattern": "voronoi",
+      "seed": 0,
+      "keepouts": [
+        {
+          "center_mm": [
+            0.0,
+            0.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    "mm_per_unit": 20,
+    "holes": 1,
+    "skipped": 11,
+    "centers_mm": [
+      [
+        3.957182562749126,
+        5.199803473818788
+      ]
+    ],
+    "grid": [
+      78,
+      115,
+      81
+    ],
+    "source_volume_mm3": 26589.935965575023,
+    "voxelization_error_fraction": 0.000466644013022009,
+    "voxel_before_mm3": 26602.343999999997,
+    "removed_voxel_mm3": 93.52799999999999,
+    "removed_fraction": 0.0035157804139364563,
+    "output_volume_mm3": 26504.05482691366,
+    "reconstruction_delta_mm3": -4.761173086335475,
+    "topology": {
+      "faces": 77252,
+      "vertices": 38624,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.3130068533642074
+    },
+    "texture_preserved": false,
+    "note": "Griglia proiettata su prima parete del guscio; ricostruzione voxel approssimata, materiale neutro, originale texturizzato conservato. Non è una mappa conforme geodetica né una verifica strutturale o di tenuta.",
+    "stl_watertight": true,
+    "stl_volume_mm3": 26504.054466112808,
+    "reimport_faces": 77252
+  },
+  "ellipsoid-variable": {
+    "source_sha256": "ee380108df5715eb25f4e86e529a47a77821aedfd208d4b800fbb9241331f1c5",
+    "options": {
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width_mm": 48.0,
+      "height_mm": 42.0,
+      "front_mm": 40.0,
+      "depth_mm": 20.0,
+      "voxel_mm": 0.8,
+      "pitch_mm": 10.0,
+      "pitch_right_mm": 8.0,
+      "web_mm": 2.4,
+      "border_mm": 2.4,
+      "angle_deg": 0.0,
+      "pattern": "voronoi",
+      "seed": 17,
+      "keepouts": [
+        {
+          "center_mm": [
+            10.0,
+            0.0
+          ],
+          "radius_mm": 3.0
+        }
+      ]
+    },
+    "mm_per_unit": 1,
+    "holes": 6,
+    "skipped": 4,
+    "centers_mm": [
+      [
+        -6.910191225619857,
+        -8.053712941866594
+      ],
+      [
+        -11.35797337771625,
+        0.7914090739977576
+      ],
+      [
+        -7.206269742149296,
+        8.193309728981845
+      ],
+      [
+        14.63673488717047,
+        -7.1037086496726065
+      ],
+      [
+        7.483317455196482,
+        8.012781970655048
+      ],
+      [
+        14.96090648157708,
+        6.328762975560641
+      ]
+    ],
+    "grid": [
+      87,
+      83,
+      70
+    ],
+    "source_volume_mm3": 50430.88426411183,
+    "voxelization_error_fraction": 1.1971550707272015e-05,
+    "voxel_before_mm3": 50431.48800000001,
+    "removed_voxel_mm3": 1417.2160000000003,
+    "removed_fraction": 0.028101808140184165,
+    "output_volume_mm3": 48995.349532639666,
+    "reconstruction_delta_mm3": -18.922467360345763,
+    "topology": {
+      "faces": 80976,
+      "vertices": 40468,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 48995.34953263969
+    },
+    "texture_preserved": false,
+    "note": "Griglia proiettata su prima parete del guscio; ricostruzione voxel approssimata, materiale neutro, originale texturizzato conservato. Non è una mappa conforme geodetica né una verifica strutturale o di tenuta.",
+    "stl_watertight": true,
+    "stl_volume_mm3": 48995.349532639666,
+    "reimport_faces": 80976
+  },
+  "cad-diamond": {
+    "pattern": "diamond",
+    "holes": 6,
+    "open_area_mm2": 423.3599999999999,
+    "face_area_mm2": 2400.0,
+    "open_fraction": 0.17639999999999995,
+    "removed_mm3": 1270.0799999999997,
+    "body_fraction": 0.17639999999999995,
+    "pitch_mm": 10.0,
+    "web_mm": 1.6,
+    "border_mm": 3,
+    "depth_mm": 3,
+    "cells_per_cm2": 1.0,
+    "pitch_right_mm": 0,
+    "protect_radius_mm": 4.0,
+    "seed": 0,
+    "step_valid": true,
+    "stl_watertight": true,
+    "step_volume_mm3": 5929.920000000263,
+    "stl_volume_mm3": 5929.919955106218,
+    "settings": {
+      "pattern": "diamond",
+      "pitch": 10.0,
+      "web": 1.6,
+      "border": 3,
+      "depth": 3,
+      "angle": 0,
+      "pitch_right": 0,
+      "protect_x": 0,
+      "protect_y": 0,
+      "protect_radius": 4.0,
+      "seed": 0
+    }
+  },
+  "cad-triangle": {
+    "pattern": "triangle",
+    "holes": 30,
+    "open_area_mm2": 678.8042321926254,
+    "face_area_mm2": 2400.0,
+    "open_fraction": 0.28283509674692725,
+    "removed_mm3": 2036.412696577876,
+    "body_fraction": 0.2828350967469272,
+    "pitch_mm": 10.0,
+    "web_mm": 1.6,
+    "border_mm": 3,
+    "depth_mm": 3,
+    "cells_per_cm2": 2.3094010767585034,
+    "pitch_right_mm": 0,
+    "protect_radius_mm": 4.0,
+    "seed": 0,
+    "step_valid": true,
+    "stl_watertight": true,
+    "step_volume_mm3": 5163.5873034232545,
+    "stl_volume_mm3": 5163.5875318197795,
+    "settings": {
+      "pattern": "triangle",
+      "pitch": 10.0,
+      "web": 1.6,
+      "border": 3,
+      "depth": 3,
+      "angle": 0,
+      "pitch_right": 0,
+      "protect_x": 0,
+      "protect_y": 0,
+      "protect_radius": 4.0,
+      "seed": 0
+    }
+  },
+  "cad-voronoi": {
+    "pattern": "voronoi",
+    "holes": 14,
+    "open_area_mm2": 524.0727831607533,
+    "face_area_mm2": 2400.0,
+    "open_fraction": 0.21836365965031385,
+    "removed_mm3": 1572.2183494822598,
+    "body_fraction": 0.21836365965031385,
+    "pitch_mm": 10.0,
+    "web_mm": 1.6,
+    "border_mm": 3,
+    "depth_mm": 3,
+    "cells_per_cm2": 1.1547005383792517,
+    "pitch_right_mm": 7.0,
+    "protect_radius_mm": 4.0,
+    "seed": 17,
+    "step_valid": true,
+    "stl_watertight": true,
+    "step_volume_mm3": 5627.781650518722,
+    "stl_volume_mm3": 5627.781693546389,
+    "settings": {
+      "pattern": "voronoi",
+      "pitch": 10.0,
+      "web": 1.6,
+      "border": 3,
+      "depth": 3,
+      "angle": 0,
+      "pitch_right": 7.0,
+      "protect_x": 12.0,
+      "protect_y": 0,
+      "protect_radius": 4.0,
+      "seed": 17
+    }
+  }
+}

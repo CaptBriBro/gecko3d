@@ -1,0 +1,1 @@
+Sportello e corpo separati in mm locali. Rimuovere la ferramenta prima del sollevamento. REFERENCE-only.glb non stampabile. Non certifica tenuta, serraggio o carico.

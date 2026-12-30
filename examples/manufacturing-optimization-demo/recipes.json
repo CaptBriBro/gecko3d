@@ -1,0 +1,111 @@
+{
+  "lattice": {
+    "uniform": {
+      "pattern": "gyroid",
+      "period_mm": 16.0,
+      "voxel_mm": 1.0,
+      "skin_mm": 3.0,
+      "threshold_low": 0.35,
+      "threshold_high": 0.35,
+      "gradient_axis": "z",
+      "keepouts": [],
+      "target_removed_fraction": null,
+      "target_tolerance": 0.01,
+      "final_target_removed_fraction": null,
+      "reinforcements": [],
+      "drains": [],
+      "drain_probe_diameter_mm": null,
+      "require_all_drained": true,
+      "auto_drain": null
+    },
+    "reinforced": {
+      "pattern": "gyroid",
+      "period_mm": 16.0,
+      "voxel_mm": 1.0,
+      "skin_mm": 3.0,
+      "threshold_low": 0.35,
+      "threshold_high": 0.35,
+      "gradient_axis": "z",
+      "keepouts": [],
+      "target_removed_fraction": null,
+      "target_tolerance": 0.01,
+      "final_target_removed_fraction": null,
+      "reinforcements": [
+        {
+          "center_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size_mm": [
+            12.0,
+            12.0,
+            12.0
+          ],
+          "transition_mm": 5.0,
+          "threshold_boost": 0.35
+        }
+      ],
+      "drains": [],
+      "drain_probe_diameter_mm": null,
+      "require_all_drained": true,
+      "auto_drain": null
+    },
+    "final-drained": {
+      "pattern": "gyroid",
+      "period_mm": 16.0,
+      "voxel_mm": 1.0,
+      "skin_mm": 3.0,
+      "threshold_low": 0.35,
+      "threshold_high": 0.35,
+      "gradient_axis": "z",
+      "keepouts": [],
+      "target_removed_fraction": null,
+      "target_tolerance": 0.003,
+      "final_target_removed_fraction": 0.11,
+      "reinforcements": [
+        {
+          "center_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size_mm": [
+            12.0,
+            12.0,
+            12.0
+          ],
+          "transition_mm": 5.0,
+          "threshold_boost": 0.35
+        }
+      ],
+      "drains": [],
+      "drain_probe_diameter_mm": 3.0,
+      "require_all_drained": true,
+      "auto_drain": {
+        "diameter_mm": 6,
+        "max_ports": 12,
+        "directions": [
+          "-z",
+          "+z",
+          "-x",
+          "+x",
+          "-y",
+          "+y"
+        ]
+      }
+    }
+  },
+  "print_job": {
+    "build_axis": "-x",
+    "bed_mm": [
+      220.0,
+      220.0,
+      250.0
+    ],
+    "edge_margin_mm": 5,
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "material": "PETG"
+  }
+}

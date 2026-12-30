@@ -1,0 +1,59 @@
+{
+  "parts": {
+    "A-cartridge_frame": {
+      "volume_mm3": 4118.637546154919,
+      "step_volume_mm3": 4118.637546154912,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "A-cartridge_insert": {
+      "volume_mm3": 708.0,
+      "step_volume_mm3": 708.0,
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ]
+    },
+    "A-cartridge_pin": {
+      "volume_mm3": 122.35717987568847,
+      "step_volume_mm3": 122.35717987568859,
+      "position": [
+        0.0,
+        -12.25,
+        1.5
+      ]
+    },
+    "B-cartridge_frame": {
+      "volume_mm3": 4118.637546154919,
+      "step_volume_mm3": 4118.637546154912,
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B-cartridge_insert": {
+      "volume_mm3": 1008.0,
+      "step_volume_mm3": 1008.0,
+      "position": [
+        60.0,
+        0.0,
+        4.0
+      ]
+    },
+    "B-cartridge_pin": {
+      "volume_mm3": 122.35717987568844,
+      "step_volume_mm3": 122.35717987568859,
+      "position": [
+        60.0,
+        -12.25,
+        1.5
+      ]
+    }
+  },
+  "max_pair_intersection_mm3": 0
+}

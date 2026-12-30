@@ -1,0 +1,267 @@
+{
+  "id": "302516f0-bab8-4b96-83a0-ddfd754c83cb",
+  "name": "trapezoid",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "3328d1e2-5863-5cb2-9c3f-76717a2763bb",
+      "name": "Vite a passo singolo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -3.141592653589793
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#c6a06b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 3.0
+        },
+        "height": 20.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "adaee343-fcdc-5eec-9673-a165ee3c3f01",
+            "enabled": true,
+            "label": null,
+            "kind": "thread_add",
+            "diameter": 6.0,
+            "pitch": 3.0,
+            "thread_depth": 0.8,
+            "thread_profile": "trapezoid",
+            "clearance": 0.0
+          }
+        ]
+      },
+      "mechanical_role": "screw",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          -3.141592653589793
+        ]
+      },
+      "mechanical_group": "a1420da9-afd5-57a7-a8c8-272c9358ab40",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "lead_screw",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 6.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "trapezoid",
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 6.0,
+        "travel": 1.5,
+        "motor_type": "stepper",
+        "width": 16.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "10940aca-8c30-57f1-8b67-e982a17d572c",
+      "name": "Madrevite",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        7.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729fc4",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 8.0
+        },
+        "height": 5.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "e32685e1-fde3-5bb1-8caa-428e68f7e9b4",
+            "enabled": true,
+            "label": null,
+            "kind": "thread_cut",
+            "diameter": 6.0,
+            "pitch": 3.0,
+            "thread_depth": 0.8,
+            "thread_profile": "trapezoid",
+            "clearance": 0.25
+          }
+        ]
+      },
+      "mechanical_role": "nut",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          7.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "a1420da9-afd5-57a7-a8c8-272c9358ab40",
+      "mechanical_recipe": {
+        "bore_shape": "round",
+        "bore_flat_depth": 1.0,
+        "bore_clearance": 0.0,
+        "bore_angle": 0.0,
+        "bore_key_width": 2.0,
+        "bore_key_depth": 1.0,
+        "bore_spline_count": 6,
+        "kind": "drive",
+        "style": "lead_screw",
+        "teeth": 20,
+        "driven_teeth": 24,
+        "module": 1.0,
+        "pressure_angle": 20.0,
+        "thickness": 5.0,
+        "bore": 6.0,
+        "backlash": 0.25,
+        "drive_angle": 0.0,
+        "secondary_bore": 6.0,
+        "secondary_shape": "d",
+        "secondary_flat_depth": 1.0,
+        "socket_depth": 6.0,
+        "set_screw_diameter": 0.0,
+        "thread_pitch": 3.0,
+        "thread_depth": 0.8,
+        "thread_profile": "trapezoid",
+        "timing_pitch": 3.0,
+        "timing_depth": 0.8,
+        "planet_teeth": 16,
+        "helix_angle": 20.0,
+        "top_scale": 0.65,
+        "center_distance": 45.0,
+        "belt_thickness": 1.5,
+        "clearance": 0.25,
+        "stroke": 6.0,
+        "travel": 1.5,
+        "motor_type": "stepper",
+        "width": 16.0,
+        "length": 42.0,
+        "hole_spacing_x": 31.0,
+        "hole_spacing_y": 31.0,
+        "hole_diameter": 3.4,
+        "center_opening": 22.0,
+        "motor_depth": 35.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

@@ -1,0 +1,35 @@
+{
+  "body_id": "8928d9da-14fe-42d2-9a70-b016e121e983",
+  "feature_id": "c929a35f-e370-55d4-8c39-e8affd77ebd1",
+  "old_pick_mm": [
+    -5,
+    0,
+    4
+  ],
+  "new_pick_mm": [
+    3,
+    0,
+    2
+  ],
+  "broken_error": "Lavorazione 2 (oriented_extrude_cut): Faccia di riferimento modificata o mancante: riselezionare la superficie",
+  "original": {
+    "volume_mm3": 430.4292036732051,
+    "step_volume_mm3": 430.4292036732048,
+    "step_valid": true,
+    "bounds_mm": [
+      20.0,
+      10.0,
+      4.0
+    ]
+  },
+  "repaired": {
+    "volume_mm3": 398.4292036732051,
+    "step_volume_mm3": 398.42920367320545,
+    "step_valid": true,
+    "bounds_mm": [
+      20.0,
+      10.0,
+      2.0
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+Forma Maker Studio - explicit circuit model
+R1 n2 n1 1000
+L2 n1 0 1
+V3 n2 0 DC 10 AC 1 0
+.ac lin 200 10 2000
+.end

@@ -1,0 +1,3 @@
+# Closure samples
+
+Four independent rectangular boxes, nominal 60 x 44 x 24 mm body with 2.4 mm wall and 0.25 mm clearance. Nine separate STL and STEP solids in their local modelling coordinates, four project JSONs (nominal assembly), four actual CAD geometry renders and geometric verification report. Choose print layout in the application or orient in slicer. See the v1.9 Python scripting and verification documents for parameters and limitations. These prototypes are not physically tested. The hinge pin needs axial retention; the slide lacks front retention; the snap requires material flex; the recessed lid is not locked.

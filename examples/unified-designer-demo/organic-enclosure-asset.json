@@ -1,0 +1,17 @@
+{
+  "id": "17925fbeae27406e9f66a1580d35487e",
+  "sha256": "0c73d439be58e6d7842aee4fe5a3cb0fce96279e41ea7129c3604817a78473e9",
+  "name": "Forma organica per ECAD · organic_enclosure",
+  "size": 584060,
+  "source": "local",
+  "stage": "processed",
+  "parent_id": "2eff9b9af8794de081090a885e5ec845",
+  "mm_per_unit": 70.0,
+  "meshes": 1,
+  "primitives": 2,
+  "nodes": 1,
+  "skins": 0,
+  "animations": 0,
+  "materials": 2,
+  "images": 1
+}

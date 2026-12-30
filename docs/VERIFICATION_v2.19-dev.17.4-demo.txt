@@ -1,0 +1,15 @@
+Battuta superiore parametrica, inserimento dall’alto. Cornice aperta e pannello separato se selezionati; nessuna prova di tenuta o forza di serraggio.
+Solidi separati, validi nella posa nominale. Tolleranze geometriche, non certificazione di stampabilità, resistenza o tenuta.
+Riferimento locale relativo al bounding box e normale piana, ricostruito dal B-rep; se manca o è ambiguo il calcolo fallisce. Non è un identificatore topologico universale.
+Montaggio associativo, apertura passante alla quota indicata, scasso opzionale e quattro piloti. Perno libero o a baionetta secondo ricetta, non imperdibile: orientamento, tenuta e ritenzione da verificare fisicamente.
+Riferimento locale relativo al bounding box e normale piana, ricostruito dal B-rep; se manca o è ambiguo il calcolo fallisce. Non è un identificatore topologico universale.
+Montaggio associativo, apertura passante alla quota indicata, scasso opzionale e quattro piloti. Perno libero o a baionetta secondo ricetta, non imperdibile: orientamento, tenuta e ritenzione da verificare fisicamente.
+box-host verified
+box-lid verified
+box-cartridge_frame verified
+box-cartridge_insert verified
+box-cartridge_pin verified
+plate-host verified
+plate-cartridge_frame verified
+plate-cartridge_insert verified
+plate-cartridge_pin verified

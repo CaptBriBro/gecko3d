@@ -1,0 +1,2 @@
+{'recess': 2, 'slide': 2, 'snap': 2, 'hinge': 3}
+18 geometries reimported; all four kits valid; source project unchanged

@@ -1,0 +1,150 @@
+{
+  "rectangle": {
+    "source_sha256": "ad6297d52028b87f781aaae0c908dc41d7b8bd7b495c5b87c3545895c033a6a5",
+    "options": {
+      "center_mm": [
+        20.0,
+        20.0,
+        40.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shape": "rectangle",
+      "width_mm": 12.0,
+      "height_mm": 8.0,
+      "front_mm": 3.0,
+      "depth_mm": 15.0,
+      "voxel_mm": 0.6,
+      "border_mm": 2.0,
+      "angle_deg": 0.0
+    },
+    "mm_per_unit": 20.0,
+    "holes": 1,
+    "skipped": 0,
+    "centers_mm": [
+      [
+        -0.0,
+        -0.0
+      ]
+    ],
+    "grid": [
+      75,
+      75,
+      74
+    ],
+    "source_volume_mm3": 40127.54044646307,
+    "voxelization_error_fraction": 7.265671747655408e-06,
+    "voxel_before_mm3": 40127.831999999995,
+    "removed_voxel_mm3": 505.43999999999994,
+    "removed_fraction": 0.01259574651329282,
+    "output_volume_mm3": 39613.76346126931,
+    "reconstruction_delta_mm3": -8.62853873068525,
+    "topology": {
+      "faces": 81116,
+      "vertices": 40560,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 4.951720432658651
+    },
+    "texture_preserved": false,
+    "note": "Singola apertura proiettata sulla prima parete, verificata a risoluzione voxel; parete opposta non tagliata dal campo di rimozione. Ricostruzione approssimata, texture attiva non conservata. Nessuna verifica meccanica o di tenuta.",
+    "projected_area_mm2": 96.0,
+    "sampled_area_mm2": 93.6,
+    "shape": "rectangle",
+    "derived_sha256": "636477f67f98becd98f7b5cab0a20f1e9dcaff16b964c904aa07d77154e86a68"
+  },
+  "ellipse": {
+    "source_sha256": "ad6297d52028b87f781aaae0c908dc41d7b8bd7b495c5b87c3545895c033a6a5",
+    "options": {
+      "center_mm": [
+        20.0,
+        20.0,
+        40.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_dir": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shape": "ellipse",
+      "width_mm": 12.0,
+      "height_mm": 8.0,
+      "front_mm": 3.0,
+      "depth_mm": 15.0,
+      "voxel_mm": 0.6,
+      "border_mm": 2.0,
+      "angle_deg": 0.0
+    },
+    "mm_per_unit": 20.0,
+    "holes": 1,
+    "skipped": 0,
+    "centers_mm": [
+      [
+        -3.335710771719608e-16,
+        -2.4696556528542127e-16
+      ]
+    ],
+    "grid": [
+      75,
+      75,
+      74
+    ],
+    "source_volume_mm3": 40127.54044646307,
+    "voxelization_error_fraction": 7.265671747655408e-06,
+    "voxel_before_mm3": 40127.831999999995,
+    "removed_voxel_mm3": 404.3519999999999,
+    "removed_fraction": 0.010076597210634254,
+    "output_volume_mm3": 39715.715496114404,
+    "reconstruction_delta_mm3": -7.764503885591694,
+    "topology": {
+      "faces": 81324,
+      "vertices": 40664,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 4.9644644370142865
+    },
+    "texture_preserved": false,
+    "note": "Singola apertura proiettata sulla prima parete, verificata a risoluzione voxel; parete opposta non tagliata dal campo di rimozione. Ricostruzione approssimata, texture attiva non conservata. Nessuna verifica meccanica o di tenuta.",
+    "projected_area_mm2": 75.3906540223866,
+    "sampled_area_mm2": 74.88,
+    "shape": "ellipse",
+    "derived_sha256": "0daed258cc759b0066dd39dab2088efd09271469e6f814528f044013bee058d8"
+  },
+  "source_reimport": {
+    "faces": 12,
+    "volume_mm3": 64000.0
+  },
+  "shell_reimport": {
+    "faces": 27656,
+    "volume_mm3": 40127.54044646308
+  },
+  "rectangle_reimport": {
+    "faces": 81116,
+    "volume_mm3": 39613.76346126931
+  },
+  "ellipse_reimport": {
+    "faces": 81324,
+    "volume_mm3": 39715.715496114404
+  }
+}

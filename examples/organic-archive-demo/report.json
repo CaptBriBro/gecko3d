@@ -1,0 +1,40 @@
+{
+  "note": "Esempio sintetico locale, non generato da Tripo. Parte derivata da geometria predefinita, non segmentazione automatica. Scala 1000 mm per unità dichiarata.",
+  "assets": [
+    {
+      "id": "82636d62259940eebaaec42020b3c2a0",
+      "sha256": "96d0f8be9d0e9f4a774d18d73a281607e8edc8a60bce66655bb761caa034a088",
+      "name": "Forma organica sintetica",
+      "size": 40152,
+      "source": "local",
+      "stage": "original",
+      "parent_id": null,
+      "mm_per_unit": 1000.0,
+      "meshes": 3,
+      "primitives": 3,
+      "nodes": 4,
+      "skins": 0,
+      "animations": 0,
+      "materials": 0,
+      "images": 0
+    },
+    {
+      "id": "54194a53cd204616880e464e202cd1f3",
+      "sha256": "843a8511d1ec77201748c268691b415db6097f15166f67052c478a494b76df1c",
+      "name": "Parte sinistra predefinita",
+      "size": 23888,
+      "source": "local",
+      "stage": "segment",
+      "parent_id": "82636d62259940eebaaec42020b3c2a0",
+      "mm_per_unit": 1000.0,
+      "meshes": 1,
+      "primitives": 1,
+      "nodes": 2,
+      "skins": 0,
+      "animations": 0,
+      "materials": 0,
+      "images": 0
+    }
+  ],
+  "readback_verified": true
+}

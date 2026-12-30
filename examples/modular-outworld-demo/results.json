@@ -1,0 +1,88 @@
+{
+  "vertical": {
+    "parts": {
+      "vertical-01-body": {
+        "volume_mm3": 66255.34301298115,
+        "step_volume_mm3": 66255.34301298115
+      },
+      "vertical-02-lid": {
+        "volume_mm3": 23441.676153604018,
+        "step_volume_mm3": 23441.67615360401
+      },
+      "vertical-03-body": {
+        "volume_mm3": 132263.85403953856,
+        "step_volume_mm3": 132263.85403952745
+      },
+      "vertical-04-roof_frame": {
+        "volume_mm3": 29731.23516316211,
+        "step_volume_mm3": 29731.235163162364
+      },
+      "vertical-05-lid": {
+        "volume_mm3": 22139.999999999996,
+        "step_volume_mm3": 22139.999999999996
+      },
+      "vertical-06-sheet_front": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "vertical-07-sheet_back": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "vertical-08-sheet_left": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "vertical-09-sheet_right": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "vertical-10-adapter": {
+        "volume_mm3": 1661.9025137490003,
+        "step_volume_mm3": 1661.9025137490348
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "side": {
+    "parts": {
+      "side-01-body": {
+        "volume_mm3": 132867.03982902766,
+        "step_volume_mm3": 132867.03982901658
+      },
+      "side-02-roof_frame": {
+        "volume_mm3": 29731.23516316211,
+        "step_volume_mm3": 29731.235163162364
+      },
+      "side-03-lid": {
+        "volume_mm3": 22139.999999999996,
+        "step_volume_mm3": 22139.999999999996
+      },
+      "side-04-sheet_front": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "side-05-sheet_back": {
+        "volume_mm3": 18357.75,
+        "step_volume_mm3": 18357.75
+      },
+      "side-06-sheet_left": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "side-07-sheet_right": {
+        "volume_mm3": 14667.75,
+        "step_volume_mm3": 14667.75
+      },
+      "side-08-body": {
+        "volume_mm3": 66784.88051298112,
+        "step_volume_mm3": 66784.88051298016
+      },
+      "side-09-lid": {
+        "volume_mm3": 23903.49027368172,
+        "step_volume_mm3": 23903.490273681728
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

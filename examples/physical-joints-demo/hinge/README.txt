@@ -1,0 +1,1 @@
+STEP/STL singoli in coordinate locali, millimetri. assembly-world.step in coordinate scena GLB scalate, posa zero. Kit non fissato alla mesh. Perno da trattenere con soluzione separata. Controllo collisioni solo tra pezzi del kit, campionato. Non certificato per carichi o stampa.

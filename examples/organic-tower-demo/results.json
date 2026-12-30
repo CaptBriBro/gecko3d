@@ -1,0 +1,48 @@
+{
+  "sector": {
+    "parts": {
+      "sector-01-base": {
+        "volume_mm3": 50657.59249051286,
+        "step_volume_mm3": 50657.59249051338
+      },
+      "sector-02-tube": {
+        "volume_mm3": 58609.22437187162,
+        "step_volume_mm3": 58609.31863230292
+      },
+      "sector-03-core": {
+        "volume_mm3": 152450.69777632234,
+        "step_volume_mm3": 152450.69777632138
+      },
+      "sector-04-lid": {
+        "volume_mm3": 36754.08150296954,
+        "step_volume_mm3": 36754.08150297029
+      },
+      "sector-05-plug": {
+        "volume_mm3": 1122.5303250358031,
+        "step_volume_mm3": 1122.5303250358022
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "ring": {
+    "parts": {
+      "ring-01-base": {
+        "volume_mm3": 51207.371204891075,
+        "step_volume_mm3": 51207.37120489131
+      },
+      "ring-02-tube": {
+        "volume_mm3": 58810.614475201,
+        "step_volume_mm3": 58810.614475202165
+      },
+      "ring-03-core": {
+        "volume_mm3": 106304.74872377575,
+        "step_volume_mm3": 106304.74872377429
+      },
+      "ring-04-lid": {
+        "volume_mm3": 36754.08150296954,
+        "step_volume_mm3": 36754.08150297029
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

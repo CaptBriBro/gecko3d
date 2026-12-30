@@ -1,0 +1,86 @@
+{
+  "before": {
+    "instance_id": "5e7a68e8-e0ed-59ec-9f7d-3a2e97af2111",
+    "parts": [
+      {
+        "body_id": "ff22a1b3-5675-503a-80b7-31d464f8a305",
+        "name": "A / pair / left / Plate",
+        "position": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "width_mm": 10,
+        "volume_mm3": 240.0,
+        "step_volume_mm3": 240.0
+      },
+      {
+        "body_id": "52be6b5b-6577-5ce1-8f3b-e5344ea88325",
+        "name": "A / pair / right / Plate",
+        "position": [
+          54.0,
+          0.0,
+          0.0
+        ],
+        "width_mm": 10,
+        "volume_mm3": 240.0,
+        "step_volume_mm3": 240.0
+      },
+      {
+        "body_id": "769fe17c-2604-5179-9074-53410ed5df51",
+        "name": "A / cover / Plate",
+        "position": [
+          40.0,
+          0.0,
+          8.0
+        ],
+        "width_mm": 20,
+        "volume_mm3": 480.0,
+        "step_volume_mm3": 480.0
+      }
+    ],
+    "total_volume_mm3": 960.0
+  },
+  "after": {
+    "instance_id": "5e7a68e8-e0ed-59ec-9f7d-3a2e97af2111",
+    "parts": [
+      {
+        "body_id": "ff22a1b3-5675-503a-80b7-31d464f8a305",
+        "name": "A / pair / left / Plate",
+        "position": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "width_mm": 15,
+        "volume_mm3": 360.0,
+        "step_volume_mm3": 360.0
+      },
+      {
+        "body_id": "52be6b5b-6577-5ce1-8f3b-e5344ea88325",
+        "name": "A / pair / right / Plate",
+        "position": [
+          59.0,
+          0.0,
+          0.0
+        ],
+        "width_mm": 15,
+        "volume_mm3": 360.0,
+        "step_volume_mm3": 360.0
+      },
+      {
+        "body_id": "769fe17c-2604-5179-9074-53410ed5df51",
+        "name": "A / cover / Plate",
+        "position": [
+          40.0,
+          0.0,
+          8.0
+        ],
+        "width_mm": 30,
+        "volume_mm3": 720.0,
+        "step_volume_mm3": 720.0
+      }
+    ],
+    "total_volume_mm3": 1440.0
+  }
+}

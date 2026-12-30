@@ -1,0 +1,42 @@
+{
+  "0": {
+    "complete": true,
+    "issues": 0,
+    "tested_pairs": 73,
+    "servo_angle_deg": -86.6729271237393,
+    "link_mm": 43.03203022168487,
+    "area_mm2": 1256.5809889141844
+  },
+  "0.25": {
+    "complete": true,
+    "issues": 0,
+    "tested_pairs": 78,
+    "servo_angle_deg": -87.60277982107247,
+    "link_mm": 43.03203022168487,
+    "area_mm2": 842.3483326924443
+  },
+  "0.5": {
+    "complete": true,
+    "issues": 0,
+    "tested_pairs": 66,
+    "servo_angle_deg": -89.99999999999997,
+    "link_mm": 43.03203022168487,
+    "area_mm2": 436.13414822971134
+  },
+  "0.75": {
+    "complete": true,
+    "issues": 0,
+    "tested_pairs": 64,
+    "servo_angle_deg": -93.8219410540397,
+    "link_mm": 43.03203022168487,
+    "area_mm2": 108.04820465238045
+  },
+  "1": {
+    "complete": true,
+    "issues": 0,
+    "tested_pairs": 65,
+    "servo_angle_deg": -98.95898762847968,
+    "link_mm": 43.03203022168487,
+    "area_mm2": 0.0
+  }
+}

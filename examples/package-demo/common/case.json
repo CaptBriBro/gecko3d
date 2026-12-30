@@ -1,0 +1,156 @@
+{
+  "objects": [
+    {
+      "id": "2880147f-282d-5d1a-bc5f-1d5ca7946e85",
+      "name": "Case \u00b7 corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        54.0,
+        14.26,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#759cb7",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "body",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 112.4,
+          "length": 32.919999999999995
+        },
+        "height": 15.8,
+        "features": [
+          {
+            "id": "auto-fae29d5e-dbc5-5369-9b20-0c5e5a31cc07",
+            "enabled": true,
+            "label": "Cavit\u00e0 interna",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.6,
+            "width": 108.80000000000001,
+            "length": 29.319999999999997,
+            "height": 14.3
+          },
+          {
+            "id": "auto-edbbd996-a87c-55e6-a9d6-f1439095d99a",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -53.35,
+            "y": 0.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 28.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-8a74bcc6-2b3c-543c-be92-1c26ee6ae82e",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 53.349999999999994,
+            "y": 0.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 28.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-6ad6761e-45fe-5bc1-9349-5a2c13d6c2f9",
+            "enabled": true,
+            "label": "Modulo USB USB",
+            "kind": "box_cut",
+            "x": 42.0,
+            "y": -15.56,
+            "z": 4.6,
+            "width": 9.8,
+            "length": 3.8,
+            "height": 4.3
+          }
+        ]
+      }
+    },
+    {
+      "id": "3f341b88-ccbf-5936-8980-fd5d6a11a322",
+      "name": "Case \u00b7 coperchio (orientato per stampa)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        171.4,
+        14.26,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9bb7cc",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "lid",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 112.4,
+          "length": 32.919999999999995
+        },
+        "height": 1.8,
+        "features": [
+          {
+            "id": "auto-50f6a663-966f-5ca9-951b-977bd8c0d053",
+            "enabled": true,
+            "label": "Labbro di centraggio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.79,
+            "width": 108.30000000000001,
+            "length": 28.819999999999997,
+            "height": 1.41
+          }
+        ]
+      }
+    }
+  ],
+  "printable_ids": [
+    "2880147f-282d-5d1a-bc5f-1d5ca7946e85",
+    "3f341b88-ccbf-5936-8980-fd5d6a11a322"
+  ],
+  "dimensions_mm": [
+    112.4,
+    32.92,
+    17.6
+  ],
+  "warnings": [
+    "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+    "Guide integrate dei carrier: verificare saldature e fili inferiori.",
+    "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+    "Modulo USB USB: distanza dal bordo 3.4 mm, verificare accesso del cavo.",
+    "Controllare antenna, cavi, tolleranze e accessibilit\u00e0 prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano."
+  ]
+}

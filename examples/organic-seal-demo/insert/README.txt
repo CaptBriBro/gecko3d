@@ -1,0 +1,1 @@
+Inserto separato in mm locali, non ancorato. REFERENCE-only.glb solo visualizzazione. Verificare appoggio, fissaggio, carico e montaggio reali.

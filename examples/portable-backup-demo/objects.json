@@ -1,0 +1,214 @@
+[
+  {
+    "id": "61e1a0fc-5e08-57df-ac4b-9fe02583a52a",
+    "name": "Case · corpo",
+    "type": "parametric",
+    "params": {},
+    "position": [
+      10.25,
+      0.0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "color": "#759cb7",
+    "visible": true,
+    "cuts": [],
+    "generated_group": "enclosure",
+    "generated_role": "body",
+    "timeline": {
+      "profile": {
+        "kind": "rectangle",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 67.3,
+        "length": 31.32
+      },
+      "height": 21.199999999999996,
+      "twist_degrees": 0.0,
+      "top_scale": 1.0,
+      "features": [
+        {
+          "id": "auto-751dc33f-5261-5292-89ac-67919801b746",
+          "enabled": true,
+          "label": "Cavità interna",
+          "kind": "box_cut",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.6,
+          "width": 63.7,
+          "length": 27.72,
+          "height": 19.699999999999996
+        },
+        {
+          "id": "auto-e17cd593-6206-5599-9284-d77ec5213674",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": -28.6,
+          "y": 0.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 22.52,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-57ea26e8-c357-5965-b037-f063fdcfd999",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": -11.9,
+          "y": 0.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 22.52,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-63c6996f-0f8f-55c4-970e-f85eb8d08854",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": -5.1,
+          "y": 1.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 12.0,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-42ded1eb-7d4d-5dd1-8010-c72613b26d95",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": 8.600000000000001,
+          "y": 1.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 12.0,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-cbd864a1-8fab-5282-bc74-f77cb895b93c",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": 14.899999999999999,
+          "y": 0.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 12.0,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-b5e4eea1-de09-51ab-aa19-c970c202faed",
+          "enabled": true,
+          "label": "Guida integrata",
+          "kind": "box_add",
+          "x": 28.6,
+          "y": 0.0,
+          "z": 1.59,
+          "width": 1.3,
+          "length": 12.0,
+          "height": 1.2099999999999997
+        },
+        {
+          "id": "auto-cbe6c2b3-3864-507a-acf1-c940206f6647",
+          "enabled": true,
+          "label": "U1 · ESP32 USB-C",
+          "kind": "box_cut",
+          "x": -20.25,
+          "y": -14.76,
+          "z": 1.8000000000000007,
+          "width": 15.5,
+          "length": 3.8,
+          "height": 9.2
+        },
+        {
+          "id": "auto-58afc576-5f9e-5e16-a469-873bc84248fc",
+          "enabled": true,
+          "label": "Accesso guidato 1",
+          "kind": "box_cut",
+          "x": -8.0,
+          "y": 14.76,
+          "z": 7.0,
+          "width": 6.0,
+          "length": 1.84,
+          "height": 4.0
+        },
+        {
+          "id": "auto-57dff84d-658b-5818-b14d-86ea42b82d3f",
+          "enabled": true,
+          "label": "Accesso guidato 2",
+          "kind": "cylinder_cut",
+          "axis": "y",
+          "x": 8.0,
+          "y": 13.84,
+          "z": 9.5,
+          "diameter": 5.0,
+          "height": 1.84
+        }
+      ]
+    }
+  },
+  {
+    "id": "00322e17-6040-55ec-83a1-f7f27dfbed8e",
+    "name": "Case · coperchio (orientato per stampa)",
+    "type": "parametric",
+    "params": {},
+    "position": [
+      82.55,
+      0.0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "color": "#9bb7cc",
+    "visible": true,
+    "cuts": [],
+    "generated_group": "enclosure",
+    "generated_role": "lid",
+    "timeline": {
+      "profile": {
+        "kind": "rectangle",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 67.3,
+        "length": 31.32
+      },
+      "height": 1.8,
+      "twist_degrees": 0.0,
+      "top_scale": 1.0,
+      "features": [
+        {
+          "id": "auto-9e9cbcf3-00c9-5712-968a-0d36c7f520ff",
+          "enabled": true,
+          "label": "Labbro di centraggio",
+          "kind": "box_add",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.79,
+          "width": 63.2,
+          "length": 27.22,
+          "height": 1.41
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,404 @@
+{
+  "id": "4ec9e3b1-6ae6-4fdf-9221-3dea49fc731c",
+  "name": "Prototipo ESP32 + I²C",
+  "revision": 0,
+  "method": "jumper",
+  "components": [
+    {
+      "id": "esp32-c3-supermini",
+      "name": "ESP32-C3 SuperMini (da verificare)",
+      "width": 18.0,
+      "length": 22.52,
+      "height": 4.5,
+      "pcb_thickness": 1.0,
+      "source": "Datasheet ESP32-C3 SuperMini (ArtronShop); mechanical estimates and logical pin labels require confirmation.",
+      "verified": false,
+      "pins": [
+        {
+          "number": "3V3",
+          "name": "3V3",
+          "kind": "power_out",
+          "voltage": 3.3,
+          "x": -8.0,
+          "y": 8.0,
+          "evidence": null
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "kind": "ground",
+          "voltage": 0.0,
+          "x": -8.0,
+          "y": 5.46,
+          "evidence": null
+        },
+        {
+          "number": "GPIO8",
+          "name": "GPIO8",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 8.0,
+          "evidence": null
+        },
+        {
+          "number": "GPIO9",
+          "name": "GPIO9",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 5.46,
+          "evidence": null
+        },
+        {
+          "number": "GPIO4",
+          "name": "GPIO4",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 2.92,
+          "evidence": null
+        },
+        {
+          "number": "GPIO5",
+          "name": "GPIO5",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 8.0,
+          "y": 0.38,
+          "evidence": null
+        }
+      ],
+      "ports": [
+        {
+          "name": "USB-C",
+          "side": "front",
+          "offset": 0.0,
+          "width": 11.5,
+          "height": 5.2,
+          "bottom": 1.0,
+          "confirmed": false
+        }
+      ],
+      "footprint": null,
+      "step_model": null
+    },
+    {
+      "id": "i2c-demo",
+      "name": "Sensore I²C (modello demo)",
+      "width": 15.0,
+      "length": 12.0,
+      "height": 3.5,
+      "pcb_thickness": 1.0,
+      "source": "Generic illustrative component; verify actual breakout.",
+      "verified": false,
+      "pins": [
+        {
+          "number": "VCC",
+          "name": "VCC",
+          "kind": "power_in",
+          "voltage": 3.3,
+          "x": -3.81,
+          "y": -4.5,
+          "evidence": null
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "kind": "ground",
+          "voltage": 0.0,
+          "x": -1.27,
+          "y": -4.5,
+          "evidence": null
+        },
+        {
+          "number": "SDA",
+          "name": "SDA",
+          "kind": "bidirectional",
+          "voltage": 3.3,
+          "x": 1.27,
+          "y": -4.5,
+          "evidence": null
+        },
+        {
+          "number": "SCL",
+          "name": "SCL",
+          "kind": "input",
+          "voltage": 3.3,
+          "x": 3.81,
+          "y": -4.5,
+          "evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "5e861d97-5c69-4787-96e6-0ab5bdecf4fd",
+      "component_id": "esp32-c3-supermini",
+      "label": "U1 · ESP32",
+      "x": -10.0,
+      "y": 0.0,
+      "rotation": 0
+    },
+    {
+      "id": "3a0f081d-960b-4f62-b471-4945f86674be",
+      "component_id": "i2c-demo",
+      "label": "U2 · I²C",
+      "x": 12.0,
+      "y": 1.0,
+      "rotation": 0
+    }
+  ],
+  "nets": [
+    {
+      "id": "d2ad31ef-c075-450b-a7d7-4f1a76e45a63",
+      "name": "3V3",
+      "color": "#ed9c70",
+      "endpoints": [
+        {
+          "instance_id": "5e861d97-5c69-4787-96e6-0ab5bdecf4fd",
+          "pin": "3V3"
+        },
+        {
+          "instance_id": "3a0f081d-960b-4f62-b471-4945f86674be",
+          "pin": "VCC"
+        }
+      ]
+    },
+    {
+      "id": "fba4bbdc-db07-42ca-8347-64c90fc6902e",
+      "name": "GND",
+      "color": "#9da7bb",
+      "endpoints": [
+        {
+          "instance_id": "5e861d97-5c69-4787-96e6-0ab5bdecf4fd",
+          "pin": "GND"
+        },
+        {
+          "instance_id": "3a0f081d-960b-4f62-b471-4945f86674be",
+          "pin": "GND"
+        }
+      ]
+    },
+    {
+      "id": "152f496e-bea7-4923-9403-2eaf6ccec74f",
+      "name": "SDA",
+      "color": "#65c5b2",
+      "endpoints": [
+        {
+          "instance_id": "5e861d97-5c69-4787-96e6-0ab5bdecf4fd",
+          "pin": "GPIO4"
+        },
+        {
+          "instance_id": "3a0f081d-960b-4f62-b471-4945f86674be",
+          "pin": "SDA"
+        }
+      ]
+    },
+    {
+      "id": "e7c2f59b-33d3-4c11-9b54-7571295edd44",
+      "name": "SCL",
+      "color": "#e4c676",
+      "endpoints": [
+        {
+          "instance_id": "5e861d97-5c69-4787-96e6-0ab5bdecf4fd",
+          "pin": "GPIO5"
+        },
+        {
+          "instance_id": "3a0f081d-960b-4f62-b471-4945f86674be",
+          "pin": "SCL"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "ca1ed794-950d-5ff3-8c86-b6720c45d2cc",
+      "name": "Case · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.25,
+        0.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#759cb7",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "body",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 44.1,
+          "length": 28.12
+        },
+        "height": 16.2,
+        "features": [
+          {
+            "id": "auto-f603a472-0234-56ca-b88f-17245e0df3e1",
+            "enabled": true,
+            "label": "Cavità interna",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.6,
+            "width": 40.5,
+            "length": 24.52,
+            "height": 14.7
+          },
+          {
+            "id": "auto-a5985aad-c5a7-5875-9319-b75bd305cf96",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -18.6,
+            "y": 0.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 22.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-10b7c96c-6cb2-50d1-8dfe-f18d6822a443",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": -1.9000000000000004,
+            "y": 0.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 22.52,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-c28308de-836d-5486-b1f0-2413786430e2",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 4.9,
+            "y": 1.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 12.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-1dc698d6-46ae-5e72-baed-a092a925d214",
+            "enabled": true,
+            "label": "Guida integrata",
+            "kind": "box_add",
+            "x": 18.6,
+            "y": 1.0,
+            "z": 1.59,
+            "width": 1.3,
+            "length": 12.0,
+            "height": 1.2099999999999997
+          },
+          {
+            "id": "auto-98c773bf-8cd5-50ca-8a7a-774b19280f00",
+            "enabled": true,
+            "label": "U1 · ESP32 USB-C",
+            "kind": "box_cut",
+            "x": -10.25,
+            "y": -13.16,
+            "z": 3.4000000000000004,
+            "width": 12.3,
+            "length": 3.8,
+            "height": 6.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "6ab54075-1ca8-5799-b477-ff155ed7ee85",
+      "name": "Case · coperchio (orientato per stampa)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        49.35,
+        0.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9bb7cc",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "lid",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 44.1,
+          "length": 28.12
+        },
+        "height": 1.8,
+        "features": [
+          {
+            "id": "auto-25a64d46-4f07-57a0-b342-948c707c2c59",
+            "enabled": true,
+            "label": "Labbro di centraggio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.79,
+            "width": 40.0,
+            "length": 24.02,
+            "height": 1.41
+          }
+        ]
+      }
+    }
+  ]
+}

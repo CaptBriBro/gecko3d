@@ -1,0 +1,216 @@
+{
+  "cad": {
+    "box": {
+      "object_id": "quick-box",
+      "volume_mm3": 12000.0,
+      "surface_mm2": 3799.999999999999,
+      "bounds_mm": [
+        40.0,
+        30.0,
+        10.0
+      ],
+      "center_mm": [
+        2.731148640577885e-16,
+        -3.209284689849786e-16,
+        5.0
+      ]
+    },
+    "cylinder": {
+      "object_id": "quick-cylinder",
+      "volume_mm3": 7068.583470577036,
+      "surface_mm2": 2356.1944901923453,
+      "bounds_mm": [
+        30.0,
+        30.0,
+        10.0
+      ],
+      "center_mm": [
+        -2.3160092400488112e-15,
+        -1.938225984927759e-17,
+        4.999999999999999
+      ]
+    }
+  },
+  "circuit": {
+    "sample": {
+      "warnings": [
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        }
+      ],
+      "wires": [
+        {
+          "net": "3V3",
+          "color": "#ed9c70",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              8.19,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 35.75
+        },
+        {
+          "net": "GND",
+          "color": "#9da7bb",
+          "points": [
+            [
+              -18.0,
+              5.46
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 37.62
+        },
+        {
+          "net": "SDA",
+          "color": "#65c5b2",
+          "points": [
+            [
+              -2.0,
+              2.92
+            ],
+            [
+              13.27,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 20.71
+        },
+        {
+          "net": "SCL",
+          "color": "#e4c676",
+          "points": [
+            [
+              -2.0,
+              0.38
+            ],
+            [
+              15.81,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 22.78
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "deliberate_fault": {
+      "warnings": [
+        {
+          "severity": "error",
+          "message": "Errore di prova: possibile corto alimentazione/massa."
+        },
+        {
+          "severity": "warning",
+          "message": "Errore di prova: livelli nominali diversi, verificare compatibilità."
+        },
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U1 · ESP32/GND: alimentazione o massa non collegata nello schema."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C: specifiche non confermate."
+        },
+        {
+          "severity": "warning",
+          "message": "U2 · I²C/VCC: alimentazione o massa non collegata nello schema."
+        }
+      ],
+      "wires": [
+        {
+          "net": "Errore di prova",
+          "color": "#64b9e8",
+          "points": [
+            [
+              -18.0,
+              8.0
+            ],
+            [
+              10.73,
+              -3.5
+            ]
+          ],
+          "estimated_length_mm": 38.68
+        }
+      ],
+      "method": "jumper",
+      "note": "Connessioni concettuali, non routing PCB; ERC nominale. Lunghezze jumper indicative."
+    },
+    "original_unchanged": true,
+    "note": "No physical circuit connected. Deliberate logical fault only."
+  },
+  "organic": {
+    "original_sha256": "89e21513d1790bcddaf8caecabc0c301cd6c36b8eff2edfc8f749d9a2a34c660",
+    "preview_sha256": "18a57587d1532584b3e4317c2a92088223cf26b672621b133f7bb7769c16a57e",
+    "scale_mm_per_unit": 20,
+    "original_unchanged": true,
+    "next_node": "analysis",
+    "preview_faces": 7508,
+    "review": {
+      "source_sha256": "89e21513d1790bcddaf8caecabc0c301cd6c36b8eff2edfc8f749d9a2a34c660",
+      "options": {
+        "wall_mm": 3.0,
+        "pitch_mm": 1.0,
+        "reinforcements": []
+      },
+      "mm_per_unit": 20.0,
+      "grid": [
+        47,
+        47,
+        47
+      ],
+      "samples": 24578,
+      "outer_faces": 12,
+      "inner_faces": 7496,
+      "outer_volume_mm3": 64000.0,
+      "material_volume_mm3": 48411.83330722649,
+      "cavity_volume_mm3": 15588.166692773491,
+      "sampled_vertex_min_mm": 7.5,
+      "conditional_clearance_lower_mm": 5.0857844145781765,
+      "topology": {
+        "faces": 7508,
+        "vertices": 3758,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 6.051479163403311
+      },
+      "closed_cavity": true,
+      "winding_samples": [
+        1.0000000000000002,
+        1.0,
+        1.0000000000000002,
+        1.0,
+        0.9999999999999999,
+        0.9999999999999999,
+        1.0000000000000002,
+        1.0,
+        1.0
+      ],
+      "note": "Cavità voxel approssimata, superficie esterna GLB invariata. Margine conservativo dipendente dal passo; non garantisce spessore esatto, assenza di autointersezioni, tenuta o stampabilità. Tagliare il guscio per accedere alla cavità.",
+      "derived_sha256": "18a57587d1532584b3e4317c2a92088223cf26b672621b133f7bb7769c16a57e"
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "before": {
+    "parameters": {
+      "points_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          0.0
+        ]
+      ],
+      "inner_diameter_mm": 4.0,
+      "wall_mm": 2.0,
+      "bend_radius_mm": 10.0,
+      "separation_mm": 2.0
+    },
+    "material_mm3": 2100.1407377884616,
+    "lumen_mm3": 700.0469125961542,
+    "report": {
+      "recipe": {
+        "points_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            30.0,
+            0.0,
+            0.0
+          ],
+          [
+            30.0,
+            30.0,
+            0.0
+          ]
+        ],
+        "inner_diameter_mm": 4.0,
+        "wall_mm": 2.0,
+        "bend_radius_mm": 10.0,
+        "separation_mm": 2.0
+      },
+      "centerline_mm": 55.70796326794897,
+      "bends": 1,
+      "bend_radius_mm": 10.0,
+      "ports": [
+        {
+          "point_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "area_mm2": 12.566370614359172
+        },
+        {
+          "point_mm": [
+            30.0,
+            30.0,
+            0.0
+          ],
+          "outward": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "area_mm2": 12.566370614359172
+        }
+      ],
+      "open_ports": true,
+      "port_probe_verified": true,
+      "lumen_volume_mm3": 700.0469125961542,
+      "material_volume_mm3": 2100.1407377884616,
+      "note": "Sweep CAD circolare tangente, diametro uniforme, senza ramificazioni. Nessuna certificazione di tenuta, portata o pressione."
+    }
+  },
+  "after": {
+    "parameters": {
+      "points_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          0.0
+        ]
+      ],
+      "inner_diameter_mm": 6.0,
+      "wall_mm": 2.5,
+      "bend_radius_mm": 12.0,
+      "separation_mm": 2.0
+    },
+    "material_mm3": 3661.6929411350843,
+    "lumen_mm3": 1550.834657421918,
+    "report": {
+      "recipe": {
+        "points_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            30.0,
+            0.0,
+            0.0
+          ],
+          [
+            30.0,
+            30.0,
+            0.0
+          ]
+        ],
+        "inner_diameter_mm": 6.0,
+        "wall_mm": 2.5,
+        "bend_radius_mm": 12.0,
+        "separation_mm": 2.0
+      },
+      "centerline_mm": 54.84955592153876,
+      "bends": 1,
+      "bend_radius_mm": 12.0,
+      "ports": [
+        {
+          "point_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "area_mm2": 28.274333882308138
+        },
+        {
+          "point_mm": [
+            30.0,
+            30.0,
+            0.0
+          ],
+          "outward": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "area_mm2": 28.274333882308138
+        }
+      ],
+      "open_ports": true,
+      "port_probe_verified": true,
+      "lumen_volume_mm3": 1550.834657421918,
+      "material_volume_mm3": 3661.6929411350843,
+      "note": "Sweep CAD circolare tangente, diametro uniforme, senza ramificazioni. Nessuna certificazione di tenuta, portata o pressione."
+    }
+  }
+}
+Grid holes: 9 removed mm3: 1749.5999999999997

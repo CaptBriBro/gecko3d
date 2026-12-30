@@ -1,0 +1,12 @@
+# SAL — Forma Maker Studio v2.23-dev.12
+
+## Consegna corrente
+- ZIP portabile .forma.zip con progetto, misure guidate, GLB originali/derivati e checkpoint geometrici compatibili. Manifest versionato con dimensioni e SHA-256, limite 128 MiB non compressi, verifica percorsi e duplicati, validazione strutturale GLB, genitori e checkpoint. Controllo prima della copia, conferma e nome espliciti. ID GLB locali preservati in nuovo namespace progetto; checkpoint nuovi, approvazioni ed evidenze rimosse. Misure importabili singolarmente dopo la copia. Tre endpoint locali e integrazione nel ProjectManager; nessun provider.
+- Demo con due misure (una incompleta), tre asset GLB e un workflow a due nodi: ripristino in archivio e SQLite indipendenti, due approvazioni da rifare, tre solidi reimportati, due risultati ricalcolati identici byte per byte. Repository progetto simulato, SQLite checkpoint reale. Sorgente intatta.
+- 132/132 test Node (3 nuovi +129 regressioni); 34/34 backend (12 nuovi +22 regressioni mirate), 166 totali; non regressione globale. Route isolate HTTP check/export/restore verificate con servizio reale e repository simulato. TypeScript API exit 0. Preflight exit 1, SQLModel e dipendenze frontend assenti, Vite build exit 127. Nessun browser, test con principianti, deploy o test fisico.
+
+## Stato generale
+Motori CAD/ECAD/Organic, contenitori, giunti, griglie, aperture, fluidica, reticoli TPMS, manufacturing, workflow AI persistenti, percorsi guidati, salvataggi e gestione progetti: incrementi storici conservati. Backup GLB/checkpoint compatibili consegnato, **non backup integrale**: STEP/PDF, dipendenze spaziali, azioni project_patch/organic_enclosure e registri globali non migrati; blocco esplicito quando rilevati. Nessuna transazione comune tra DB e filesystem, rischio orfani in caso di crash. Restano aperti build, browser, usabilità, SQLModel reale, provider/Tripo live, ngspice, slicer, prove fisiche, tutti i residui precedenti. Nessuna percentuale globale arbitraria.
+
+## NEXT STEP — v2.23-dev.13 (gate verso v2.23)
+Priorità assoluta: ambiente installabile, compilazione, smoke test con DB e browser, test principianti, recupero crash e sicurezza del backup. Estendere migrazione dei riferimenti STEP/PDF e dipendenze spaziali/ibride con manifest e verifica puntuale, non copiare riferimenti alla cieca. Poi v2.23 unificazione, v2.24 stabilizzazione e v3.0 beta subordinata ai collaudi. Semplicità requisito permanente.

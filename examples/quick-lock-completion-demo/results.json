@@ -1,0 +1,84 @@
+{
+  "captive": {
+    "parts": {
+      "captive-01-body": {
+        "volume_mm3": 96153.33965852487,
+        "step_volume_mm3": 96153.33965852627
+      },
+      "captive-02-lid": {
+        "volume_mm3": 22362.22061140047,
+        "step_volume_mm3": 22362.22061140052
+      },
+      "captive-03-right_cartridge_frame": {
+        "volume_mm3": 5301.71851320294,
+        "step_volume_mm3": 5301.718513202943
+      },
+      "captive-04-right_cartridge_insert": {
+        "volume_mm3": 707.9999999999998,
+        "step_volume_mm3": 708.0000000000001
+      },
+      "captive-05-right_cartridge_pin": {
+        "volume_mm3": 298.1743109880302,
+        "step_volume_mm3": 298.1743109880324
+      },
+      "captive-06-right_cartridge_keeper_left": {
+        "volume_mm3": 613.6677541390067,
+        "step_volume_mm3": 613.6677541390021
+      },
+      "captive-07-right_cartridge_keeper_right": {
+        "volume_mm3": 613.6677541390067,
+        "step_volume_mm3": 613.6677541390189
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "structural": {
+    "parts": {
+      "structural-01-body": {
+        "volume_mm3": 88464.16679765288,
+        "step_volume_mm3": 88464.16679765286
+      },
+      "structural-02-lid": {
+        "volume_mm3": 15474.067014242111,
+        "step_volume_mm3": 15474.067014242659
+      },
+      "structural-03-panel": {
+        "volume_mm3": 10608.0,
+        "step_volume_mm3": 10608.0
+      },
+      "structural-04-body": {
+        "volume_mm3": 88464.16679765272,
+        "step_volume_mm3": 88464.16679765195
+      },
+      "structural-05-lid": {
+        "volume_mm3": 15474.067014242115,
+        "step_volume_mm3": 15474.067014242253
+      },
+      "structural-06-panel": {
+        "volume_mm3": 10608.0,
+        "step_volume_mm3": 10608.0
+      },
+      "structural-07-connector_key": {
+        "volume_mm3": 6928.20355262769,
+        "step_volume_mm3": 6928.203552626857
+      },
+      "structural-08-connector_retainer_-1_-1": {
+        "volume_mm3": 93.63561609679427,
+        "step_volume_mm3": 93.63561609679684
+      },
+      "structural-09-connector_retainer_-1_1": {
+        "volume_mm3": 93.63561609679428,
+        "step_volume_mm3": 93.6356160967966
+      },
+      "structural-10-connector_retainer_1_-1": {
+        "volume_mm3": 93.63561609679428,
+        "step_volume_mm3": 93.63561609679687
+      },
+      "structural-11-connector_retainer_1_1": {
+        "volume_mm3": 93.63561609679428,
+        "step_volume_mm3": 93.6356160967966
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

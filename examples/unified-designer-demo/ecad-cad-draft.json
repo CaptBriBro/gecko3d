@@ -1,0 +1,59 @@
+{
+  "message": "Sposta U2 a X22 Y5 mm e 90 gradi; parete case 2,2 mm; rigenera.",
+  "questions": [],
+  "warnings": [],
+  "action": {
+    "kind": "project_patch",
+    "options": {
+      "message": "Riposiziona U2 e rigenera il case",
+      "operations": [
+        {
+          "kind": "move_instance",
+          "instance_id": "cf24d699-bf04-4c24-a36d-585497bc607a",
+          "x": 22.0,
+          "y": 5.0,
+          "rotation": 90,
+          "elevation": null
+        },
+        {
+          "kind": "set_enclosure",
+          "changes": {
+            "seal_width": null,
+            "seal_inset": null,
+            "seal_depth": null,
+            "seal_clearance": null,
+            "lid_countersink_diameter": null,
+            "lid_countersink_depth": null,
+            "corner_radius": null,
+            "inner_corner_radius": null,
+            "clearance": null,
+            "wall": 2.2,
+            "floor": null,
+            "headroom": null,
+            "support": null,
+            "lid": null,
+            "lid_style": null,
+            "lip_height": null,
+            "lid_clearance": null,
+            "screw_diameter": null,
+            "snap_beam_length": null,
+            "snap_beam_thickness": null,
+            "snap_beam_width": null,
+            "snap_hook_depth": null,
+            "hinge_pin_diameter": null,
+            "retention": null,
+            "retention_clearance": null,
+            "retention_width": null,
+            "cable_opening": null
+          },
+          "clear_cable_opening": false
+        },
+        {
+          "kind": "generate_enclosure"
+        }
+      ],
+      "questions": [],
+      "warnings": []
+    }
+  }
+}

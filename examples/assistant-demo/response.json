@@ -1,0 +1,24 @@
+{
+  "message": "Sposto U2 e rigenero il corpo e il coperchio, lasciando intatte le reti.",
+  "operations": [
+    {
+      "kind": "move_instance",
+      "instance_id": "11e45b78-3913-47a8-862c-fb3accca98d6",
+      "x": 22.0,
+      "y": 5.0,
+      "rotation": 90
+    },
+    {
+      "kind": "set_enclosure",
+      "changes": {
+        "wall": 2.2
+      },
+      "clear_cable_opening": false
+    },
+    {
+      "kind": "generate_enclosure"
+    }
+  ],
+  "questions": [],
+  "warnings": []
+}

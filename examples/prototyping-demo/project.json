@@ -1,0 +1,268 @@
+{
+  "id": "5e99869e-3eb0-49f0-ab86-bf9f2cf92a1f",
+  "name": "Demo 3 basette — LED",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [
+    {
+      "id": "source",
+      "name": "Alimentatore 3,3 V (modello nominale)",
+      "width": 8.0,
+      "length": 5.0,
+      "height": 3.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "+",
+          "kind": "power_out",
+          "voltage": 3.3,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "2",
+          "name": "−",
+          "kind": "ground",
+          "voltage": 0.0,
+          "x": 2.54,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "res",
+      "name": "Resistenza 330 Ω (esempio)",
+      "width": 8.0,
+      "length": 3.0,
+      "height": 3.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "2",
+          "name": "B",
+          "kind": "passive",
+          "voltage": null,
+          "x": 7.62,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "led",
+      "name": "LED (esempio)",
+      "width": 5.0,
+      "length": 5.0,
+      "height": 7.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [
+        {
+          "number": "1",
+          "name": "A",
+          "kind": "passive",
+          "voltage": null,
+          "x": 0.0,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        },
+        {
+          "number": "2",
+          "name": "K",
+          "kind": "passive",
+          "voltage": null,
+          "x": 2.54,
+          "y": 0.0,
+          "evidence": null,
+          "pad_evidence": null
+        }
+      ],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "PS",
+      "component_id": "source",
+      "label": "PS1",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "R",
+      "component_id": "res",
+      "label": "R1",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "D",
+      "component_id": "led",
+      "label": "D1",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [
+    {
+      "id": "vcc",
+      "name": "VCC",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "PS",
+          "pin": "1"
+        },
+        {
+          "instance_id": "R",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "sig",
+      "name": "LED_A",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "R",
+          "pin": "2"
+        },
+        {
+          "instance_id": "D",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "id": "gnd",
+      "name": "GND",
+      "color": "#64b9e8",
+      "endpoints": [
+        {
+          "instance_id": "PS",
+          "pin": "2"
+        },
+        {
+          "instance_id": "D",
+          "pin": "2"
+        }
+      ]
+    }
+  ],
+  "enclosure": {
+    "seal_width": 0.0,
+    "seal_inset": 3.0,
+    "seal_depth": 1.0,
+    "seal_clearance": 0.1,
+    "lid_countersink_diameter": 0.0,
+    "lid_countersink_depth": 1.0,
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

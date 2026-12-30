@@ -1,0 +1,394 @@
+{
+  "id": "cf95e635-8c19-4dc2-b01b-2c0a19907e49",
+  "name": "CAD/ECAD bridge demo",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [
+    {
+      "id": "demo-pcb",
+      "name": "PCB demo",
+      "width": 30.0,
+      "length": 30.0,
+      "height": 5.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "demo-battery",
+      "name": "Battery demo",
+      "width": 12.0,
+      "length": 15.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": true,
+      "evidence": [],
+      "pins": [],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "board",
+      "component_id": "demo-pcb",
+      "label": "PCB",
+      "x": -40.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "cell",
+      "component_id": "demo-battery",
+      "label": "Battery",
+      "x": -70.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "00ff2a03-3c05-4385-ae75-8200bd45f62c",
+      "name": "Plate",
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 8,
+        "height": 3
+      },
+      "position": [
+        0,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": []
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 4,
+        "depth": 8,
+        "height": 3
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Allowance / Plate",
+      "id": "c893a9e1-a0b8-57c1-98ca-6e3905177a11",
+      "position": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "e1766cdb-9bc0-5fe0-8f98-5952ff1f5b36"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 46.0,
+        "depth": 8,
+        "height": 3
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Support / Plate",
+      "id": "3b6fe103-186e-5616-b068-b5349eafeb01",
+      "position": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "de2335cd-7e06-5b63-887c-ba7b7ffd2a6c"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 23.0,
+        "depth": 8,
+        "height": 3
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "Dependent / Plate",
+      "id": "fd6977ac-6347-5753-8e4d-6f94d8b5ce71",
+      "position": [
+        160.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "b4153fce-2c30-5867-b8ad-5c2d2bdcee3c"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "00df4523-01cc-5085-8ed8-c7fa5593ac9a",
+      "name": "Plate",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "box",
+          "params": {
+            "width": 10,
+            "depth": 8,
+            "height": 3
+          },
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Plate",
+          "id": "m1",
+          "position": [
+            0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {},
+      "bindings": {
+        "m1_width": [
+          "members.m1.params.width"
+        ],
+        "m1_depth": [
+          "members.m1.params.depth"
+        ],
+        "m1_height": [
+          "members.m1.params.height"
+        ]
+      },
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "e1766cdb-9bc0-5fe0-8f98-5952ff1f5b36",
+      "template_id": "00df4523-01cc-5085-8ed8-c7fa5593ac9a",
+      "name": "Allowance",
+      "values": {
+        "m1_width": 4,
+        "m1_depth": 8,
+        "m1_height": 3
+      },
+      "location": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "c893a9e1-a0b8-57c1-98ca-6e3905177a11"
+      ],
+      "fingerprint": "831f7fe7e4cf98ee23d9b03c795ca81652691b70cf72a309ab4f671d555fd847",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "de2335cd-7e06-5b63-887c-ba7b7ffd2a6c",
+      "template_id": "00df4523-01cc-5085-8ed8-c7fa5593ac9a",
+      "name": "Support",
+      "values": {
+        "m1_width": 46.0,
+        "m1_depth": 8,
+        "m1_height": 3
+      },
+      "location": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "3b6fe103-186e-5616-b068-b5349eafeb01"
+      ],
+      "fingerprint": "1b67a031444b84a6fa159d8548754dbb1dcb3744c31e002737ef8738f01cf4c1",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {
+        "m1_width": {
+          "expression": "pcb + battery + gap",
+          "sources": {
+            "pcb": {
+              "electronic_instance": "board",
+              "dimension": "width",
+              "captured_value": 30.0,
+              "component_id": "demo-pcb"
+            },
+            "battery": {
+              "electronic_instance": "cell",
+              "dimension": "width",
+              "captured_value": 12.0,
+              "component_id": "demo-battery"
+            },
+            "gap": {
+              "source_instance": "e1766cdb-9bc0-5fe0-8f98-5952ff1f5b36",
+              "source_parameter": "m1_width"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "b4153fce-2c30-5867-b8ad-5c2d2bdcee3c",
+      "template_id": "00df4523-01cc-5085-8ed8-c7fa5593ac9a",
+      "name": "Dependent",
+      "values": {
+        "m1_width": 23.0,
+        "m1_depth": 8,
+        "m1_height": 3
+      },
+      "location": [
+        160.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "fd6977ac-6347-5753-8e4d-6f94d8b5ce71"
+      ],
+      "fingerprint": "204e5f6695c5515896891c537c94413aff2ddc668e484f9254ecb84e0d8487a6",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {
+        "m1_width": {
+          "source_instance": "de2335cd-7e06-5b63-887c-ba7b7ffd2a6c",
+          "source_parameter": "m1_width",
+          "scale": 0.5,
+          "offset": 0.0
+        }
+      }
+    }
+  ],
+  "assistant_history": []
+}

@@ -1,0 +1,13 @@
+# SAL — Forma Maker Studio v2.23-dev.7
+
+## Consegna corrente
+- Contenitore per il circuito guidato: accesso dalla home/elettronica, spazio laterale e superiore, parete/fondo/coperchio, due stili piano e centraggio. Riutilizza Assembly, Layout, ERC ed EnclosureService; blocco errori espliciti nella GUI, avvertenze, anteprima aperta con riferimenti e vista pezzi, STEP/STL dopo conferma. Nessuna modifica automatica al progetto; solo percorso planare semplice (max 32 istanze).
+- Superficie derivata: esempio guidato guscio→griglia, preview locale del prefisso approvato senza valutare la griglia; SHA-256 e scala nel piano/checkpoint, rifiuto del riferimento obsoleto, blocco senza selezione nel percorso guidato. Ricalcolo e invalidazione globale delle approvazioni dopo modifica. Selezione su mesh statica; non attesta un click né garantisce topologia o stampabilità.
+- 91/91 test Node (9 nuovi + 82 regressioni), 46/46 backend mirati in due esecuzioni (10 nuovi + 36 regressioni, 12 deselezionati), 137 verifiche completate. TypeScript mirato exit 0. SQLite checkpoint realmente riaperto; SQLModel progetto assente, shim esterno per test. Tentativo precedente suite combinata interrotto, non conteggiato. Vite assente, Svelte/browser non collaudati; regressione globale non rieseguita. Nessun provider, credito o deployment.
+- Demo reale: 3 componenti, 4 reti; case piano 67,3 × 31,32 × 18,6 mm e case con bordo 67,3 × 31,32 × 20 mm (ingombri nominali dichiarati dal motore). 4 pezzi, 8 STEP/STL reimportati; 3 GLB solidi e 1 scena riferimento con 22 mesh. Griglia da pick simulato: nove aperture, 1.749,6 mm³ rimossi. Originali immutati. Nessun test fisico.
+
+## Stato generale
+Motori CAD/ECAD/Organic, contenitori, giunti, griglie, fluidica, reticoli TPMS, manufacturing, workflow AI persistenti, input multimodali e percorsi guidati: incrementi storici conservati. Integrazione elettronica/contenitore e selezione delle griglie su derivati ora disponibili nei sorgenti. Non beta. Restano aperti porte grafiche, aperture generiche, import atomico, cache/revisioni, invalidazione per rami, browser e prove con principianti, SQLModel reale, provider/Tripo live, ngspice, slicer e prove fisiche. Nessuna percentuale globale arbitraria.
+
+## Next Step — v2.23-dev.8
+Consolidamento della navigazione e collegamenti grafici accessibili (senza imporre il DAG ai principianti); strumenti guidati per aperture e accessi, mantenendo provenienza e controlli. Priorità installazione/build reale, prove browser e usabilità con persone non esperte. Poi unificazione v2.23, v2.24 stabilizzazione e sicurezza e v3.0 beta subordinata ai collaudi. Tutti i residui precedenti restano aperti.

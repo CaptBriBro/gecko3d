@@ -1,0 +1,149 @@
+{
+  "source_sha256": "b4888ad39a0b6707c6e3dd19ac724cab493bdb4dc55ba6936cd680f92640fb56",
+  "options": {
+    "wall_mm": 2.0,
+    "partition_mm": 2.0,
+    "cavities": [
+      {
+        "id": "pcb",
+        "name": "PCB nominale",
+        "kind": "box",
+        "center_mm": [
+          0.0,
+          0.0,
+          -7.0
+        ],
+        "size_mm": [
+          12.0,
+          15.0,
+          5.0
+        ],
+        "clearance_mm": 0.5,
+        "angle_deg": 0.0,
+        "support_height_mm": 3.0,
+        "posts": [
+          {
+            "xy_mm": [
+              -3.0,
+              -5.0
+            ],
+            "diameter_mm": 3.0,
+            "pilot_mm": 1.2,
+            "pilot_depth_mm": 2.0
+          },
+          {
+            "xy_mm": [
+              3.0,
+              5.0
+            ],
+            "diameter_mm": 3.0,
+            "pilot_mm": 0.0,
+            "pilot_depth_mm": 0.0
+          }
+        ]
+      },
+      {
+        "id": "sensor",
+        "name": "Sensore cilindrico nominale",
+        "kind": "cylinder",
+        "center_mm": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "size_mm": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "clearance_mm": 0.5,
+        "angle_deg": 0.0,
+        "support_height_mm": 0.0,
+        "posts": []
+      }
+    ]
+  },
+  "mm_per_unit": 20,
+  "cavities": [
+    {
+      "id": "pcb",
+      "name": "PCB nominale",
+      "component_center_mm": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "component_size_mm": [
+        12.0,
+        15.0,
+        5.0
+      ],
+      "support_height_mm": 3.0,
+      "bounds_mm": [
+        [
+          -6.5,
+          -8.0,
+          -12.5
+        ],
+        [
+          6.5,
+          8.0,
+          -4.0
+        ]
+      ],
+      "removed_mm3": 1727.874351001221,
+      "cad_void_mm3": 1727.8504458871228,
+      "posts": 2,
+      "pilot_holes": 1,
+      "winding": 1.0
+    },
+    {
+      "id": "sensor",
+      "name": "Sensore cilindrico nominale",
+      "component_center_mm": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "component_size_mm": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "support_height_mm": 0.0,
+      "bounds_mm": [
+        [
+          -3.5,
+          -3.5,
+          -0.5
+        ],
+        [
+          3.5,
+          3.5,
+          6.5
+        ]
+      ],
+      "removed_mm3": 269.2308167161657,
+      "cad_void_mm3": 269.3915700453248,
+      "posts": 0,
+      "pilot_holes": 0,
+      "winding": 1.0
+    }
+  ],
+  "source_volume_mm3": 37440.865533683056,
+  "material_volume_mm3": 35443.76036596568,
+  "removed_mm3": 1997.1051677173866,
+  "topology": {
+    "faces": 7328,
+    "vertices": 3670,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_edges": 0,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "closed_edge_manifold": true,
+    "signed_volume_local3": 4.43047004574571
+  },
+  "texture_preserved": true,
+  "note": "Vani sigillati CAD tessellati; geometria esterna e UV invariate. Margini AABB conservativi, non certificazione globale. Apertura per montaggio con taglio separato; fori pilota nominali, non filettati. Nessun controllo di montabilit\u00e0, tenuta o resistenza."
+}

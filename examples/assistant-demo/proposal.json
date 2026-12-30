@@ -1,0 +1,39 @@
+{
+  "draft": {
+    "message": "Sposto U2 e rigenero il corpo e il coperchio, lasciando intatte le reti.",
+    "operations": [
+      {
+        "kind": "move_instance",
+        "instance_id": "11e45b78-3913-47a8-862c-fb3accca98d6",
+        "x": 22.0,
+        "y": 5.0,
+        "rotation": 90
+      },
+      {
+        "kind": "set_enclosure",
+        "changes": {
+          "clearance": null,
+          "wall": 2.2,
+          "floor": null,
+          "headroom": null,
+          "support": null,
+          "lid": null,
+          "lid_style": null,
+          "lip_height": null,
+          "lid_clearance": null,
+          "screw_diameter": null,
+          "cable_opening": null
+        },
+        "clear_cable_opening": false
+      },
+      {
+        "kind": "generate_enclosure"
+      }
+    ],
+    "questions": [],
+    "warnings": []
+  },
+  "base_hash": "12848321176c9cd2a0605faf9602f2135806be34e820f636395c272ed742356f",
+  "instruction": "Sposta il sensore a X=22 Y=5, ruotalo di 90 gradi e genera il case con pareti da 2,2 mm.",
+  "model": "manual"
+}

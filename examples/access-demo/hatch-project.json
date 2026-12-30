@@ -1,0 +1,405 @@
+{
+  "id": "bf46dd9c-544b-44a3-9c4f-bce3857f3dc6",
+  "name": "hatch",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "7c549032-6049-530c-9b45-1844d80cb467",
+      "name": "Telaio con guide",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 59.3,
+          "length": 80.75
+        },
+        "height": 4.0,
+        "features": [
+          {
+            "id": "bb0aa403-0a12-5305-a422-665c0c54a3d8",
+            "enabled": true,
+            "label": "Apertura passante",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": -15.125,
+            "z": -0.02,
+            "width": 36.0,
+            "length": 24.0,
+            "height": 4.04
+          },
+          {
+            "id": "f1842b71-3539-5bf6-af98-0152ba3cdd7f",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": -25.45,
+            "y": 0.0,
+            "z": 3.98,
+            "width": 2.4,
+            "length": 66.75,
+            "height": 5.67
+          },
+          {
+            "id": "604f4a3d-9f64-5522-bf61-dbbb5e2ef0d6",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": -24.849999999999998,
+            "y": 0.0,
+            "z": 7.23,
+            "width": 3.5999999999999996,
+            "length": 66.75,
+            "height": 2.42
+          },
+          {
+            "id": "ffa5aa78-a3c8-5bb2-9421-18f6f6dbf1c0",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": 25.45,
+            "y": 0.0,
+            "z": 3.98,
+            "width": 2.4,
+            "length": 66.75,
+            "height": 5.67
+          },
+          {
+            "id": "75f33072-7334-596c-97f9-5fbb4289c52e",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": 24.849999999999998,
+            "y": 0.0,
+            "z": 7.23,
+            "width": 3.5999999999999996,
+            "length": 66.75,
+            "height": 2.42
+          },
+          {
+            "id": "da436a7e-2dfc-5ee0-bcfe-c671ec430295",
+            "enabled": true,
+            "label": "Fine corsa apertura",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 35.375,
+            "z": 3.98,
+            "width": 53.3,
+            "length": 4.0,
+            "height": 3.27
+          },
+          {
+            "id": "759618bb-1845-5547-b1e0-ae5c6c5da88e",
+            "enabled": true,
+            "label": "Sede magnete telaio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": -0.125,
+            "z": 2.35,
+            "diameter": 4.3,
+            "height": 1.67
+          },
+          {
+            "id": "81533807-3dea-54b7-a22f-cc26d7b24e01",
+            "enabled": true,
+            "label": "Foro pilota fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -12.0,
+            "y": -35.375,
+            "z": 2.0,
+            "diameter": 1.8,
+            "height": 2.02
+          },
+          {
+            "id": "0dc1f427-d52e-5713-b1cd-c45c7feb3273",
+            "enabled": true,
+            "label": "Foro pilota fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 12.0,
+            "y": -35.375,
+            "z": 2.0,
+            "diameter": 1.8,
+            "height": 2.02
+          }
+        ]
+      },
+      "mechanical_role": "frame",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "551e1d85-9e81-57a0-a2ba-383e0a6af0d3",
+      "mechanical_recipe": {
+        "kind": "sliding_hatch",
+        "opening_width": 36.0,
+        "opening_length": 24.0,
+        "overlap": 6.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 3.0,
+        "rail_wall": 2.4,
+        "clearance": 0.25,
+        "stop": "screw",
+        "magnet": "round",
+        "magnet_diameter": 4.0,
+        "magnet_thickness": 1.5,
+        "glue_clearance": 0.15,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "12358b96-1651-5d8c-b125-9f9b113fa774",
+      "name": "Sportellino",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        -15.125,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "length": 36.0
+        },
+        "height": 3.0,
+        "features": [
+          {
+            "id": "c70b46ba-0fda-5423-b235-ea10a1f0eed7",
+            "enabled": true,
+            "label": "Presa dita",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": -18.0,
+            "z": -0.02,
+            "width": 12.0,
+            "length": 4.0,
+            "height": 3.04
+          },
+          {
+            "id": "b154b655-d071-54ff-859f-d9056d5a7db3",
+            "enabled": true,
+            "label": "Sede magnete sportello",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 15.0,
+            "z": -0.02,
+            "diameter": 4.3,
+            "height": 1.67
+          }
+        ]
+      },
+      "mechanical_role": "panel",
+      "assembly_pose": {
+        "position": [
+          0,
+          -15.125,
+          4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "551e1d85-9e81-57a0-a2ba-383e0a6af0d3",
+      "mechanical_recipe": {
+        "kind": "sliding_hatch",
+        "opening_width": 36.0,
+        "opening_length": 24.0,
+        "overlap": 6.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 3.0,
+        "rail_wall": 2.4,
+        "clearance": 0.25,
+        "stop": "screw",
+        "magnet": "round",
+        "magnet_diameter": 4.0,
+        "magnet_thickness": 1.5,
+        "glue_clearance": 0.15,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "2c6687a0-4736-5445-8a78-61143b1509b7",
+      "name": "Fermo removibile a due viti",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        -35.375,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d3ad6c",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "length": 4.0
+        },
+        "height": 3.25,
+        "features": [
+          {
+            "id": "fdb1d367-4df1-50db-81d5-b3453937b731",
+            "enabled": true,
+            "label": "Foro vite fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -12.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 2.4,
+            "height": 3.29
+          },
+          {
+            "id": "3b88fc00-0aea-50fc-af0a-61b8d24b26d3",
+            "enabled": true,
+            "label": "Foro vite fermo",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 12.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 2.4,
+            "height": 3.29
+          }
+        ]
+      },
+      "mechanical_role": "stop",
+      "assembly_pose": {
+        "position": [
+          0,
+          -35.375,
+          4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "551e1d85-9e81-57a0-a2ba-383e0a6af0d3",
+      "mechanical_recipe": {
+        "kind": "sliding_hatch",
+        "opening_width": 36.0,
+        "opening_length": 24.0,
+        "overlap": 6.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 3.0,
+        "rail_wall": 2.4,
+        "clearance": 0.25,
+        "stop": "screw",
+        "magnet": "round",
+        "magnet_diameter": 4.0,
+        "magnet_thickness": 1.5,
+        "glue_clearance": 0.15,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

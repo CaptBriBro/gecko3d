@@ -1,0 +1,144 @@
+{
+  "six": {
+    "settings": {
+      "kind": "box_closure",
+      "style": "flange",
+      "width": 60.0,
+      "length": 44.0,
+      "height": 24.0,
+      "wall": 2.4,
+      "floor": 2.0,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "beam_length": 12.0,
+      "beam_thickness": 1.5,
+      "beam_width": 10.0,
+      "hook_depth": 0.8,
+      "pin_diameter": 3.0,
+      "flange_x": 8.0,
+      "flange_y": 8.0,
+      "flange_thickness": 3.0,
+      "flange_hole_diameter": 3.4,
+      "flange_edge_distance": 4.0,
+      "flange_corner_distance": 8.0,
+      "flange_front_count": 2,
+      "flange_back_count": 2,
+      "flange_left_count": 1,
+      "flange_right_count": 1,
+      "flange_holes": null,
+      "layout": "assembly",
+      "replace_group": null
+    },
+    "hole_centres": [
+      [
+        -30.0,
+        -26.0
+      ],
+      [
+        30.0,
+        -26.0
+      ],
+      [
+        -30.0,
+        26.0
+      ],
+      [
+        30.0,
+        26.0
+      ],
+      [
+        -34.0,
+        0.0
+      ],
+      [
+        34.0,
+        0.0
+      ]
+    ],
+    "parts": {
+      "body": {
+        "volume_mm3": 21352.094350160274,
+        "step_volume_mm3": 21352.094350160245
+      },
+      "lid": {
+        "volume_mm3": 10813.259480128203,
+        "step_volume_mm3": 10813.259480128196
+      }
+    }
+  },
+  "eight": {
+    "settings": {
+      "kind": "box_closure",
+      "style": "flange",
+      "width": 80.0,
+      "length": 55.0,
+      "height": 24.0,
+      "wall": 2.4,
+      "floor": 2.0,
+      "lid": 2.4,
+      "clearance": 0.25,
+      "beam_length": 12.0,
+      "beam_thickness": 1.5,
+      "beam_width": 10.0,
+      "hook_depth": 0.8,
+      "pin_diameter": 3.0,
+      "flange_x": 10.0,
+      "flange_y": 10.0,
+      "flange_thickness": 3.0,
+      "flange_hole_diameter": 3.4,
+      "flange_edge_distance": 5.0,
+      "flange_corner_distance": 8.0,
+      "flange_front_count": 3,
+      "flange_back_count": 3,
+      "flange_left_count": 1,
+      "flange_right_count": 1,
+      "flange_holes": null,
+      "layout": "assembly",
+      "replace_group": null
+    },
+    "hole_centres": [
+      [
+        -42.0,
+        -32.5
+      ],
+      [
+        0.0,
+        -32.5
+      ],
+      [
+        42.0,
+        -32.5
+      ],
+      [
+        -42.0,
+        32.5
+      ],
+      [
+        0.0,
+        32.5
+      ],
+      [
+        42.0,
+        32.5
+      ],
+      [
+        -45.0,
+        0.0
+      ],
+      [
+        45.0,
+        0.0
+      ]
+    ],
+    "parts": {
+      "body": {
+        "volume_mm3": 31631.219133547027,
+        "step_volume_mm3": 31631.219133547027
+      },
+      "lid": {
+        "volume_mm3": 17825.679306837617,
+        "step_volume_mm3": 17825.679306837592
+      }
+    }
+  }
+}

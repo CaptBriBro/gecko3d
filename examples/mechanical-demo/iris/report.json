@@ -1,0 +1,542 @@
+{
+  "printable_ids": [
+    "a5816aa9-1012-5f66-ad16-d12363d032c7",
+    "7cf7e1db-d37e-51af-b518-dffacd709382",
+    "e5f4860a-76fd-5cf9-876e-649ed24cc851",
+    "a4300aa7-b0d8-5f47-8a8b-7679a25596fe",
+    "d9476ebe-8946-55f9-b606-e187476a291b",
+    "9ea2ef9c-bbf4-558b-94c4-2e32fe093324",
+    "bd7b0403-bce5-5169-a98a-8bf1f2edf41b",
+    "dece046f-abda-5fc9-8b8c-01ff198721e0",
+    "52be4bc0-ab0f-521a-ad59-9972cb644c73",
+    "052f4a7d-d563-5076-89ea-39a316c609be",
+    "503e6e98-06df-5648-a8cc-1cbf53c534f8",
+    "5c840dc1-fdfc-5d98-8440-c53d947336a9",
+    "dc92338e-9b3f-514c-afcc-ccf5a7b5fed9",
+    "1ddb7afd-dfd3-5897-ad83-7d5db688b90c",
+    "b6df0946-1a94-58b9-86f3-f8e4ad9be826",
+    "b079d334-2d91-52f1-85b0-4cbffa47ede2",
+    "e4ed6a5e-ff55-57ed-9c7d-0ae7826a0825",
+    "5ff5c4d4-df5e-5041-8f79-c04d6802a2e9",
+    "ab8903b9-6e17-5261-ad14-20f5ade4c561",
+    "e56a5976-7ef8-5a97-bc7d-28245359bff5",
+    "5b4e150d-e6ab-5876-8021-58bb81e41949",
+    "af03614a-3276-59bb-bdcf-d685a346d1d8",
+    "61edb845-ef14-5ec5-8606-1a205da85b3f",
+    "5f41cfa3-0032-5ae6-a8b5-3c16c1163679",
+    "54174f25-4dee-597c-99b9-560f52d629a1",
+    "c3d92c71-1e74-5341-ab2d-1201c082c939",
+    "6f0c83bb-59d7-5e8e-97b1-1f2b5ff136de",
+    "b9824b07-fdfc-5261-851e-47db8f03057a"
+  ],
+  "warnings": [
+    "Iride multicomponente sperimentale: 4 anelli, lamelle su livelli assiali, perni fissi e attuatori separati, asole da traiettoria prescritta. Apertura nominale = foro degli anelli, non apertura minima/massima garantita.",
+    "Le pose di assemblaggio sono nominali: collisioni durante il movimento, trattenimento, inserimento, giochi reali e resistenza non sono validati. Usare perni metallici se necessario; verificare fissaggio e montaggio fisico."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "a5816aa9-1012-5f66-ad16-d12363d032c7",
+      "name": "Iride · base",
+      "role": "base",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-02.stl",
+      "id": "7cf7e1db-d37e-51af-b518-dffacd709382",
+      "name": "Iride · corona guida",
+      "role": "guide",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-03.stl",
+      "id": "e5f4860a-76fd-5cf9-876e-649ed24cc851",
+      "name": "Iride · disco attuatore",
+      "role": "driver",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          16.349999999999998
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-04.stl",
+      "id": "a4300aa7-b0d8-5f47-8a8b-7679a25596fe",
+      "name": "Iride · anello ritegno",
+      "role": "keeper",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          19.599999999999998
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-05.stl",
+      "id": "d9476ebe-8946-55f9-b606-e187476a291b",
+      "name": "Iride · lamella 1",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          28.8,
+          0.0,
+          4.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0.0
+        ]
+      }
+    },
+    {
+      "file": "part-06.stl",
+      "id": "9ea2ef9c-bbf4-558b-94c4-2e32fe093324",
+      "name": "Iride · distanziale 1",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          28.8,
+          0.0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-07.stl",
+      "id": "bd7b0403-bce5-5169-a98a-8bf1f2edf41b",
+      "name": "Iride · perno fisso 1",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          28.8,
+          0.0,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-08.stl",
+      "id": "dece046f-abda-5fc9-8b8c-01ff198721e0",
+      "name": "Iride · perno attuatore 1",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          28.8,
+          5.456,
+          3.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-09.stl",
+      "id": "52be4bc0-ab0f-521a-ad59-9972cb644c73",
+      "name": "Iride · lamella 2",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          14.400000000000004,
+          24.941531628991832,
+          6.1
+        ],
+        "rotation": [
+          0,
+          0,
+          1.0471975511965976
+        ]
+      }
+    },
+    {
+      "file": "part-10.stl",
+      "id": "052f4a7d-d563-5076-89ea-39a316c609be",
+      "name": "Iride · distanziale 2",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          14.400000000000004,
+          24.941531628991832,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-11.stl",
+      "id": "503e6e98-06df-5648-a8cc-1cbf53c534f8",
+      "name": "Iride · perno fisso 2",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          14.400000000000004,
+          24.941531628991832,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-12.stl",
+      "id": "5c840dc1-fdfc-5d98-8440-c53d947336a9",
+      "name": "Iride · perno attuatore 2",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          9.674965396952107,
+          27.669531628991834,
+          5.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-13.stl",
+      "id": "dc92338e-9b3f-514c-afcc-ccf5a7b5fed9",
+      "name": "Iride · lamella 3",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          -14.399999999999993,
+          24.941531628991836,
+          8.149999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          2.0943951023931953
+        ]
+      }
+    },
+    {
+      "file": "part-14.stl",
+      "id": "1ddb7afd-dfd3-5897-ad83-7d5db688b90c",
+      "name": "Iride · distanziale 3",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          -14.399999999999993,
+          24.941531628991836,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-15.stl",
+      "id": "b6df0946-1a94-58b9-86f3-f8e4ad9be826",
+      "name": "Iride · perno fisso 3",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          -14.399999999999993,
+          24.941531628991836,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-16.stl",
+      "id": "b079d334-2d91-52f1-85b0-4cbffa47ede2",
+      "name": "Iride · perno attuatore 3",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          -19.12503460304789,
+          22.213531628991838,
+          7.349999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-17.stl",
+      "id": "e4ed6a5e-ff55-57ed-9c7d-0ae7826a0825",
+      "name": "Iride · lamella 4",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          -28.8,
+          3.5269827815443773e-15,
+          10.2
+        ],
+        "rotation": [
+          0,
+          0,
+          3.141592653589793
+        ]
+      }
+    },
+    {
+      "file": "part-18.stl",
+      "id": "5ff5c4d4-df5e-5041-8f79-c04d6802a2e9",
+      "name": "Iride · distanziale 4",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          -28.8,
+          3.5269827815443773e-15,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-19.stl",
+      "id": "ab8903b9-6e17-5261-ad14-20f5ade4c561",
+      "name": "Iride · perno fisso 4",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          -28.8,
+          3.5269827815443773e-15,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-20.stl",
+      "id": "e56a5976-7ef8-5a97-bc7d-28245359bff5",
+      "name": "Iride · perno attuatore 4",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          -28.8,
+          -5.455999999999997,
+          9.399999999999999
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-21.stl",
+      "id": "5b4e150d-e6ab-5876-8021-58bb81e41949",
+      "name": "Iride · lamella 5",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          -14.400000000000013,
+          -24.941531628991825,
+          12.25
+        ],
+        "rotation": [
+          0,
+          0,
+          4.1887902047863905
+        ]
+      }
+    },
+    {
+      "file": "part-22.stl",
+      "id": "af03614a-3276-59bb-bdcf-d685a346d1d8",
+      "name": "Iride · distanziale 5",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          -14.400000000000013,
+          -24.941531628991825,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-23.stl",
+      "id": "61edb845-ef14-5ec5-8606-1a205da85b3f",
+      "name": "Iride · perno fisso 5",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          -14.400000000000013,
+          -24.941531628991825,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-24.stl",
+      "id": "5f41cfa3-0032-5ae6-a8b5-3c16c1163679",
+      "name": "Iride · perno attuatore 5",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          -9.674965396952118,
+          -27.669531628991827,
+          11.45
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-25.stl",
+      "id": "54174f25-4dee-597c-99b9-560f52d629a1",
+      "name": "Iride · lamella 6",
+      "role": "blade",
+      "assembly_pose": {
+        "position": [
+          14.39999999999998,
+          -24.941531628991847,
+          14.3
+        ],
+        "rotation": [
+          0,
+          0,
+          5.235987755982988
+        ]
+      }
+    },
+    {
+      "file": "part-26.stl",
+      "id": "c3d92c71-1e74-5341-ab2d-1201c082c939",
+      "name": "Iride · distanziale 6",
+      "role": "spacer",
+      "assembly_pose": {
+        "position": [
+          14.39999999999998,
+          -24.941531628991847,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-27.stl",
+      "id": "6f0c83bb-59d7-5e8e-97b1-1f2b5ff136de",
+      "name": "Iride · perno fisso 6",
+      "role": "pivot",
+      "assembly_pose": {
+        "position": [
+          14.39999999999998,
+          -24.941531628991847,
+          -0.8
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "part-28.stl",
+      "id": "b9824b07-fdfc-5261-851e-47db8f03057a",
+      "name": "Iride · perno attuatore 6",
+      "role": "follower",
+      "assembly_pose": {
+        "position": [
+          19.12503460304788,
+          -22.21353162899185,
+          13.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

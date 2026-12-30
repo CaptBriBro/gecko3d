@@ -1,0 +1,854 @@
+{
+  "id": "d351d67d-c972-4404-a9d8-1b09a28f0f10",
+  "name": "Cartucce universali intercambiabili",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "2400c3d9-820d-5c2c-8d64-e27fb6da347b",
+      "name": "A / Telaio universale con guide",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "polygon",
+          "points": [
+            [
+              -17.45,
+              -16.75
+            ],
+            [
+              17.45,
+              -16.75
+            ],
+            [
+              17.45,
+              11.25
+            ],
+            [
+              -17.45,
+              11.25
+            ]
+          ],
+          "constraints": []
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "943e2c84-b48a-5af0-a0c5-57e5123fc62d",
+            "enabled": true,
+            "label": "Apertura telaio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 12.0,
+            "length": 10.0,
+            "height": 4.04
+          },
+          {
+            "id": "b8a3ce89-e4bc-5531-9488-7a6775915f5d",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": -11.25,
+            "y": -2.75,
+            "z": 3.98,
+            "width": 2.0,
+            "length": 28.0,
+            "height": 4.77
+          },
+          {
+            "id": "0e5d4962-4a91-5b2d-857c-e777d92bc9c4",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": -10.375,
+            "y": -2.75,
+            "z": 6.73,
+            "width": 3.75,
+            "length": 28.0,
+            "height": 2.02
+          },
+          {
+            "id": "44f8aaee-5d64-581b-9f52-3464fa17c461",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": 11.25,
+            "y": -2.75,
+            "z": 3.98,
+            "width": 2.0,
+            "length": 28.0,
+            "height": 4.77
+          },
+          {
+            "id": "bb7ecfd7-7bd0-5d69-bec8-5d359a0c9827",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": 10.375,
+            "y": -2.75,
+            "z": 6.73,
+            "width": 3.75,
+            "length": 28.0,
+            "height": 2.02
+          },
+          {
+            "id": "0923c5dc-a1e0-5af9-bb25-538ee83eadc7",
+            "enabled": true,
+            "label": "Battuta fondo corsa",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 10.25,
+            "z": 3.98,
+            "width": 24.5,
+            "length": 2.0,
+            "height": 2.77
+          },
+          {
+            "id": "3f51d130-b9de-59d5-a921-c33ad965b458",
+            "enabled": true,
+            "label": "Sede cieca perno",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": -12.25,
+            "z": 1.5,
+            "diameter": 3.5,
+            "height": 2.52
+          },
+          {
+            "id": "a7e6a3cc-cbcd-543e-8603-0239b80ae9a2",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -14.85,
+            "y": -4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "d69a35e1-4a51-5182-a4a6-edb7d16aed87",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -14.85,
+            "y": 4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "6d5b2f8a-6131-568e-8704-351fdc727e5b",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 14.85,
+            "y": -4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "d2cad28b-ffa7-5be7-b167-e8dabb1de577",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 14.85,
+            "y": 4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_frame",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "b8c13990-663c-5927-8777-21b6e35626e5"
+    },
+    {
+      "id": "e0c7fda0-e248-59ea-9485-4bdcadf073f3",
+      "name": "A / Cartuccia passante",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e2aa43",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 20.0,
+          "length": 18.0
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "0987a557-4f48-500c-afe3-fe6bf697c4ed",
+            "enabled": true,
+            "label": "Passaggio inserto aperto",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 12.0,
+            "length": 10.0,
+            "height": 2.54
+          },
+          {
+            "id": "1102aee7-13b8-5ef1-ad18-ce2b0bee13e9",
+            "enabled": true,
+            "label": "Presa manuale",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": -7.0,
+            "z": 2.48,
+            "width": 12.0,
+            "length": 3.0,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_insert",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          4.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "b8c13990-663c-5927-8777-21b6e35626e5"
+    },
+    {
+      "id": "995d4561-3a88-528f-8d42-eb7516f604d6",
+      "name": "A / Perno di arresto manuale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        -12.25,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 1.5
+        },
+        "height": 5.25,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "48771fc8-9827-5b4f-9930-e975a132c59e",
+            "enabled": true,
+            "label": "Testa perno estraibile",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 5.23,
+            "diameter": 6.0,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_pin",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          -12.25,
+          1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "b8c13990-663c-5927-8777-21b6e35626e5"
+    },
+    {
+      "id": "88e4e4df-e7b3-5e98-87c4-d7b586b2decf",
+      "name": "B / Telaio universale con guide",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#548db8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "polygon",
+          "points": [
+            [
+              -17.45,
+              -16.75
+            ],
+            [
+              17.45,
+              -16.75
+            ],
+            [
+              17.45,
+              11.25
+            ],
+            [
+              -17.45,
+              11.25
+            ]
+          ],
+          "constraints": []
+        },
+        "height": 4.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "0fd99aba-082b-5ee1-9576-bc371c1eed22",
+            "enabled": true,
+            "label": "Apertura telaio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 12.0,
+            "length": 10.0,
+            "height": 4.04
+          },
+          {
+            "id": "0d5a3d8b-e5d1-5e9a-819f-77bebac7b7ee",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": -11.25,
+            "y": -2.75,
+            "z": 3.98,
+            "width": 2.0,
+            "length": 28.0,
+            "height": 4.77
+          },
+          {
+            "id": "2543cf38-4113-59bd-ab18-f3f2f0faaad4",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": -10.375,
+            "y": -2.75,
+            "z": 6.73,
+            "width": 3.75,
+            "length": 28.0,
+            "height": 2.02
+          },
+          {
+            "id": "877625bb-84a7-5e9c-b8fa-5e99979ea7fb",
+            "enabled": true,
+            "label": "Spalla guida",
+            "kind": "box_add",
+            "x": 11.25,
+            "y": -2.75,
+            "z": 3.98,
+            "width": 2.0,
+            "length": 28.0,
+            "height": 4.77
+          },
+          {
+            "id": "73df882b-b045-5362-a4a6-b0d6ab96e870",
+            "enabled": true,
+            "label": "Labbro guida",
+            "kind": "box_add",
+            "x": 10.375,
+            "y": -2.75,
+            "z": 6.73,
+            "width": 3.75,
+            "length": 28.0,
+            "height": 2.02
+          },
+          {
+            "id": "d1bbd28b-5f6e-5b79-bbec-29bbd4e0349d",
+            "enabled": true,
+            "label": "Battuta fondo corsa",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 10.25,
+            "z": 3.98,
+            "width": 24.5,
+            "length": 2.0,
+            "height": 2.77
+          },
+          {
+            "id": "67076a06-cfd2-5463-8690-8af391ef44f7",
+            "enabled": true,
+            "label": "Sede cieca perno",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": -12.25,
+            "z": 1.5,
+            "diameter": 3.5,
+            "height": 2.52
+          },
+          {
+            "id": "1a4a36d8-9a40-5d9b-863c-2ebfe11a44b9",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -14.85,
+            "y": -4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "30353ba4-99d5-52d5-9eab-85f086add474",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -14.85,
+            "y": 4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "b2c44536-fcf4-50d5-bd58-a32f9fcbaaec",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 14.85,
+            "y": -4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          },
+          {
+            "id": "1b1b860e-791c-5785-87bc-4f13d2a587ff",
+            "enabled": true,
+            "label": "Foro montaggio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 14.85,
+            "y": 4.5,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 4.04
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_frame",
+      "assembly_pose": {
+        "position": [
+          60.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "9a35da4a-867f-5257-a3f1-c2c7c3be2fed"
+    },
+    {
+      "id": "80c1978f-213a-5dd8-b456-c9f7fa4691e2",
+      "name": "B / Cartuccia cieca",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        60.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#e2aa43",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 20.0,
+          "length": 18.0
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "55ac4a5a-e3e2-5f53-987b-dc2d11adac3b",
+            "enabled": true,
+            "label": "Presa manuale",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": -7.0,
+            "z": 2.48,
+            "width": 12.0,
+            "length": 3.0,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_insert",
+      "assembly_pose": {
+        "position": [
+          60.0,
+          0.0,
+          4.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "9a35da4a-867f-5257-a3f1-c2c7c3be2fed"
+    },
+    {
+      "id": "eda1b44b-09b4-5ff0-a0ef-9642d22c3854",
+      "name": "B / Perno di arresto manuale",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        60.0,
+        -12.25,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#29966b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 1.5
+        },
+        "height": 5.25,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "98c535b4-a26d-5935-844a-1c269216c3c9",
+            "enabled": true,
+            "label": "Testa perno estraibile",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 5.23,
+            "diameter": 6.0,
+            "height": 3.02
+          }
+        ]
+      },
+      "mechanical_role": "cartridge_pin",
+      "assembly_pose": {
+        "position": [
+          60.0,
+          -12.25,
+          1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "9a35da4a-867f-5257-a3f1-c2c7c3be2fed"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "c8a8baaf-5add-5452-87e7-f43650b0744b",
+      "name": "CartucciaA",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "door_cartridge",
+        "opening_width": 12.0,
+        "opening_length": 10.0,
+        "overlap": 4.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 2.5,
+        "rail_wall": 2.0,
+        "clearance": 0.25,
+        "pin_diameter": 3.0,
+        "pin_embed": 2.5,
+        "grip_height": 3.0,
+        "mount_diameter": 3.2,
+        "variant": "open",
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "52d0b155-c5ab-59ac-b535-9db5826efa6e",
+      "name": "CartucciaB",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "door_cartridge",
+        "opening_width": 12.0,
+        "opening_length": 10.0,
+        "overlap": 4.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 2.5,
+        "rail_wall": 2.0,
+        "clearance": 0.25,
+        "pin_diameter": 3.0,
+        "pin_embed": 2.5,
+        "grip_height": 3.0,
+        "mount_diameter": 3.2,
+        "variant": "blind",
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "b8c13990-663c-5927-8777-21b6e35626e5",
+      "template_id": "c8a8baaf-5add-5452-87e7-f43650b0744b",
+      "name": "A",
+      "values": {
+        "opening_width": 12.0,
+        "opening_length": 10.0,
+        "overlap": 4.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 2.5,
+        "rail_wall": 2.0,
+        "clearance": 0.25,
+        "pin_diameter": 3.0,
+        "pin_embed": 2.5,
+        "grip_height": 3.0,
+        "mount_diameter": 3.2,
+        "variant": "open",
+        "layout": "assembly"
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "2400c3d9-820d-5c2c-8d64-e27fb6da347b",
+        "e0c7fda0-e248-59ea-9485-4bdcadf073f3",
+        "995d4561-3a88-528f-8d42-eb7516f604d6"
+      ],
+      "fingerprint": "6875fe79debe526fef300266022e199885a3d02e9fd9a17d2bb83983934c49b0",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "9a35da4a-867f-5257-a3f1-c2c7c3be2fed",
+      "template_id": "52d0b155-c5ab-59ac-b535-9db5826efa6e",
+      "name": "B",
+      "values": {
+        "opening_width": 12.0,
+        "opening_length": 10.0,
+        "overlap": 4.0,
+        "frame_thickness": 4.0,
+        "panel_thickness": 2.5,
+        "rail_wall": 2.0,
+        "clearance": 0.25,
+        "pin_diameter": 3.0,
+        "pin_embed": 2.5,
+        "grip_height": 3.0,
+        "mount_diameter": 3.2,
+        "variant": "blind",
+        "layout": "assembly"
+      },
+      "location": [
+        60.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "88e4e4df-e7b3-5e98-87c4-d7b586b2decf",
+        "80c1978f-213a-5dd8-b456-c9f7fa4691e2",
+        "eda1b44b-09b4-5ff0-a0ef-9642d22c3854"
+      ],
+      "fingerprint": "422e3c0da8acf18685fb7aee73ee965ec8ba6550f90400e70dbaac179a07f8b9",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

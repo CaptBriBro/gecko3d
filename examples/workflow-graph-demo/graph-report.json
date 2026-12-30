@@ -1,0 +1,56 @@
+{
+  "nodes": 5,
+  "edges": [
+    {
+      "from": "root",
+      "to": "cad",
+      "kind": "project"
+    },
+    {
+      "from": "cad",
+      "to": "reinforced_lattice",
+      "kind": "project"
+    },
+    {
+      "from": "root",
+      "to": "reinforced_lattice",
+      "kind": "asset"
+    },
+    {
+      "from": "cad",
+      "to": "analysis",
+      "kind": "project"
+    },
+    {
+      "from": "reinforced_lattice",
+      "to": "analysis",
+      "kind": "asset"
+    },
+    {
+      "from": "cad",
+      "to": "print",
+      "kind": "project"
+    },
+    {
+      "from": "reinforced_lattice",
+      "to": "print",
+      "kind": "asset"
+    },
+    {
+      "from": "analysis",
+      "to": "print",
+      "kind": "after"
+    },
+    {
+      "from": "cad",
+      "to": "tube",
+      "kind": "project"
+    }
+  ],
+  "descendants": [
+    "analysis",
+    "print"
+  ],
+  "approvals": [],
+  "note": "Client graph transformation; geometry not regenerated. Backend re-review required."
+}

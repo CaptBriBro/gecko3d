@@ -1,0 +1,8 @@
+kits-01-gasket_flange verified
+kits-02-gasket verified
+kits-03-port_plug verified
+kits-04-retaining_frame verified
+Sede su faccia superiore locale, quote ferramenta da verificare. Nessuna filettatura o ritenzione simulata.
+Sede su faccia superiore locale, quote ferramenta da verificare. Nessuna filettatura o ritenzione simulata.
+Sede su faccia superiore locale, quote ferramenta da verificare. Nessuna filettatura o ritenzione simulata.
+plate-01-parametric verified

@@ -1,0 +1,6 @@
+Forma Maker Studio - linear DC model
+R1 n2 n1 1000
+R2 n1 0 1000
+V3 n2 0 10
+.op
+.end

@@ -1,0 +1,81 @@
+{
+  "pocket_mm": [
+    96.0,
+    60.0,
+    54.0
+  ],
+  "split_mm": -30.5,
+  "anchor_count": 2,
+  "cavity_removed_mm3": 310687.19957574946,
+  "electronics": 11,
+  "assembly_size_mm": [
+    69.62,
+    26.075665415878568,
+    30.15133083175714
+  ],
+  "cartridge": [
+    94.0,
+    58.0,
+    48.0
+  ],
+  "checks": {
+    "REFERENCE-only.glb": {
+      "meshes": 15,
+      "faces": 13110
+    },
+    "cartridge-body.step": {
+      "volume_mm3": 53436.673153975906,
+      "valid": true
+    },
+    "cartridge-body.stl": {
+      "volume_mm3": 53431.5477543417,
+      "faces": 8460,
+      "watertight": true
+    },
+    "cartridge-lid.step": {
+      "volume_mm3": 12968.287118174932,
+      "valid": true
+    },
+    "cartridge-lid.stl": {
+      "volume_mm3": 12968.33052082945,
+      "faces": 4320,
+      "watertight": true
+    },
+    "cartridge-panel.step": {
+      "volume_mm3": 1507.999999999592,
+      "valid": true
+    },
+    "cartridge-panel.stl": {
+      "volume_mm3": 1507.9999936863096,
+      "faces": 12,
+      "watertight": true
+    },
+    "organic-body.glb": {
+      "meshes": 3,
+      "faces": 4462
+    },
+    "organic-body.stl": {
+      "volume_mm3": 2608122.3111067056,
+      "faces": 4462,
+      "watertight": true
+    },
+    "organic-lid.glb": {
+      "meshes": 3,
+      "faces": 3382
+    },
+    "organic-lid.stl": {
+      "volume_mm3": 3310414.473994246,
+      "faces": 3382,
+      "watertight": true
+    },
+    "organic-pocket.glb": {
+      "meshes": 2,
+      "faces": 7332
+    },
+    "anchor-section.glb": {
+      "meshes": 4,
+      "faces": 2722,
+      "visual_section_only": true
+    }
+  }
+}

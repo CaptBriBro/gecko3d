@@ -1,0 +1,10 @@
+........................................................................ [ 88%]
+.........                                                                [100%]
+81 passed in 41.69s
+
+TypeScript mirato: exit 0
+
+> forma-maker-studio@2.19.0-dev.2 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

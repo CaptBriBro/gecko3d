@@ -1,0 +1,221 @@
+{
+  "id": "4fcc3294-e06c-4da3-a4df-9e79a916222e",
+  "name": "Portale faccia-faccia",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "cc499e3d-1b84-441a-8ded-4e427ed79547",
+      "name": "Parametric body",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "length": 50.0
+        },
+        "height": 34.0,
+        "features": [
+          {
+            "id": "376ae9a6-8189-4a51-b9c7-04891ee76a07",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 5.0,
+            "width": 38.0,
+            "length": 40.0,
+            "height": 30.0
+          },
+          {
+            "style": "portal",
+            "diameter": 6.0,
+            "width": 16.0,
+            "length": 12.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "id": "3ee941cc-972a-5932-8fb4-eab01fa37626",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia A",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                1.0,
+                0.5,
+                0.5294117647058824
+              ],
+              "normal": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "coupling_id": "13c4cb2d-9278-52f0-a2b2-5070d5e84097",
+            "role": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "643cdef8-a635-4875-844e-95d9c7fbebc3",
+      "name": "Parametric body",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        48.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 48.0,
+          "length": 50.0
+        },
+        "height": 34.0,
+        "features": [
+          {
+            "id": "da47babb-891c-4441-a30c-27631abf7ab4",
+            "enabled": true,
+            "label": null,
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 5.0,
+            "width": 38.0,
+            "length": 40.0,
+            "height": 30.0
+          },
+          {
+            "style": "portal",
+            "diameter": 6.0,
+            "width": 16.0,
+            "length": 12.0,
+            "depth": 2.0,
+            "clearance": 0.25,
+            "backing": 1.0,
+            "taper": 0.65,
+            "collar": 2.0,
+            "wall_a": 5.0,
+            "wall_b": 5.0,
+            "separation": 0.0,
+            "id": "a560b2b0-95c2-52b2-b9c6-a3f3000ede5b",
+            "enabled": true,
+            "label": "Giunzione faccia-faccia B",
+            "kind": "face_coupling",
+            "reference": {
+              "fractions": [
+                0.0,
+                0.5,
+                0.5294117647058824
+              ],
+              "normal": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "x_dir": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "coupling_id": "13c4cb2d-9278-52f0-a2b2-5070d5e84097",
+            "role": "b"
+          }
+        ]
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

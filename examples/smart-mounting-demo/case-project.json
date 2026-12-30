@@ -1,0 +1,322 @@
+{
+  "id": "696f0363-64c3-40d1-a604-a5cfe96b5268",
+  "name": "Studio montaggio verticale",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": true,
+  "package_poses": {
+    "module:v": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        18.0
+      ]
+    }
+  },
+  "components": [
+    {
+      "id": "v",
+      "name": "Scheda dimostrativa",
+      "width": 20.0,
+      "length": 30.0,
+      "height": 4.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [
+        {
+          "name": "USB",
+          "side": "right",
+          "offset": 0.0,
+          "width": 6.0,
+          "height": 3.0,
+          "bottom": 0.5,
+          "confirmed": true,
+          "evidence": null
+        }
+      ],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    },
+    {
+      "id": "b",
+      "name": "Batteria dimostrativa",
+      "width": 16.0,
+      "length": 12.0,
+      "height": 6.0,
+      "pcb_thickness": 1.0,
+      "source": "",
+      "verified": false,
+      "evidence": [],
+      "pins": [],
+      "ports": [],
+      "footprint": null,
+      "step_model": null,
+      "datasheet_ids": [],
+      "keepouts": [],
+      "package_recipe": null
+    }
+  ],
+  "instances": [
+    {
+      "id": "v",
+      "component_id": "v",
+      "label": "Scheda",
+      "x": 0.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    },
+    {
+      "id": "b",
+      "component_id": "b",
+      "label": "Batteria",
+      "x": -26.0,
+      "y": 0.0,
+      "rotation": 0,
+      "carrier": null,
+      "carrier_method": "pcb",
+      "cable_pins": [],
+      "internal_ports": [],
+      "placement_locked": false,
+      "elevation": 0.0
+    }
+  ],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "a59c5cfb-9bd1-5c9f-b179-d1b4606a5f1b",
+      "name": "Case spaziale · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -12.0,
+        -0.4000000000000008,
+        -3.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#759cb7",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "body",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "length": 24.8
+        },
+        "height": 40.2,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "auto-1b122ad7-5171-59de-8323-735738f6f4de",
+            "enabled": true,
+            "label": "Cavità studio 3D",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 52.0,
+            "length": 20.8,
+            "height": 38.300000000000004
+          },
+          {
+            "id": "auto-9ef2adc5-84d0-5cb0-b213-e61facc4bb17",
+            "enabled": true,
+            "label": "Appoggio module:v 1",
+            "kind": "box_add",
+            "x": 3.0999999999999996,
+            "y": -4.399999999999999,
+            "z": 1.95,
+            "width": 2.0,
+            "length": 3.800000000000004,
+            "height": 4.25
+          },
+          {
+            "id": "auto-08abb69c-6c17-5a05-93a5-6dded873eab7",
+            "enabled": true,
+            "label": "Appoggio module:v 2",
+            "kind": "box_add",
+            "x": 20.9,
+            "y": -4.399999999999999,
+            "z": 1.95,
+            "width": 2.0,
+            "length": 3.800000000000004,
+            "height": 4.25
+          },
+          {
+            "id": "auto-4ccfa4d9-a937-547a-a309-4c57bcbaecbb",
+            "enabled": true,
+            "label": "Appoggio module:b 1",
+            "kind": "box_add",
+            "x": -20.9,
+            "y": 0.4000000000000008,
+            "z": 1.95,
+            "width": 2.0,
+            "length": 11.8,
+            "height": 4.05
+          },
+          {
+            "id": "auto-68229d49-9bf7-5f9e-80f8-8f9ed67953af",
+            "enabled": true,
+            "label": "Appoggio module:b 2",
+            "kind": "box_add",
+            "x": -7.100000000000001,
+            "y": 0.4000000000000008,
+            "z": 1.95,
+            "width": 2.0,
+            "length": 11.8,
+            "height": 4.05
+          },
+          {
+            "id": "auto-f1602a1d-e730-56a1-b38b-bda86f9efa92",
+            "enabled": true,
+            "label": "Guida module:v 1",
+            "kind": "box_add",
+            "x": 12.0,
+            "y": -7.700000000000001,
+            "z": 1.95,
+            "width": 19.6,
+            "length": 2.0,
+            "height": 8.25
+          },
+          {
+            "id": "auto-ec07e69d-1cc4-5fa8-948d-4e745f2b8390",
+            "enabled": true,
+            "label": "Guida module:v 2",
+            "kind": "box_add",
+            "x": 12.0,
+            "y": -1.0999999999999974,
+            "z": 1.95,
+            "width": 19.6,
+            "length": 2.0,
+            "height": 8.25
+          },
+          {
+            "id": "auto-614048d8-a8d7-5a2e-a7c3-669319c4a6a6",
+            "enabled": true,
+            "label": "Apertura v/USB",
+            "kind": "box_cut",
+            "x": 27.0,
+            "y": -4.399999999999999,
+            "z": 17.8,
+            "width": 2.1000000000000014,
+            "length": 3.7999999999999994,
+            "height": 6.799999999999999
+          }
+        ]
+      }
+    },
+    {
+      "id": "04e7cadc-bf29-5062-9a1e-e833fb4be333",
+      "name": "Case spaziale · coperchio piano",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -12.0,
+        -0.4000000000000008,
+        37.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#a6c5d9",
+      "visible": true,
+      "cuts": [],
+      "generated_group": "enclosure",
+      "generated_role": "lid",
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 56.0,
+          "length": 24.8
+        },
+        "height": 2.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

@@ -1,0 +1,130 @@
+{
+  "before": {
+    "volume_mm3": 357.07963267948963,
+    "surface_mm2": 459.91148575128557,
+    "bounds_mm": [
+      20.0,
+      10.0,
+      2.0
+    ],
+    "body_id": "36b9a920-e5a3-4729-a8c7-7757c48beb45",
+    "solver": {
+      "entities": [
+        {
+          "kind": "segment",
+          "id": "bottom",
+          "start": [
+            -5.0,
+            0.0
+          ],
+          "end": [
+            5.0,
+            0.0
+          ]
+        },
+        {
+          "kind": "arc",
+          "id": "right",
+          "center": [
+            5.0,
+            5.0
+          ],
+          "radius": 5.0,
+          "start_angle": -90.0,
+          "sweep": 180.0
+        },
+        {
+          "kind": "segment",
+          "id": "top",
+          "start": [
+            5.0,
+            10.0
+          ],
+          "end": [
+            -5.0,
+            10.0
+          ]
+        },
+        {
+          "kind": "arc",
+          "id": "left",
+          "center": [
+            -5.0,
+            5.0
+          ],
+          "radius": 5.0,
+          "start_angle": 90.0,
+          "sweep": 180.0
+        }
+      ],
+      "degrees_of_freedom": 0,
+      "rank": 18,
+      "max_residual": 8.881784197001252e-16,
+      "fully_constrained": true
+    }
+  },
+  "after": {
+    "volume_mm3": 260.5309649148734,
+    "surface_mm2": 350.79644737231007,
+    "bounds_mm": [
+      18.0,
+      8.0,
+      2.0
+    ],
+    "body_id": "36b9a920-e5a3-4729-a8c7-7757c48beb45",
+    "solver": {
+      "entities": [
+        {
+          "kind": "segment",
+          "id": "bottom",
+          "start": [
+            -5.0,
+            3.1352358588884663e-30
+          ],
+          "end": [
+            5.000000000000001,
+            2.8744880578171758e-30
+          ]
+        },
+        {
+          "kind": "arc",
+          "id": "right",
+          "center": [
+            5.000000000000001,
+            4.0
+          ],
+          "radius": 4.0,
+          "start_angle": -90.0,
+          "sweep": 180.0
+        },
+        {
+          "kind": "segment",
+          "id": "top",
+          "start": [
+            5.000000000000001,
+            8.0
+          ],
+          "end": [
+            -5.0,
+            8.0
+          ]
+        },
+        {
+          "kind": "arc",
+          "id": "left",
+          "center": [
+            -5.0,
+            4.0
+          ],
+          "radius": 4.0,
+          "start_angle": 90.0,
+          "sweep": 180.00000000000003
+        }
+      ],
+      "degrees_of_freedom": 0,
+      "rank": 18,
+      "max_residual": 8.881784197001252e-16,
+      "fully_constrained": true
+    }
+  }
+}

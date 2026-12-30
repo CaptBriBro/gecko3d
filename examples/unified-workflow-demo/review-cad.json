@@ -1,0 +1,46 @@
+{
+  "plan_hash": "285bf523fb53467555e52f51c081ab8c099a94f60c1fa1a0f5ae9b352282f94a",
+  "approved_count": 0,
+  "total": 5,
+  "complete": false,
+  "completed": [],
+  "next": {
+    "id": "cad",
+    "title": "Riposiziona U2 e rigenera il case",
+    "project_from": "root",
+    "asset_from": null,
+    "after": [],
+    "project_state": "4b18d79522df567073f5149f4ea465b52e70ef6e235764eec77f5e8d0a6924c7",
+    "source_sha256": null,
+    "review": {
+      "review_hash": "79537b7c3a611d35aacdbe3b1f9c0b12010b760c0766a8653d0d08cfa809c0e2",
+      "kind": "project_patch",
+      "output": "project",
+      "report": {
+        "changes": [
+          "Sposta U2 · I²C: (12.0, 1.0, 0) → (22.0, 5.0, 90°)",
+          "Case · wall: 1.8 → 2.2",
+          "Rigenera corpo e coperchio parametrici"
+        ],
+        "result_hash": "a5d3137591af0127a142cce086476dbd372cdde88781b10a5f395b725a7e8def"
+      },
+      "warnings": [
+        "U1 · ESP32: specifiche da confermare.",
+        "U2 · I²C: specifiche da confermare.",
+        "6 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.",
+        "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+        "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+        "U1 · ESP32 USB-C: misura porta da verificare.",
+        "Controllare antenna, cavi, tolleranze e accessibilità prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano.",
+        "Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+        "2 componenti rappresentati con ingombri semplificati.",
+        "U1 · ESP32: specifiche non confermate.",
+        "U2 · I²C: specifiche non confermate."
+      ],
+      "blockers": [],
+      "note": "Controlli nominali del motore selezionato, non certificazione. Nessuna modifica persistente durante la revisione."
+    },
+    "approval_hash": "8fb72271062a85171c31c798dab5c6f4a7ea46618e0b5abaffbb5d66602ea612"
+  },
+  "note": "Revisione in memoria. Approvare questo nodo solo dopo aver esaminato il rapporto."
+}

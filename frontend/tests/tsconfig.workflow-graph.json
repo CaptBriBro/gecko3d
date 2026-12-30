@@ -1,0 +1,59 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "../.test-build-graph",
+    "baseUrl": "..",
+    "paths": {
+      "$lib/*": [
+        "src/lib/*"
+      ]
+    },
+    "resolveJsonModule": true,
+    "esModuleInterop": true
+  },
+  "files": [
+    "../src/lib/workflow/graph.ts",
+    "../src/lib/editor/meshCodec.ts",
+    "../src/lib/models/printBed.ts",
+    "../src/lib/workflow/inspector.ts",
+    "../src/lib/workflow/guide.ts",
+    "../src/lib/workflow/layout.ts",
+    "../src/lib/workflow/quickstart.ts",
+    "../src/lib/workflow/easykit.ts",
+    "../src/lib/workflow/easyElectronics.ts",
+    "../src/lib/workflow/easyEnclosure.ts",
+    "../src/lib/workflow/guidedDraft.ts",
+    "../src/lib/workflow/guidedBuild.ts",
+    "../src/lib/workflow/progressLoader.ts",
+    "../src/lib/workflow/brickPreview.ts",
+    "../src/lib/workflow/portableBackup.ts",
+    "../src/lib/workflow/projectBundle.ts",
+    "../src/lib/editor/studioMenu.ts",
+    "../src/lib/editor/inspectorHelpers.ts",
+    "../src/lib/editor/sketchCad.ts",
+    "../src/lib/editor/pythonAutocomplete.ts",
+    "../src/lib/editor/sceneCodegen.ts",
+    "../src/lib/editor/studioHistory.ts",
+    "../src/lib/editor/irisHelpers.ts",
+    "../src/lib/editor/mechanicalCatalog.ts",
+    "../src/lib/editor/sketchOps.ts",
+    "../src/lib/editor/facePlacement.ts",
+    "../src/lib/editor/groupHelpers.ts",
+    "../src/lib/editor/snap3d.ts",
+    "../src/lib/editor/tripoViews.ts",
+    "../src/lib/editor/organicPlacements.ts",
+    "../src/lib/editor/trackSim.ts",
+    "../src/lib/editor/castleStyles.ts",
+    "../src/lib/editor/trackHeights.ts",
+    "../src/lib/models/fits.ts",
+    "../src/lib/editor/robotPlan.ts", "../src/lib/editor/robotMotion.ts", "../src/lib/editor/robotCommands.ts",
+    "../src/lib/editor/scenePlacing.ts", "../src/lib/editor/sceneRails.ts", "../src/lib/editor/scenarioLayout.ts", "../src/lib/editor/cutDrawing.ts",
+    "../src/lib/editor/terrariumPlan.ts", "../src/lib/editor/sceneryFields.ts",
+    "../src/lib/editor/surfaceSnap.ts",
+    "../src/lib/editor/firmwarePlan.ts"
+  ]
+}

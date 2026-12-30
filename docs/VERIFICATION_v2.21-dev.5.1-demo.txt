@@ -1,0 +1,30 @@
+{
+  "organic-hex": {
+    "holes": 4,
+    "fraction": 0.022629284096168368
+  },
+  "organic-triangle": {
+    "holes": 17,
+    "fraction": 0.026502326261174578
+  },
+  "organic-variable": {
+    "holes": 1,
+    "fraction": 0.0035157804139364563
+  },
+  "ellipsoid-variable": {
+    "holes": 6,
+    "fraction": 0.028101808140184165
+  },
+  "cad-diamond": {
+    "holes": 6,
+    "fraction": 0.17639999999999995
+  },
+  "cad-triangle": {
+    "holes": 30,
+    "fraction": 0.2828350967469272
+  },
+  "cad-voronoi": {
+    "holes": 14,
+    "fraction": 0.21836365965031385
+  }
+}

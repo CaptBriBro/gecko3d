@@ -1,0 +1,229 @@
+{
+  "hinge": {
+    "source_sha256": "7e5425f4c07b02d66d56ba4e6f2e8845070a725d9eac714bb249be194a6eb7db",
+    "node": 3,
+    "parent": 1,
+    "mm_per_unit": 30,
+    "origin_mm": [
+      6.51947021484375,
+      6.507029235363007,
+      13.702789843082428
+    ],
+    "x_axis": [
+      0.010963310543982994,
+      0.0,
+      -0.9999399011050195
+    ],
+    "y_axis": [
+      -0.9999399011050195,
+      0.0,
+      -0.010963310543982994
+    ],
+    "z_axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "fallback_axis": false,
+    "pose": "rest",
+    "requested_angle_deg": 0.0,
+    "dimensions": {
+      "pin_diameter": 5.0,
+      "radial_clearance": 0.25,
+      "wall": 2.0,
+      "central_length": 10.0,
+      "knuckle_length": 6.0,
+      "axial_clearance": 0.3,
+      "leaf_length": 12.0,
+      "leaf_thickness": 3.0,
+      "mounting_diameter": 3.0
+    },
+    "parts": [
+      {
+        "name": "fixed",
+        "volume_mm3": 1369.7671379930307,
+        "world_bounds_mm": [
+          [
+            1.76947021484375,
+            -4.792970764636994,
+            8.952789843082428
+          ],
+          [
+            11.26947021484375,
+            17.807029235363007,
+            30.718213127683736
+          ]
+        ]
+      },
+      {
+        "name": "moving",
+        "volume_mm3": 812.4383232589167,
+        "world_bounds_mm": [
+          [
+            1.76947021484375,
+            1.5070292353630066,
+            -3.0626484662426243
+          ],
+          [
+            11.26947021484375,
+            11.507029235363007,
+            18.452789843082428
+          ]
+        ]
+      },
+      {
+        "name": "pin",
+        "volume_mm3": 482.4308218668826,
+        "world_bounds_mm": [
+          [
+            3.01947021484375,
+            -5.792970764636994,
+            10.202789843082428
+          ],
+          [
+            10.01947021484375,
+            17.81702923536301,
+            17.202789843082428
+          ]
+        ]
+      }
+    ],
+    "motion": {
+      "samples": [
+        {
+          "position": -90.0,
+          "interferences": []
+        },
+        {
+          "position": -75.0,
+          "interferences": []
+        },
+        {
+          "position": -60.0,
+          "interferences": []
+        },
+        {
+          "position": -45.0,
+          "interferences": []
+        },
+        {
+          "position": -30.0,
+          "interferences": []
+        },
+        {
+          "position": -15.0,
+          "interferences": []
+        },
+        {
+          "position": 0.0,
+          "interferences": []
+        },
+        {
+          "position": 15.0,
+          "interferences": []
+        },
+        {
+          "position": 30.0,
+          "interferences": []
+        },
+        {
+          "position": 45.0,
+          "interferences": []
+        },
+        {
+          "position": 60.0,
+          "interferences": []
+        },
+        {
+          "position": 75.0,
+          "interferences": []
+        },
+        {
+          "position": 90.0,
+          "interferences": []
+        }
+      ],
+      "clear_at_samples": true,
+      "note": "Controllo B-rep campionato, non certificazione continua o strutturale."
+    },
+    "attachment_verified": false,
+    "note": "Kit in posa zero: nessuna fusione/taglio sulla mesh, nessuna verifica di ancoraggio, collisioni con il modello, ritenzione del perno o resistenza."
+  },
+  "slider": {
+    "samples": [
+      {
+        "position": -15.0,
+        "interferences": []
+      },
+      {
+        "position": -10.0,
+        "interferences": []
+      },
+      {
+        "position": -5.0,
+        "interferences": []
+      },
+      {
+        "position": 0.0,
+        "interferences": []
+      },
+      {
+        "position": 5.0,
+        "interferences": []
+      },
+      {
+        "position": 10.0,
+        "interferences": []
+      },
+      {
+        "position": 15.0,
+        "interferences": []
+      }
+    ],
+    "clear_at_samples": true,
+    "note": "Controllo B-rep campionato, non certificazione continua o strutturale."
+  },
+  "reimport": {
+    "hinge/fixed": {
+      "step_valid": true,
+      "step_volume_mm3": 1369.7671379929095,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "stl_faces": 1648
+    },
+    "hinge/moving": {
+      "step_valid": true,
+      "step_volume_mm3": 812.4383232589373,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "stl_faces": 992
+    },
+    "hinge/pin": {
+      "step_valid": true,
+      "step_volume_mm3": 482.4308218668868,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "stl_faces": 668
+    },
+    "slider/rail": {
+      "step_valid": true,
+      "step_volume_mm3": 4957.945538976763,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "stl_faces": 28
+    },
+    "slider/carriage": {
+      "step_valid": true,
+      "step_volume_mm3": 1369.9999999999998,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "stl_faces": 20
+    }
+  },
+  "world_assembly_solids": 3,
+  "overlay": {
+    "mesh_nodes": 8,
+    "original_buffer_prefix_preserved": true,
+    "original_texture_preserved": true
+  }
+}

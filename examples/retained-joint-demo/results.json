@@ -1,0 +1,158 @@
+{
+  "plan": {
+    "offset": [
+      110.25,
+      0.0,
+      0
+    ],
+    "keys": [
+      {
+        "settings": {
+          "style": "dovetail",
+          "width": 10.0,
+          "depth": 7.0,
+          "flare": 2.0,
+          "height": 20.0,
+          "clearance": 0.25,
+          "grip_height": 3.0,
+          "grip_overhang": 5.0,
+          "retainer_diameter": 2.4,
+          "retainer_pilot": 1.8,
+          "retainer_depth": 3.0
+        },
+        "position": [
+          50.125,
+          -33.0,
+          10.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "insertion": "top"
+      },
+      {
+        "settings": {
+          "style": "dovetail",
+          "width": 10.0,
+          "depth": 7.0,
+          "flare": 2.0,
+          "height": 20.0,
+          "clearance": 0.25,
+          "grip_height": 3.0,
+          "grip_overhang": 5.0,
+          "retainer_diameter": 2.4,
+          "retainer_pilot": 1.8,
+          "retainer_depth": 3.0
+        },
+        "position": [
+          50.125,
+          33.0,
+          10.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "insertion": "top"
+      }
+    ],
+    "insertion_samples": 9,
+    "structural_only": false
+  },
+  "parts": {
+    "A-body": {
+      "volume_mm3": 90168.90658756859,
+      "step_volume_mm3": 90168.90658756334,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "A-lid": {
+      "volume_mm3": 13829.412843622957,
+      "step_volume_mm3": 13829.412843622471,
+      "position": [
+        0.0,
+        0.0,
+        27.5
+      ]
+    },
+    "A-gate_right": {
+      "volume_mm3": 836.9999999999986,
+      "step_volume_mm3": 837.000000000002,
+      "position": [
+        44.370000000000005,
+        0.0,
+        16.25
+      ]
+    },
+    "A-panel": {
+      "volume_mm3": 11808.0,
+      "step_volume_mm3": 11808.0,
+      "position": [
+        0.0,
+        0.0,
+        25.5
+      ]
+    },
+    "B-body": {
+      "volume_mm3": 102272.57405211803,
+      "step_volume_mm3": 102272.57405211935,
+      "position": [
+        110.25,
+        0.0,
+        0.0
+      ]
+    },
+    "B-lid": {
+      "volume_mm3": 15529.41284362296,
+      "step_volume_mm3": 15529.412843622986,
+      "position": [
+        110.25,
+        0.0,
+        27.5
+      ]
+    },
+    "B-gate_left": {
+      "volume_mm3": 837.0000000000052,
+      "step_volume_mm3": 837.0000000000055,
+      "position": [
+        65.53,
+        0.0,
+        16.25
+      ]
+    },
+    "B-panel": {
+      "volume_mm3": 15016.699999999999,
+      "step_volume_mm3": 15016.699999999999,
+      "position": [
+        110.25,
+        0.0,
+        25.5
+      ]
+    },
+    "K1-connector_key": {
+      "volume_mm3": 5101.713278945969,
+      "step_volume_mm3": 5101.713278946656,
+      "position": [
+        50.125,
+        -33.0,
+        10.0
+      ]
+    },
+    "K2-connector_key": {
+      "volume_mm3": 5101.713278945969,
+      "step_volume_mm3": 5101.713278946657,
+      "position": [
+        50.125,
+        33.0,
+        10.0
+      ]
+    }
+  },
+  "max_pair_intersection_mm3": 0
+}

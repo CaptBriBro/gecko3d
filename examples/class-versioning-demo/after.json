@@ -1,0 +1,313 @@
+{
+  "id": "abdbd009-3b59-4528-b22a-174372fa5a06",
+  "name": "Class versioning demo",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "95a464a4-b30a-496a-ba9d-3b3fed9a6516",
+      "name": "Plate",
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 8,
+        "height": 3
+      },
+      "position": [
+        0,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": []
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 10,
+        "depth": 8,
+        "height": 3
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "B / plate / Plate",
+      "id": "debe213a-9664-58f4-a9f3-b9c3d53b63cb",
+      "position": [
+        80.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "f87d1802-25b9-53a5-a047-d3e9b5ca5879"
+    },
+    {
+      "type": "box",
+      "params": {
+        "width": 24,
+        "depth": 8,
+        "height": 3
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#83b2d8",
+      "visible": true,
+      "cuts": [],
+      "name": "A / plate / Plate",
+      "id": "28bdcfef-3b31-56b7-91cb-6bbfee106d69",
+      "position": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "assembly_instance_id": "b0160fab-7c3c-5858-8e48-68ee8561091a"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "d5a67b29-f6e7-5089-9e96-ed8e1b34ef59",
+      "name": "Plate",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "snapshot",
+      "members": [
+        {
+          "type": "box",
+          "params": {
+            "width": 10,
+            "depth": 8,
+            "height": 3
+          },
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "color": "#83b2d8",
+          "visible": true,
+          "cuts": [],
+          "name": "Plate",
+          "id": "m1",
+          "position": [
+            0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "recipe": {},
+      "formulas": {},
+      "bindings": {
+        "m1_width": [
+          "members.m1.params.width"
+        ],
+        "m1_depth": [
+          "members.m1.params.depth"
+        ],
+        "m1_height": [
+          "members.m1.params.height"
+        ]
+      },
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "a4570dd9-395d-574d-b465-6b76f55f1645",
+      "name": "Unit",
+      "version": 2,
+      "predecessor_id": null,
+      "source": "composite",
+      "members": [],
+      "recipe": {},
+      "formulas": {
+        "out": "width"
+      },
+      "bindings": {},
+      "anchors": {},
+      "parameters": {
+        "width": 10,
+        "out": 0
+      },
+      "children": [
+        {
+          "id": "plate",
+          "template_id": "d5a67b29-f6e7-5089-9e96-ed8e1b34ef59",
+          "values": {},
+          "expressions": {
+            "m1_width": "out"
+          },
+          "location": {
+            "point": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "b7a2c1b7-1607-5fa8-bf23-551ffc2686a7",
+      "name": "UnitV2",
+      "version": 2,
+      "predecessor_id": "a4570dd9-395d-574d-b465-6b76f55f1645",
+      "source": "composite",
+      "members": [],
+      "recipe": {},
+      "formulas": {
+        "out": "width * 2"
+      },
+      "bindings": {},
+      "anchors": {},
+      "parameters": {
+        "width": 10,
+        "out": 0
+      },
+      "children": [
+        {
+          "id": "plate",
+          "template_id": "d5a67b29-f6e7-5089-9e96-ed8e1b34ef59",
+          "values": {},
+          "expressions": {
+            "m1_width": "out"
+          },
+          "location": {
+            "point": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "f87d1802-25b9-53a5-a047-d3e9b5ca5879",
+      "template_id": "a4570dd9-395d-574d-b465-6b76f55f1645",
+      "name": "B",
+      "values": {
+        "width": 10,
+        "out": 10
+      },
+      "location": [
+        80.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "debe213a-9664-58f4-a9f3-b9c3d53b63cb"
+      ],
+      "fingerprint": "bae3ca5e3036fee4541b3577d263ec90ea5e14b57c500a3a3d34077b903dae19",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "b0160fab-7c3c-5858-8e48-68ee8561091a",
+      "template_id": "b7a2c1b7-1607-5fa8-bf23-551ffc2686a7",
+      "name": "A",
+      "values": {
+        "width": 12,
+        "out": 24
+      },
+      "location": [
+        40.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "28bdcfef-3b31-56b7-91cb-6bbfee106d69"
+      ],
+      "fingerprint": "cb8f4212267ea6612f226fc9ba87af40aeb9c1ef9c70ceaf47d753e7b03083aa",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

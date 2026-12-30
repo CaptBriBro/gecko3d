@@ -1,0 +1,2018 @@
+{
+  "id": "97780031-514e-4023-b05b-3b0293a5cebd",
+  "name": "Due formicai sovrapposti",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "50d229a6-3055-5716-b557-b849328332e8",
+      "name": "Inferiore / Modulo · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "mixed",
+          "entities": [
+            {
+              "kind": "segment",
+              "id": "s0",
+              "start": [
+                -79.0,
+                -43.5
+              ],
+              "end": [
+                79.0,
+                -43.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a0",
+              "center": [
+                79.0,
+                -35.5
+              ],
+              "radius": 8.0,
+              "start_angle": -90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s1",
+              "start": [
+                87.0,
+                -35.5
+              ],
+              "end": [
+                87.0,
+                35.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a1",
+              "center": [
+                79.0,
+                35.5
+              ],
+              "radius": 8.0,
+              "start_angle": 0.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s2",
+              "start": [
+                79.0,
+                43.5
+              ],
+              "end": [
+                -79.0,
+                43.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a2",
+              "center": [
+                -79.0,
+                35.5
+              ],
+              "radius": 8.0,
+              "start_angle": 90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s3",
+              "start": [
+                -87.0,
+                35.5
+              ],
+              "end": [
+                -87.0,
+                -35.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a3",
+              "center": [
+                -79.0,
+                -35.5
+              ],
+              "radius": 8.0,
+              "start_angle": 180.0,
+              "sweep": 90.0
+            }
+          ],
+          "holes": [],
+          "constraints": []
+        },
+        "height": 26.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "15227349-1a79-50ac-9969-8a4383807ba5",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "oriented_extrude_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  3.0
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "x_dir": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "s0",
+                    "start": [
+                      -79.0,
+                      -39.0
+                    ],
+                    "end": [
+                      79.0,
+                      -39.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a0",
+                    "center": [
+                      79.0,
+                      -35.5
+                    ],
+                    "radius": 3.5,
+                    "start_angle": -90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s1",
+                    "start": [
+                      82.5,
+                      -35.5
+                    ],
+                    "end": [
+                      82.5,
+                      35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a1",
+                    "center": [
+                      79.0,
+                      35.5
+                    ],
+                    "radius": 3.5,
+                    "start_angle": 0.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s2",
+                    "start": [
+                      79.0,
+                      39.0
+                    ],
+                    "end": [
+                      -79.0,
+                      39.0
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a2",
+                    "center": [
+                      -79.0,
+                      35.5
+                    ],
+                    "radius": 3.5,
+                    "start_angle": 90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s3",
+                    "start": [
+                      -82.5,
+                      35.5
+                    ],
+                    "end": [
+                      -82.5,
+                      -35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a3",
+                    "center": [
+                      -79.0,
+                      -35.5
+                    ],
+                    "radius": 3.5,
+                    "start_angle": 180.0,
+                    "sweep": 90.0
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "height": 23.02,
+            "face_reference": null
+          },
+          {
+            "id": "c9f98f6d-7051-5b06-8cbb-d359de68b5df",
+            "enabled": true,
+            "label": "Materiale battuta coperchio",
+            "kind": "oriented_extrude_add",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  16.5
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "x_dir": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "s0",
+                    "start": [
+                      -79.0,
+                      -43.5
+                    ],
+                    "end": [
+                      79.0,
+                      -43.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a0",
+                    "center": [
+                      79.0,
+                      -35.5
+                    ],
+                    "radius": 8.0,
+                    "start_angle": -90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s1",
+                    "start": [
+                      87.0,
+                      -35.5
+                    ],
+                    "end": [
+                      87.0,
+                      35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a1",
+                    "center": [
+                      79.0,
+                      35.5
+                    ],
+                    "radius": 8.0,
+                    "start_angle": 0.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s2",
+                    "start": [
+                      79.0,
+                      43.5
+                    ],
+                    "end": [
+                      -79.0,
+                      43.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a2",
+                    "center": [
+                      -79.0,
+                      35.5
+                    ],
+                    "radius": 8.0,
+                    "start_angle": 90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s3",
+                    "start": [
+                      -87.0,
+                      35.5
+                    ],
+                    "end": [
+                      -87.0,
+                      -35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a3",
+                    "center": [
+                      -79.0,
+                      -35.5
+                    ],
+                    "radius": 8.0,
+                    "start_angle": 180.0,
+                    "sweep": 90.0
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "height": 9.5,
+            "face_reference": null
+          },
+          {
+            "id": "b8ed99f1-5730-564b-8578-62d346551443",
+            "enabled": true,
+            "label": "Apertura battuta coperchio",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 16.5,
+            "width": 141.1,
+            "length": 54.1,
+            "height": 9.52
+          },
+          {
+            "id": "6770a2e1-2e50-5e28-8b71-26f4fce4691b",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": -78.0,
+            "y": -35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "d6988f70-51f9-50ff-adb8-9e97326ffaf9",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": -26.0,
+            "y": -35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "adb71471-3d05-5eb1-a634-338e2fd8c05e",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 26.0,
+            "y": -35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "0b122c0c-b947-5853-9aa3-5c42541d6544",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 78.0,
+            "y": -35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "e0b4c4f3-1abb-596c-806d-a79138d51646",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": -78.0,
+            "y": 35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "132e821c-caef-5574-bfdb-fbe73896443f",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": -26.0,
+            "y": 35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "421ebaa8-def3-57e8-b993-5c5df09bff34",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 26.0,
+            "y": 35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "c10329d9-b8dc-5faf-8e91-2b33ebf70b44",
+            "enabled": true,
+            "label": "Colonnina vite",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 78.0,
+            "y": 35.51,
+            "z": 2.98,
+            "diameter": 8.0,
+            "height": 23.02
+          },
+          {
+            "id": "be1987bb-fc6f-5344-a26d-635e352293ad",
+            "enabled": true,
+            "label": "Paratia camera",
+            "kind": "box_add",
+            "x": -27.5,
+            "y": 0.0,
+            "z": 2.98,
+            "width": 2.0,
+            "length": 78.04,
+            "height": 23.02
+          },
+          {
+            "id": "db01a991-081b-5fb7-b20b-cdf60a3e3bc6",
+            "enabled": true,
+            "label": "Passaggio fra camere",
+            "kind": "box_cut",
+            "x": -27.5,
+            "y": 0.0,
+            "z": 2.98,
+            "width": 2.04,
+            "length": 8.0,
+            "height": 6.02
+          },
+          {
+            "id": "553f7d14-824a-594c-b285-c237368f1923",
+            "enabled": true,
+            "label": "Paratia camera",
+            "kind": "box_add",
+            "x": 27.5,
+            "y": 0.0,
+            "z": 2.98,
+            "width": 2.0,
+            "length": 78.04,
+            "height": 23.02
+          },
+          {
+            "id": "63fc43dc-7243-516d-8f1f-4a8bf55c66d0",
+            "enabled": true,
+            "label": "Passaggio fra camere",
+            "kind": "box_cut",
+            "x": 27.5,
+            "y": 0.0,
+            "z": 2.98,
+            "width": 2.04,
+            "length": 8.0,
+            "height": 6.02
+          },
+          {
+            "id": "3ca79e02-045c-5c77-8dd8-8d7d55849092",
+            "enabled": true,
+            "label": "Scasso superiore coperchio",
+            "kind": "oriented_extrude_cut",
+            "section": {
+              "plane": {
+                "origin": [
+                  0.0,
+                  0.0,
+                  22.5
+                ],
+                "normal": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "x_dir": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "profile": {
+                "kind": "mixed",
+                "entities": [
+                  {
+                    "kind": "segment",
+                    "id": "s0",
+                    "start": [
+                      -79.0,
+                      -42.3
+                    ],
+                    "end": [
+                      79.0,
+                      -42.3
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a0",
+                    "center": [
+                      79.0,
+                      -35.5
+                    ],
+                    "radius": 6.8,
+                    "start_angle": -90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s1",
+                    "start": [
+                      85.8,
+                      -35.5
+                    ],
+                    "end": [
+                      85.8,
+                      35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a1",
+                    "center": [
+                      79.0,
+                      35.5
+                    ],
+                    "radius": 6.8,
+                    "start_angle": 0.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s2",
+                    "start": [
+                      79.0,
+                      42.3
+                    ],
+                    "end": [
+                      -79.0,
+                      42.3
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a2",
+                    "center": [
+                      -79.0,
+                      35.5
+                    ],
+                    "radius": 6.8,
+                    "start_angle": 90.0,
+                    "sweep": 90.0
+                  },
+                  {
+                    "kind": "segment",
+                    "id": "s3",
+                    "start": [
+                      -85.8,
+                      35.5
+                    ],
+                    "end": [
+                      -85.8,
+                      -35.5
+                    ]
+                  },
+                  {
+                    "kind": "arc",
+                    "id": "a3",
+                    "center": [
+                      -79.0,
+                      -35.5
+                    ],
+                    "radius": 6.8,
+                    "start_angle": 180.0,
+                    "sweep": 90.0
+                  }
+                ],
+                "holes": [],
+                "constraints": []
+              }
+            },
+            "height": 3.52,
+            "face_reference": null
+          },
+          {
+            "id": "a8401817-abc2-5870-b8fe-d0822cd492e8",
+            "enabled": true,
+            "label": "Guida incassata pannello",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 20.5,
+            "width": 150.5,
+            "length": 63.5,
+            "height": 5.52
+          },
+          {
+            "id": "f05a06df-01c2-51ea-93b1-6a62527db284",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -78.0,
+            "y": -35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "c0911777-caac-5349-9dc2-a4f3fd047148",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.0,
+            "y": -35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "094c6c44-5cc1-5a0d-a743-222c4307eeaf",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.0,
+            "y": -35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "f6fd9512-58ad-56c8-ab1b-6d6e35bf45e8",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 78.0,
+            "y": -35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "5502556f-b15d-5fcb-94d0-0404d603586b",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -78.0,
+            "y": 35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "1b4dffd4-d9f2-5aa9-a8df-7c10e7f48052",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.0,
+            "y": 35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "f2627d45-9fbf-5324-add9-0088854014ee",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.0,
+            "y": 35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          },
+          {
+            "id": "6d728d29-dfe7-5055-834a-f2e29e5032b2",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 78.0,
+            "y": 35.51,
+            "z": 16.5,
+            "diameter": 2.2,
+            "height": 6.02
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "e358168d-11a5-55b7-a0a4-434c28209eb0"
+    },
+    {
+      "id": "0b32b929-f56c-5b7f-a76c-4277162cd666",
+      "name": "Inferiore / Modulo · cornice",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d5e0e5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "mixed",
+          "entities": [
+            {
+              "kind": "segment",
+              "id": "s0",
+              "start": [
+                -79.0,
+                -42.05
+              ],
+              "end": [
+                79.0,
+                -42.05
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a0",
+              "center": [
+                79.0,
+                -35.5
+              ],
+              "radius": 6.55,
+              "start_angle": -90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s1",
+              "start": [
+                85.55,
+                -35.5
+              ],
+              "end": [
+                85.55,
+                35.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a1",
+              "center": [
+                79.0,
+                35.5
+              ],
+              "radius": 6.55,
+              "start_angle": 0.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s2",
+              "start": [
+                79.0,
+                42.05
+              ],
+              "end": [
+                -79.0,
+                42.05
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a2",
+              "center": [
+                -79.0,
+                35.5
+              ],
+              "radius": 6.55,
+              "start_angle": 90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s3",
+              "start": [
+                -85.55,
+                35.5
+              ],
+              "end": [
+                -85.55,
+                -35.5
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a3",
+              "center": [
+                -79.0,
+                -35.5
+              ],
+              "radius": 6.55,
+              "start_angle": 180.0,
+              "sweep": 90.0
+            }
+          ],
+          "holes": [],
+          "constraints": []
+        },
+        "height": 3.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "d230a7af-dd97-50a6-b1d2-eecaa1a2b699",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -78.0,
+            "y": -35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "7078fda6-de03-5f15-bfad-d9d49a7cc2ed",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.0,
+            "y": -35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "da2d1d2a-2e53-52dd-aa81-db0960b03afd",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.0,
+            "y": -35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "5745cb44-149e-5db7-a0f7-28115744fd84",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 78.0,
+            "y": -35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "a1bc7798-b9e0-59d9-9980-a064cbd3cce3",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -78.0,
+            "y": 35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "e799aeb6-0343-599b-895f-01972df993ca",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -26.0,
+            "y": 35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "290b0f9b-92f3-5f21-afce-d6225cd1580a",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 26.0,
+            "y": 35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "5f69cfdf-dbd3-57ea-b2fa-b29c21f9183c",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 78.0,
+            "y": 35.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.54
+          },
+          {
+            "id": "0449ecb3-6517-5f08-aa99-205fb1c56e36",
+            "enabled": true,
+            "label": "Finestra cornice",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 141.1,
+            "length": 54.1,
+            "height": 3.54
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          22.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "e358168d-11a5-55b7-a0a4-434c28209eb0"
+    },
+    {
+      "id": "2789402e-c69f-5ad1-ad4a-636369ee66f0",
+      "name": "Inferiore / Pannello intermedio (lastra)",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0.0,
+        0.0,
+        20.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#9fc9d9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 150.0,
+          "length": 63.0
+        },
+        "height": 2.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "b0d079f8-b115-5439-acc5-1b6655c06e8a",
+            "enabled": true,
+            "label": "Attacco Z upper 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -45.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 14.0,
+            "height": 2.04
+          }
+        ]
+      },
+      "mechanical_role": "panel",
+      "assembly_pose": {
+        "position": [
+          0.0,
+          0.0,
+          20.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "e358168d-11a5-55b7-a0a4-434c28209eb0"
+    },
+    {
+      "id": "87a0c248-2623-594d-9db7-b6b61958daaa",
+      "name": "Superiore / Modulo · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -35.0,
+        0.0,
+        32.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 80.0
+        },
+        "height": 30.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "9b473f77-0635-5b63-af9e-d673cbb594f6",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "width": 92.0,
+            "length": 72.0,
+            "height": 27.02
+          },
+          {
+            "id": "650c8bed-4811-5238-858d-959e3b16a195",
+            "enabled": true,
+            "label": "Bordo interno coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": -32.51,
+            "z": 26.0,
+            "width": 92.04,
+            "length": 7.02,
+            "height": 4.0
+          },
+          {
+            "id": "ddc2017f-08f8-5328-be7e-3790f5129cfe",
+            "enabled": true,
+            "label": "Bordo interno coperchio",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 32.51,
+            "z": 26.0,
+            "width": 92.04,
+            "length": 7.02,
+            "height": 4.0
+          },
+          {
+            "id": "e3fba480-f679-57ae-a3b2-af248748dc7f",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": -32.51,
+            "z": 26.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "5b8dcae5-99c1-5ea7-90b5-ca12cbf1ef29",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": -32.51,
+            "z": 26.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "aa8716bc-1b67-5870-8201-1d8b6da386f1",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": 32.51,
+            "z": 26.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "cdd472d9-b9d6-504e-bc0a-b9382c330096",
+            "enabled": true,
+            "label": "Pilota vite",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": 32.51,
+            "z": 26.8,
+            "diameter": 2.2,
+            "height": 3.22
+          },
+          {
+            "id": "15b0c9de-455c-5bcd-a1b7-e1a5a47e7a97",
+            "enabled": true,
+            "label": "Attacco Z lower 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -10.0,
+            "y": 0.0,
+            "z": -0.02,
+            "diameter": 16.0,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          -35.0,
+          0.0,
+          32.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3e95658d-bf01-5598-97ab-0adb298a10e2"
+    },
+    {
+      "id": "c8f92c2d-c631-50c6-b6c2-855067f0c7a7",
+      "name": "Superiore / Modulo · coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -35.0,
+        0.0,
+        62.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d5e0e5",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 100.0,
+          "length": 80.0
+        },
+        "height": 3.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "14314a37-0e37-55a0-9f81-1f04092b7c19",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": -32.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "a524ec15-53f7-599f-9bef-9ea2c3200a8c",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": -32.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "8902e1e1-0a9c-5bec-bfb9-a3d9e6941622",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -41.0,
+            "y": 32.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          },
+          {
+            "id": "691267fa-c779-5abd-9f4b-377430a8ea10",
+            "enabled": true,
+            "label": "Foro coperchio",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 41.0,
+            "y": 32.51,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 3.04
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          -35.0,
+          0.0,
+          62.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "3e95658d-bf01-5598-97ab-0adb298a10e2"
+    },
+    {
+      "id": "8fb6b866-8d01-584a-9d98-c453b6fc11ff",
+      "name": "Raccordo / Raccordo passante a doppio innesto",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -45.0,
+        0.0,
+        22.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#d6a044",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "radius": 10.0
+        },
+        "height": 10.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "d844a992-6d94-5d03-8d7a-95b29ce2d0eb",
+            "enabled": true,
+            "label": "Innesto inferiore",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -2.0,
+            "diameter": 13.5,
+            "height": 2.02
+          },
+          {
+            "id": "67258abc-e59e-5c75-9e4c-110afab3999f",
+            "enabled": true,
+            "label": "Innesto superiore",
+            "kind": "cylinder_add",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 9.98,
+            "diameter": 15.5,
+            "height": 2.02
+          },
+          {
+            "id": "bac27888-cc53-5d47-8f33-9859fa5d789a",
+            "enabled": true,
+            "label": "Luce passante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -2.02,
+            "diameter": 9.0,
+            "height": 14.04
+          }
+        ]
+      },
+      "mechanical_role": "adapter",
+      "assembly_pose": {
+        "position": [
+          -45.0,
+          0.0,
+          22.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "assembly_instance_id": "455c3c0c-2f5b-5aed-9418-c0158fc8243d"
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [
+    {
+      "id": "8218eaf3-1dee-5590-ac30-f9570c1372a3",
+      "name": "ModuloInferiore",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "modular_nest",
+        "width": 174.0,
+        "length": 87.0,
+        "height": 26.0,
+        "wall": 4.5,
+        "floor": 3.0,
+        "lid": 3.5,
+        "corner_radius": 8.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": [
+          {
+            "face": "upper",
+            "x": -45.0,
+            "y": 0.0,
+            "diameter": 14.0
+          }
+        ],
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 4,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 12.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 15.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "647f433f-1c98-55ae-858a-a8f672b1012c",
+      "name": "ModuloSuperiore",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "modular_nest",
+        "width": 100.0,
+        "length": 80.0,
+        "height": 30.0,
+        "wall": 4.0,
+        "floor": 3.0,
+        "lid": 3.0,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "chamber_widths": null,
+        "chamber_splits": null,
+        "chamber_passages": null,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "grid_x_splits": null,
+        "grid_y_splits": null,
+        "grid_edges": null,
+        "free_walls": null,
+        "side_rails": null,
+        "vertical_ports": [
+          {
+            "face": "lower",
+            "x": -10.0,
+            "y": 0.0,
+            "diameter": 16.0
+          }
+        ],
+        "side_cartridges": null,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "floor_levels": null,
+        "path_walls": null,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "lid_holes": null,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    },
+    {
+      "id": "f1d544e1-940d-54e8-bc8f-f55d852a995b",
+      "name": "Raccordo",
+      "version": 1,
+      "predecessor_id": null,
+      "source": "generator",
+      "members": [],
+      "recipe": {
+        "kind": "tube_adapter",
+        "lower_diameter": 14.0,
+        "upper_diameter": 16.0,
+        "bore": 9.0,
+        "lower_insert": 2.0,
+        "upper_insert": 2.0,
+        "bridge_height": 10.0,
+        "flange_margin": 2.0,
+        "clearance": 0.25,
+        "layout": "assembly"
+      },
+      "formulas": {},
+      "bindings": {},
+      "anchors": {},
+      "parameters": {},
+      "children": []
+    }
+  ],
+  "cad_assembly_instances": [
+    {
+      "id": "e358168d-11a5-55b7-a0a4-434c28209eb0",
+      "template_id": "8218eaf3-1dee-5590-ac30-f9570c1372a3",
+      "name": "Inferiore",
+      "values": {
+        "width": 174.0,
+        "length": 87.0,
+        "height": 26.0,
+        "wall": 4.5,
+        "floor": 3.0,
+        "lid": 3.5,
+        "corner_radius": 8.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 3,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "boss",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "screw_count": 4,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "frame",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 12.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 15.0,
+        "layout": "assembly"
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "50d229a6-3055-5716-b557-b849328332e8",
+        "0b32b929-f56c-5b7f-a76c-4277162cd666",
+        "2789402e-c69f-5ad1-ad4a-636369ee66f0"
+      ],
+      "fingerprint": "62986a4accf59f35b29e5093e971f6440eeb0c5c39378b08902d302a68a1662f",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "3e95658d-bf01-5598-97ab-0adb298a10e2",
+      "template_id": "647f433f-1c98-55ae-858a-a8f672b1012c",
+      "name": "Superiore",
+      "values": {
+        "width": 100.0,
+        "length": 80.0,
+        "height": 30.0,
+        "wall": 4.0,
+        "floor": 3.0,
+        "lid": 3.0,
+        "corner_radius": 0.0,
+        "inner_corner_radius": -1.0,
+        "opening_width": 12.0,
+        "opening_height": 8.0,
+        "left_offset": 0.0,
+        "right_offset": 0.0,
+        "left_bottom": 8.0,
+        "right_bottom": 8.0,
+        "overlap_depth": 7.0,
+        "collar": 2.4,
+        "clearance": 0.25,
+        "gate_thickness": 1.8,
+        "gate_overlap": 1.5,
+        "gate_rail": 1.5,
+        "gate_grip": 5.0,
+        "left_enabled": false,
+        "right_enabled": false,
+        "top_enabled": false,
+        "bottom_enabled": false,
+        "top_offset": 0.0,
+        "bottom_offset": 0.0,
+        "top_bottom": 8.0,
+        "bottom_bottom": 8.0,
+        "top_open": false,
+        "bottom_open": false,
+        "left_open": false,
+        "right_open": false,
+        "lock_screw": true,
+        "lock_diameter": 2.4,
+        "lock_pilot": 1.8,
+        "lock_depth": 1.5,
+        "chambers": 1,
+        "chamber_mode": "straight",
+        "maze_offset": 12.0,
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "stack_posts": false,
+        "stack_top": true,
+        "stack_bottom": true,
+        "stack_post_diameter": 12.0,
+        "stack_pin_diameter": 6.0,
+        "stack_pin_length": 5.0,
+        "stack_socket_depth": 7.0,
+        "stack_offset_y": 18.0,
+        "stack_gap": 3.0,
+        "hydration_enabled": false,
+        "hydration_x": 0.0,
+        "hydration_y": 0.0,
+        "hydration_width": 25.0,
+        "hydration_length": 18.0,
+        "hydration_height": 10.0,
+        "hydration_wall": 1.5,
+        "hydration_floor": 2.0,
+        "hydration_plate": 1.5,
+        "hydration_hole": 2.0,
+        "hydration_holes": 3,
+        "chamber_wall": 2.0,
+        "passage_width": 8.0,
+        "passage_height": 6.0,
+        "passage_offset": 0.0,
+        "rim_width": 7.0,
+        "rim_thickness": 4.0,
+        "screw_style": "rail",
+        "screw_boss_diameter": 8.0,
+        "screw_pilot_depth": 6.0,
+        "screw_count": 2,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "screw_edge": 9.0,
+        "lid_mode": "surface",
+        "lid_recess_depth": -1.0,
+        "lid_rim": 1.2,
+        "lid_fit_clearance": 0.25,
+        "lid_support_thickness": 4.0,
+        "panel_thickness": 2.0,
+        "panel_fit_clearance": -1.0,
+        "panel_inset": 10.0,
+        "panel_gap": 0.0,
+        "panel_support_overlap": 1.5,
+        "frame_width": 14.0,
+        "layout": "assembly"
+      },
+      "location": [
+        -35.0,
+        0.0,
+        32.5
+      ],
+      "members": [
+        "87a0c248-2623-594d-9db7-b6b61958daaa",
+        "c8f92c2d-c631-50c6-b6c2-855067f0c7a7"
+      ],
+      "fingerprint": "b132c34f26421080177f10d27a47bbe7b19a0e87d4248ade584d57a52fbea57f",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    },
+    {
+      "id": "455c3c0c-2f5b-5aed-9418-c0158fc8243d",
+      "template_id": "f1d544e1-940d-54e8-bc8f-f55d852a995b",
+      "name": "Raccordo",
+      "values": {
+        "lower_diameter": 14.0,
+        "upper_diameter": 16.0,
+        "bore": 9.0,
+        "lower_insert": 2.0,
+        "upper_insert": 2.0,
+        "bridge_height": 10.0,
+        "flange_margin": 2.0,
+        "clearance": 0.25,
+        "layout": "assembly"
+      },
+      "location": [
+        -45.0,
+        0.0,
+        22.5
+      ],
+      "members": [
+        "8fb6b866-8d01-584a-9d98-c453b6fc11ff"
+      ],
+      "fingerprint": "cdce9e7d5b9a1aee8a1391cedf12bcb53ba028cb9625b08e6aa4c64cc9cf1a8a",
+      "parent": null,
+      "slider": null,
+      "revolute": null,
+      "gear_coupling": null,
+      "mate": null,
+      "parameter_links": {}
+    }
+  ],
+  "assistant_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "box": {
+    "parts": {
+      "box-01-body": {
+        "volume_mm3": 79177.86593472697,
+        "step_volume_mm3": 79177.8659347282
+      },
+      "box-02-lid": {
+        "volume_mm3": 26042.08071390171,
+        "step_volume_mm3": 26042.080713901832
+      },
+      "box-03-port_plug_upper_0": {
+        "volume_mm3": 1178.9401714923636,
+        "step_volume_mm3": 1178.9401714923963
+      },
+      "box-04-port_plug_lower_1": {
+        "volume_mm3": 1121.6846453806895,
+        "step_volume_mm3": 1121.684645380721
+      },
+      "box-05-gasket": {
+        "volume_mm3": 589.348667764616,
+        "step_volume_mm3": 589.348667764629
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "nest": {
+    "parts": {
+      "nest-01-body": {
+        "volume_mm3": 69777.72145582784,
+        "step_volume_mm3": 69777.72145582785
+      },
+      "nest-02-lid": {
+        "volume_mm3": 15741.325228068103,
+        "step_volume_mm3": 15741.325228068106
+      },
+      "nest-03-gate_left": {
+        "volume_mm3": 729.0000000000002,
+        "step_volume_mm3": 728.9999999999987
+      },
+      "nest-04-gate_right": {
+        "volume_mm3": 728.9999999999989,
+        "step_volume_mm3": 729.0000000000016
+      },
+      "nest-05-gasket": {
+        "volume_mm3": 547.2000000000003,
+        "step_volume_mm3": 547.2000000000003
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "grille": {
+    "parts": {
+      "grille-01-vent_grille": {
+        "volume_mm3": 4770.320364908965,
+        "step_volume_mm3": 4770.3203649091
+      },
+      "grille-02-retaining_frame": {
+        "volume_mm3": 3251.490273681722,
+        "step_volume_mm3": 3251.4902736817185
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  },
+  "ecad": {
+    "parts": {
+      "ecad-01-body": {
+        "volume_mm3": 22634.13325637108,
+        "step_volume_mm3": 22634.13325637115
+      },
+      "ecad-02-lid": {
+        "volume_mm3": 9934.938832269685,
+        "step_volume_mm3": 9934.938832269683
+      },
+      "ecad-03-gasket": {
+        "volume_mm3": 378.07200000000057,
+        "step_volume_mm3": 378.07200000000114
+      }
+    },
+    "max_pair_intersection_mm3": 0.0
+  }
+}

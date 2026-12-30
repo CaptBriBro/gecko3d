@@ -1,0 +1,31 @@
+{
+  "message": "Tubo: Ø interno 4 mm, parete 2 mm, raggio 10 mm, punti 0/0/0, 30/0/0, 30/30/0.",
+  "questions": [],
+  "warnings": [],
+  "action": {
+    "kind": "bent_tube",
+    "options": {
+      "points_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          0.0
+        ]
+      ],
+      "inner_diameter_mm": 4.0,
+      "wall_mm": 2.0,
+      "bend_radius_mm": 10.0,
+      "separation_mm": 2.0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+Sessione nuovi test (PYTHONPATH=/tmp/forma218shim:backend, SQLModel=BaseModel)
+...............                                                          [100%]
+15 passed in 5.87s
+
+Sessione regressione: test_nest_accessories.py test_tower_nest.py test_modular_nest.py
+.....................................                                    [100%]
+37 passed in 43.78s
+
+Esempio STEP
+A-body verified
+A-lid verified
+A-gate_right verified
+A-panel verified
+B-body verified
+B-lid verified
+B-gate_left verified
+B-panel verified
+K1-connector_key verified
+K2-connector_key verified
+
+TypeScript mirato: exit 0
+
+SvelteKit check (bloccato)
+
+> forma-maker-studio@2.19.0-dev.16 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

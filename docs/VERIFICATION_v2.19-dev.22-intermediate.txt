@@ -1,0 +1,42 @@
+...F.....                                                                [100%]
+=================================== FAILURES ===================================
+___________________________ test_occupied_and_tamper ___________________________
+
+    def test_occupied_and_tamper():
+        b,cad=kit();C=cad.define_assembly_generator('Box','box_closure',**BOX,vertical_ports=PORTS);a=C(name='A');c=C(name='B',location=(300,0,0));d=C(name='C',location=(600,0,0));c.mate_vertical(a,ADAPTER)
+        before=deepcopy(b.export())
+        with pytest.raises(ValueError,match='Attacco modulo già occupato'):d.mate_vertical(a,ADAPTER)
+        assert b.export()==before
+        with pytest.raises(ValueError,match='Ciclo'):a.mate_vertical(c,ADAPTER)
+        assert b.export()==before
+        p=deepcopy(before['project']);next(i for i in p['cad_assembly_instances'] if i['id']==c.id)['location'][2]+=1
+>       with pytest.raises(ValueError,match='Posizione modulo incoerente'):Project.model_validate(p)
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for Project
+E         Value error, Posizione corpo modulo incoerente [type=value_error, input_value={'id': '3df732d7-885b-40e...'assistant_history': []}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+tests/test_persistent_xyz.py:52: ValidationError
+
+During handling of the above exception, another exception occurred:
+
+    def test_occupied_and_tamper():
+        b,cad=kit();C=cad.define_assembly_generator('Box','box_closure',**BOX,vertical_ports=PORTS);a=C(name='A');c=C(name='B',location=(300,0,0));d=C(name='C',location=(600,0,0));c.mate_vertical(a,ADAPTER)
+        before=deepcopy(b.export())
+        with pytest.raises(ValueError,match='Attacco modulo già occupato'):d.mate_vertical(a,ADAPTER)
+        assert b.export()==before
+        with pytest.raises(ValueError,match='Ciclo'):a.mate_vertical(c,ADAPTER)
+        assert b.export()==before
+        p=deepcopy(before['project']);next(i for i in p['cad_assembly_instances'] if i['id']==c.id)['location'][2]+=1
+>       with pytest.raises(ValueError,match='Posizione modulo incoerente'):Project.model_validate(p)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'Posizione modulo incoerente'
+E         Actual message: "1 validation error for Project\n  Value error, Posizione corpo modulo incoerente [type=value_error, input_value={'id': '3df732d7-885b-40e...'assistant_history': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+
+tests/test_persistent_xyz.py:52: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_persistent_xyz.py::test_occupied_and_tamper - AssertionError: Regex pattern did not match.
+  Expected regex: 'Posizione modulo incoerente'
+  Actual message: "1 validation error for Project\n  Value error, Posizione corpo modulo incoerente [type=value_error, input_value={'id': '3df732d7-885b-40e...'assistant_history': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+1 failed, 8 passed in 67.67s (0:01:07)

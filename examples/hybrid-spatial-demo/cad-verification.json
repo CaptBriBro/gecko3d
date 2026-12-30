@@ -1,0 +1,15 @@
+{
+  "parts": [
+    {
+      "part": "body",
+      "volume_mm3": 19298.40766706347,
+      "step_volume_mm3": 19298.407667042076
+    },
+    {
+      "part": "lid",
+      "volume_mm3": 4251.017760824505,
+      "step_volume_mm3": 4251.017760823139
+    }
+  ],
+  "intersection_mm3": 0.0
+}

@@ -1,0 +1,12 @@
+# Forma Maker Studio v1.4.2 — verification
+
+## Executed
+
+- 89 tests passed, process exit 0 (48.50 s) via `PYTHONPATH=/tmp/forma-v08-test:$PWD PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OMP_NUM_THREADS=1 timeout 150 python -m pytest -q --ignore=tests/test_api.py` from `backend/`. This external, test-only SQLModel substitute exposes Pydantic BaseModel for non-table models; it is not shipped. CadQuery/OpenCascade, PyMuPDF, Shapely and the Python subprocess are real. Six additional assembly class tests cover copy independence, boolean remapping, portable definition import, JSON roundtrip, parent translation, cycle rejection, manual edit detection, external dependencies, Python reopening and structured AI parity, native iris topology changes, delete and clear.
+- 45 Svelte files compiled individually, zero compiler errors or warnings (not a complete TypeScript/SvelteKit build). Python syntax compilation passed.
+- `examples/assembly-class-demo/create_instances.py` executed using the actual `CadService.script` subprocess: two independent irises (4 blades/20 members; 6 blades/28 members), one two-part gear pair; child follows parent translation. All 50 B-rep members valid and positive volume. Two compound STEP exports generated. `geometry-report.json` records results. Preview derived from actual tessellated solids with an illustrative Z explosion, not a browser screenshot.
+- Real SQLModel API test `test_assembly_class_persistence_and_python` added to `tests/test_api.py`, pending actual dependencies. Existing `verify.sh` and CI remain available.
+
+## Limitations / pending
+
+SQLModel is unavailable in this execution environment; the full FastAPI composition root, SQLModel database persistence, SvelteKit typecheck/build and browser E2E are not verified. No actual LLM provider was called. Native recipes support iris, gear and motor mount; other solids can be grouped as snapshots, but split-dependent pieces and electrical references are excluded. Generator snapshots do not preserve arbitrary edits to original generated parts if native recipe reuse is enabled. Instances use independent values; no live inheritance or equations. Parent links propagate XYZ translation only; no joint, rotation or collision solver. Direct member changes are detected and block regeneration; detach to preserve such edits. Copy does not copy child groups. Maximum 150 scene objects. Iris kinematics and physical print/assembly remain unvalidated. Python execution is trusted-local only, not a multiuser sandbox.

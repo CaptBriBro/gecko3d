@@ -1,0 +1,44 @@
+{
+  "hatch_closed": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 2,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  },
+  "hatch_open": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 2,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  },
+  "hatch_tilted": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 2,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  },
+  "machining": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 0,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  },
+  "box_closed": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 2,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  },
+  "box_open": {
+    "issues": [],
+    "complete": true,
+    "tested_pairs": 2,
+    "skipped": [],
+    "minimum_clearance_mm": 0.0
+  }
+}

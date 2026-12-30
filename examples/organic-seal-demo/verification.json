@@ -1,0 +1,90 @@
+{
+  "seal/organic-body.glb": {
+    "meshes": 5,
+    "faces": 4926
+  },
+  "seal/organic-lid.stl": {
+    "closed": true,
+    "volume_mm3": 3310126.475599403,
+    "faces": 3430
+  },
+  "seal/organic-body.stl": {
+    "closed": true,
+    "volume_mm3": 2605318.381018615,
+    "faces": 4926
+  },
+  "seal/sealed-gland.glb": {
+    "meshes": 4,
+    "faces": 7780
+  },
+  "seal/organic-lid.glb": {
+    "meshes": 4,
+    "faces": 3430
+  },
+  "seal/REFERENCE-only.glb": {
+    "meshes": 18,
+    "faces": 13606
+  },
+  "seal/REFERENCE-gasket/gasket-installed-proxy.stl": {
+    "closed": true,
+    "volume_mm3": 2250.0001541957026,
+    "faces": 32
+  },
+  "seal/REFERENCE-gasket/gasket-free.stl": {
+    "closed": true,
+    "volume_mm3": 2250.000229670841,
+    "faces": 32
+  },
+  "seal/REFERENCE-gasket/gasket-installed-proxy.step": {
+    "valid": true,
+    "volume_mm3": 2249.999999998837
+  },
+  "seal/REFERENCE-gasket/gasket-free.step": {
+    "valid": true,
+    "volume_mm3": 2249.999999998936
+  },
+  "seal/cartridge/cartridge-body.step": {
+    "valid": true,
+    "volume_mm3": 53436.673153975906
+  },
+  "seal/cartridge/cartridge-panel.step": {
+    "valid": true,
+    "volume_mm3": 1507.999999999592
+  },
+  "seal/cartridge/cartridge-body.stl": {
+    "closed": true,
+    "volume_mm3": 53431.5477543417,
+    "faces": 8460
+  },
+  "seal/cartridge/cartridge-panel.stl": {
+    "closed": true,
+    "volume_mm3": 1507.9999936863096,
+    "faces": 12
+  },
+  "seal/cartridge/cartridge-lid.stl": {
+    "closed": true,
+    "volume_mm3": 12968.33052082945,
+    "faces": 4320
+  },
+  "seal/cartridge/cartridge-lid.step": {
+    "valid": true,
+    "volume_mm3": 12968.287118174932
+  },
+  "insert/support-insert.step": {
+    "valid": true,
+    "volume_mm3": 1800.0
+  },
+  "insert/support-insert.stl": {
+    "closed": true,
+    "volume_mm3": 1800.0,
+    "faces": 28
+  },
+  "insert/REFERENCE-only.glb": {
+    "meshes": 4,
+    "faces": 2810
+  },
+  "hydraulic-section.glb": {
+    "meshes": 6,
+    "faces": 3078
+  }
+}

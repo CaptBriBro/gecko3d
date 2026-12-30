@@ -1,0 +1,42 @@
+{
+  "enclosure.glb": {
+    "meshes": 2,
+    "nodes": 2,
+    "faces": 5652,
+    "textured_meshes": 1
+  },
+  "body.glb": {
+    "meshes": 3,
+    "nodes": 3,
+    "faces": 2782,
+    "textured_meshes": 1
+  },
+  "lid.glb": {
+    "meshes": 3,
+    "nodes": 3,
+    "faces": 3382,
+    "textured_meshes": 1
+  },
+  "REFERENCE-only.glb": {
+    "meshes": 14,
+    "nodes": 14,
+    "faces": 6346,
+    "textured_meshes": 1
+  },
+  "body.stl": {
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 687546.3562024639,
+    "faces": 2782
+  },
+  "lid.stl": {
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_mm3": 853081.5085330202,
+    "faces": 3382
+  },
+  "cad-01.step": {
+    "valid": true,
+    "volume_mm3": 141.37166941154075
+  }
+}

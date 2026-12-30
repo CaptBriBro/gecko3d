@@ -1,0 +1,152 @@
+{
+  "scale_mm_per_unit_for_demo_stl": 30,
+  "cut": {
+    "before": {
+      "faces": 5640,
+      "vertices": 2822,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 4.680108191710382
+    },
+    "positive": {
+      "faces": 2998,
+      "vertices": 1501,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 1.552391578347678,
+      "cap_faces": 118,
+      "contours": 1
+    },
+    "negative": {
+      "faces": 3118,
+      "vertices": 1561,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 3.1277166134303047,
+      "cap_faces": 118,
+      "contours": 1
+    },
+    "volume_error_local3": 6.760014770179623e-11,
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "offset": 0.013
+  },
+  "repair": {
+    "before": {
+      "faces": 2880,
+      "vertices": 1501,
+      "boundary_edges": 120,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": false,
+      "signed_volume_local3": 1.552391578347678
+    },
+    "after": {
+      "faces": 2998,
+      "vertices": 1501,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "closed_edge_manifold": true,
+      "signed_volume_local3": 1.552391578347678
+    },
+    "cap_faces": 118,
+    "contours": 1
+  },
+  "independent_reimport": {
+    "positive": {
+      "glb_geometry_count": 2,
+      "faces": 2998,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_local3": 1.552391578347678,
+      "topology": {
+        "faces": 2998,
+        "vertices": 1501,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 1.552391578347678
+      },
+      "stl_mm3": 41914.573038214694
+    },
+    "negative": {
+      "glb_geometry_count": 2,
+      "faces": 3118,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_local3": 3.1277166134303047,
+      "topology": {
+        "faces": 3118,
+        "vertices": 1561,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 3.1277166134303047
+      },
+      "stl_mm3": 84448.34909507065
+    },
+    "opened": {
+      "glb_geometry_count": 1,
+      "faces": 2880,
+      "watertight": false,
+      "winding_consistent": true,
+      "volume_local3": 1.5523915783476783,
+      "topology": {
+        "faces": 2880,
+        "vertices": 1501,
+        "boundary_edges": 120,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": false,
+        "signed_volume_local3": 1.552391578347678
+      }
+    },
+    "repaired": {
+      "glb_geometry_count": 2,
+      "faces": 2998,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_local3": 1.552391578347678,
+      "topology": {
+        "faces": 2998,
+        "vertices": 1501,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "duplicate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume_local3": 1.552391578347678
+      },
+      "stl_mm3": 41914.573038214694
+    }
+  }
+}

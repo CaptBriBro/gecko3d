@@ -1,0 +1,146 @@
+{
+  "plan": {
+    "offset": [
+      110.25,
+      0.0,
+      0
+    ],
+    "keys": [
+      {
+        "settings": {
+          "style": "dovetail",
+          "width": 10.0,
+          "depth": 4.0,
+          "flare": 2.0,
+          "height": 12.0,
+          "clearance": 0.25
+        },
+        "position": [
+          50.125,
+          -33.0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "settings": {
+          "style": "dovetail",
+          "width": 10.0,
+          "depth": 4.0,
+          "flare": 2.0,
+          "height": 12.0,
+          "clearance": 0.25
+        },
+        "position": [
+          50.125,
+          33.0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "insertion_samples": 9,
+    "structural_only": false
+  },
+  "parts": {
+    "A-body": {
+      "volume_mm3": 85187.41356427096,
+      "step_volume_mm3": 85187.41356426425,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "A-lid": {
+      "volume_mm3": 13562.022282845466,
+      "step_volume_mm3": 13562.022282845555,
+      "position": [
+        0.0,
+        0.0,
+        27.5
+      ]
+    },
+    "A-gate_right": {
+      "volume_mm3": 836.9999999999986,
+      "step_volume_mm3": 837.000000000002,
+      "position": [
+        44.370000000000005,
+        0.0,
+        16.25
+      ]
+    },
+    "A-panel": {
+      "volume_mm3": 13072.0,
+      "step_volume_mm3": 13072.0,
+      "position": [
+        0.0,
+        0.0,
+        25.5
+      ]
+    },
+    "B-body": {
+      "volume_mm3": 97006.60102882,
+      "step_volume_mm3": 97006.6010288206,
+      "position": [
+        110.25,
+        0.0,
+        0.0
+      ]
+    },
+    "B-lid": {
+      "volume_mm3": 15162.022282845466,
+      "step_volume_mm3": 15162.022282845523,
+      "position": [
+        110.25,
+        0.0,
+        27.5
+      ]
+    },
+    "B-gate_left": {
+      "volume_mm3": 837.0000000000052,
+      "step_volume_mm3": 837.0000000000055,
+      "position": [
+        65.53,
+        0.0,
+        16.25
+      ]
+    },
+    "B-panel": {
+      "volume_mm3": 16440.699999999997,
+      "step_volume_mm3": 16440.699999999997,
+      "position": [
+        110.25,
+        0.0,
+        25.5
+      ]
+    },
+    "K1-connector_key": {
+      "volume_mm3": 1182.0,
+      "step_volume_mm3": 1182.0,
+      "position": [
+        50.125,
+        -33.0,
+        3.0
+      ]
+    },
+    "K2-connector_key": {
+      "volume_mm3": 1182.0,
+      "step_volume_mm3": 1182.0,
+      "position": [
+        50.125,
+        33.0,
+        3.0
+      ]
+    }
+  },
+  "max_pair_intersection_mm3": 0
+}

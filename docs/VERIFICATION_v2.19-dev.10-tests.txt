@@ -1,0 +1,17 @@
+Sessione finale: suite mirata principale
+........................................................................ [ 74%]
+.........................                                                [100%]
+97 passed in 179.17s (0:02:59)
+
+Sessione aggiuntiva: portale e accoppiamento con raggi diversi + test_access
+.............                                                            [100%]
+13 passed in 18.06s
+
+TypeScript mirato: exit 0
+
+SvelteKit check: exit 127
+
+> forma-maker-studio@2.19.0-dev.9 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

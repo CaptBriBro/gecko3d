@@ -1,0 +1,14 @@
+# Revisione e verifiche — v2.19-dev.10
+
+## Risultato
+- 97 test nella suite finale: `test_rounded_boxes.py` (prima dell'aggiunta degli ultimi due casi), `test_nest_fasteners.py`, `test_modular_nest.py`, `test_nest_maze.py`, `test_nest_grid.py`, `test_assembly_classes.py`, `test_box_closures.py`, `test_flanged_box.py`, `test_rounded_electronic_cases.py`, `test_enclosure.py`, `test_spatial_dependencies.py`. 179,17 s.
+- 13 test aggiuntivi distinti: `test_rounded_boxes.py::test_rounded_portal_pair`, `test_rounded_boxes.py::test_rounded_nests_mate_with_different_radii`, `test_access.py`. 18,06 s.
+- Totale 110 test distinti conclusi, non l'intera regressione. I tentativi intermedi non vengono sommati: quattro fallimenti OOP causati dalla nuova lista `free_walls` sono stati corretti escludendola dai parametri scalari della classe, poi rieseguiti con esito positivo. La prima fixture delle colonnine aveva un'interferenza reale con un attacco: corrette le coordinate della fixture, conservato il controllo.
+- TypeScript mirato superato; build/check SvelteKit non eseguibile (`svelte-kit: not found`). Nessuna verifica browser.
+- 16 file STEP reimportati: solidi validi e scostamento di volume massimo circa 6.53e-8 mm³. 16 STL e quattro render prodotti a partire dalle geometrie effettive.
+
+## Interventi di revisione
+`RoundedBox` riusa il profilo misto (segmenti e archi esatti) e la timeline delle estrusioni orientate: non è un secondo kernel CAD. Controlli su spessore utile, raggi, materiale residuo per viti e guide, ingombri vicino agli attacchi. Il coperchio con guide scorrevoli arrotondate usa guide sui tratti rettilinei. Nelle ricette spaziali e nei fingerprint di progetto vengono omessi solo i nuovi valori di default, per conservare la forma canonica precedente del digest; test del formato precedente e stato stale quando il raggio cambia. I riferimenti ai corpi e i guardrail esistenti non sono bypassati. Le pareti libere e i fissaggi sono validati prima di generare/apportare il risultato; gli ingressi liberi non possono attraversare una seconda parete. L'editor non sostituisce i controlli backend. Le liste rimangono a livello definizione, le quote scalari modificabili per istanza.
+
+## Limitazioni
+Test con CadQuery/OpenCascade reali, SQLModel sostituito da Pydantic nello shim locale (non incluso nel software distribuito). Test HTTP/DB, build SvelteKit completa, browser e regressione integrale restano aperti. Il raggio arrotonda gli angoli XY; non è smoothing 3D di tutti gli spigoli. Le pareti libere sono segmenti e non spline; connettività globale, più ingressi per segmento, aperture Z, rete persistente e prove anti-fuga rimangono nel backlog. Il prototipo non è validato per ospitare animali. Non pubblicare la console Python senza isolamento. Vedere `ROUNDED_BOXES_AND_NEST_WALLS.md`.

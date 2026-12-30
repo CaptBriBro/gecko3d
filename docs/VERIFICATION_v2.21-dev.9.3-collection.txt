@@ -1,0 +1,21 @@
+backend/tests/test_manufacturing_optimization.py::test_final_target_and_report
+backend/tests/test_manufacturing_optimization.py::test_replay_final_target
+backend/tests/test_manufacturing_optimization.py::test_reinforcement_preserves_material
+backend/tests/test_manufacturing_optimization.py::test_invalid_options[kw0]
+backend/tests/test_manufacturing_optimization.py::test_invalid_options[kw1]
+backend/tests/test_manufacturing_optimization.py::test_invalid_options[kw2]
+backend/tests/test_manufacturing_optimization.py::test_invalid_options[kw3]
+backend/tests/test_manufacturing_optimization.py::test_invalid_options[kw4]
+backend/tests/test_manufacturing_optimization.py::test_unreachable_target
+backend/tests/test_manufacturing_optimization.py::test_probe_restricts_narrow_passage
+backend/tests/test_manufacturing_optimization.py::test_print_pose[+x]
+backend/tests/test_manufacturing_optimization.py::test_print_pose[-x]
+backend/tests/test_manufacturing_optimization.py::test_print_pose[+y]
+backend/tests/test_manufacturing_optimization.py::test_print_pose[-y]
+backend/tests/test_manufacturing_optimization.py::test_print_pose[+z]
+backend/tests/test_manufacturing_optimization.py::test_print_pose[-z]
+backend/tests/test_manufacturing_optimization.py::test_print_bed_reject
+backend/tests/test_manufacturing_optimization.py::test_print_export
+backend/tests/test_manufacturing_optimization.py::test_print_job_api
+
+19 tests collected in 0.77s

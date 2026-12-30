@@ -1,0 +1,80 @@
+{
+  "saved_revision_1": 1,
+  "approved_at_save": 1,
+  "next_after_reopen": "analysis",
+  "saved_revision_2": 2,
+  "approved_final": 3,
+  "published_asset": {
+    "id": "1bce2bc64b7f457690b58902a94a2f70",
+    "sha256": "73cfd3cded78141ab04205c3061637150f90699fa92ac26d19a46b1687e9ac85",
+    "name": "Workflow 56b1144d12aa43b4aff41ed0fd6673ed / shell / r1",
+    "size": 731712,
+    "source": "local",
+    "stage": "processed",
+    "parent_id": "041df9a00b1c4acb843aac8f7a5ad80f",
+    "mm_per_unit": 20.0,
+    "meshes": 1,
+    "primitives": 2,
+    "nodes": 1,
+    "skins": 0,
+    "animations": 0,
+    "materials": 2,
+    "images": 1
+  },
+  "publish_retry_reused": true,
+  "original_unchanged": true,
+  "provider_stub_calls": 1,
+  "remote_calls": 0,
+  "reimport": {
+    "shell.glb": {
+      "volume_mm3": 30681.704668107832,
+      "faces": 11840,
+      "bounds_mm": [
+        [
+          -19.756674766540527,
+          -21.88518524169922,
+          -32.00000047683716
+        ],
+        [
+          22.647805213928223,
+          21.88518524169922,
+          32.00000047683716
+        ]
+      ]
+    },
+    "print.3mf": {
+      "volume_mm3": 30681.70466814391,
+      "faces": 11840,
+      "bounds_mm": [
+        [
+          77.9999995232,
+          88.1148147583,
+          0.0
+        ],
+        [
+          142.000000477,
+          131.885185242,
+          42.4044799805
+        ]
+      ]
+    },
+    "print.stl": {
+      "volume_mm3": 30681.706233537287,
+      "faces": 11840,
+      "bounds_mm": [
+        [
+          78.0,
+          88.11481475830078,
+          0.0
+        ],
+        [
+          142.0,
+          131.88519287109375,
+          42.40447998046875
+        ]
+      ]
+    }
+  },
+  "selected_shell_sha256": "65bae78a91451ad864543c471ec88c82896a9a6e1705d8d0dda03424add0f254",
+  "selected_print_sha256": "3460aae205c50d3c78b9ece5e1d37b12be000ce4bfd2435c81048b1c7be31f98"
+}

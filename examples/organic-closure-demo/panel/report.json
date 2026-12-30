@@ -1,0 +1,118 @@
+{
+  "recipe": {
+    "cartridge": {
+      "width_mm": 80.0,
+      "depth_mm": 55.0,
+      "height_mm": 24.0,
+      "wall_mm": 2.5,
+      "floor_mm": 3.0,
+      "corner_mm": 4.0,
+      "lid_mm": 3.0,
+      "lip_depth_mm": 2.5,
+      "lip_wall_mm": 1.2,
+      "fit_clearance_mm": 0.35,
+      "screw_xy_mm": [
+        [
+          -31.0,
+          -18.0
+        ],
+        [
+          31.0,
+          -18.0
+        ],
+        [
+          -31.0,
+          18.0
+        ],
+        [
+          31.0,
+          18.0
+        ]
+      ],
+      "boss_diameter_mm": 7.0,
+      "screw_clearance_mm": 3.4,
+      "screw_pilot_mm": 2.6,
+      "screw_depth_mm": 8.0,
+      "head_diameter_mm": 6.0,
+      "head_depth_mm": 1.5,
+      "posts": [
+        {
+          "xy_mm": [
+            -19.0,
+            -10.0
+          ],
+          "diameter_mm": 6.0,
+          "height_mm": 5.0,
+          "pilot_mm": 2.5,
+          "pilot_depth_mm": 3.0
+        },
+        {
+          "xy_mm": [
+            -19.0,
+            10.0
+          ],
+          "diameter_mm": 6.0,
+          "height_mm": 5.0,
+          "pilot_mm": 2.5,
+          "pilot_depth_mm": 3.0
+        },
+        {
+          "xy_mm": [
+            19.0,
+            -10.0
+          ],
+          "diameter_mm": 6.0,
+          "height_mm": 5.0,
+          "pilot_mm": 2.5,
+          "pilot_depth_mm": 3.0
+        },
+        {
+          "xy_mm": [
+            19.0,
+            10.0
+          ],
+          "diameter_mm": 6.0,
+          "height_mm": 5.0,
+          "pilot_mm": 2.5,
+          "pilot_depth_mm": 3.0
+        }
+      ],
+      "frame_opening_mm": [
+        48.0,
+        25.0
+      ],
+      "panel_overlap_mm": 2.0,
+      "panel_thickness_mm": 1.0,
+      "panel_clearance_mm": 0.25
+    },
+    "clip_width_mm": 8.0,
+    "clip_thickness_mm": 2.0,
+    "overlap_mm": 3.0,
+    "pilot_mm": 2.0,
+    "pilot_depth_mm": 1.8,
+    "clearance_mm": 2.6,
+    "screw_offset_mm": 5.0
+  },
+  "screw_xy_mm": [
+    [
+      -31.0,
+      0
+    ],
+    [
+      31.0,
+      0
+    ]
+  ],
+  "clips": 2,
+  "nominal_vertical_panel_blocked": true,
+  "hardware_retention_verified": false,
+  "extra_height_mm": 2.0,
+  "volumes_mm3": {
+    "body": 30130.314651325465,
+    "lid": 9698.977384623226,
+    "panel": 1507.9999999999998,
+    "clip-left": 181.38141683086647,
+    "clip-right": 181.38141683086647
+  },
+  "note": "Fermapannelli sopra il coperchio, piloti ciechi, viti non incluse; verificata interferenza con sollevamento verticale nominale, non montaggio o resistenza. Aumentare il vano organico se necessario; non integrato automaticamente nella sede dev.8.1."
+}

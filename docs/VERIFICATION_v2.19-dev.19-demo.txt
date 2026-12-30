@@ -1,0 +1,11 @@
+sector-01-base verified
+sector-02-tube verified
+sector-03-core verified
+sector-04-lid verified
+sector-05-plug verified
+Torre sperimentale: camere organiche raccordate oppure ripiani circolari; tubo nominale e tappo superiore opzionale.
+Il tappo cieco è removibile manualmente; non è una valvola anti-fuga. Verificare arrampicabilità, ventilazione, tenuta, materiali, montaggio e sicurezza fisica.
+ring-01-base verified
+ring-02-tube verified
+ring-03-core verified
+ring-04-lid verified

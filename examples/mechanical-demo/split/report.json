@@ -1,0 +1,42 @@
+{
+  "printable_ids": [
+    "70ce97bf-e6f9-5ed5-a28f-561c2c545b00",
+    "46c45690-c772-54ef-9776-c9a1f15e686b",
+    "22a3982b-d26f-5c6c-9d79-2f21c25ea1d1",
+    "79234b2d-2fc8-5591-a946-91cf3abedb8d"
+  ],
+  "warnings": [
+    "2 sezioni, 1 interfacce, 2 perni separati.",
+    "Originale nascosto ma conservato. Esporta i pezzi singolarmente e orientali sul piatto nello slicer. Giunzioni di centraggio: verificare resistenza e ritenzione; nessuna simulazione di stampa."
+  ],
+  "files": [
+    {
+      "file": "part-01.stl",
+      "id": "70ce97bf-e6f9-5ed5-a28f-561c2c545b00",
+      "name": "Sezione 1-1-1",
+      "role": null,
+      "assembly_pose": null
+    },
+    {
+      "file": "part-02.stl",
+      "id": "46c45690-c772-54ef-9776-c9a1f15e686b",
+      "name": "Sezione 2-1-1",
+      "role": null,
+      "assembly_pose": null
+    },
+    {
+      "file": "part-03.stl",
+      "id": "22a3982b-d26f-5c6c-9d79-2f21c25ea1d1",
+      "name": "Perno separato 1",
+      "role": null,
+      "assembly_pose": null
+    },
+    {
+      "file": "part-04.stl",
+      "id": "79234b2d-2fc8-5591-a946-91cf3abedb8d",
+      "name": "Perno separato 2",
+      "role": null,
+      "assembly_pose": null
+    }
+  ]
+}

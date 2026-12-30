@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "peg",
+    "interference_mm3": 0.0,
+    "lower_volume_mm3": 6222.539816339746,
+    "upper_volume_mm3": 6043.027248618216,
+    "joint_id": "joint-68d290a2-22aa-5a0d-8555-46aa72b7c3fd"
+  },
+  {
+    "kind": "screw",
+    "interference_mm3": 0.0,
+    "lower_volume_mm3": 6110.201489595619,
+    "upper_volume_mm3": 6016.765497529614,
+    "joint_id": "joint-0ddb1e8d-5964-5d7f-a5b0-974c1d656c8b"
+  },
+  {
+    "kind": "tongue",
+    "interference_mm3": 0.0,
+    "lower_volume_mm3": 6508.000000000002,
+    "upper_volume_mm3": 5713.6875,
+    "joint_id": "joint-14a253aa-99d5-5116-9f50-0ac966e7c59f"
+  },
+  {
+    "kind": "trapezoid",
+    "interference_mm3": 0.0,
+    "lower_volume_mm3": 6466.4,
+    "upper_volume_mm3": 5760.808670764983,
+    "joint_id": "joint-2e36ee40-e8b5-5a9c-bbe7-9d4de5273155"
+  }
+]

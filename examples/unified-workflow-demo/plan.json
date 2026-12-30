@@ -1,0 +1,182 @@
+{
+  "message": "Progetto CAD/ECAD aggiornato, alleggerimento organico e produzione, con ramo fluidico separato",
+  "questions": [],
+  "warnings": [],
+  "steps": [
+    {
+      "id": "cad",
+      "title": "Riposiziona U2 e rigenera il case",
+      "project_from": "root",
+      "asset_from": null,
+      "after": [],
+      "action": {
+        "kind": "project_patch",
+        "options": {
+          "message": "Riposiziona U2 e rigenera case",
+          "operations": [
+            {
+              "kind": "move_instance",
+              "instance_id": "94815606-c49d-4b0d-8c22-9097cf29a265",
+              "x": 22.0,
+              "y": 5.0,
+              "rotation": 90,
+              "elevation": null
+            },
+            {
+              "kind": "set_enclosure",
+              "changes": {
+                "seal_width": null,
+                "seal_inset": null,
+                "seal_depth": null,
+                "seal_clearance": null,
+                "lid_countersink_diameter": null,
+                "lid_countersink_depth": null,
+                "corner_radius": null,
+                "inner_corner_radius": null,
+                "clearance": null,
+                "wall": 2.2,
+                "floor": null,
+                "headroom": null,
+                "support": null,
+                "lid": null,
+                "lid_style": null,
+                "lip_height": null,
+                "lid_clearance": null,
+                "screw_diameter": null,
+                "snap_beam_length": null,
+                "snap_beam_thickness": null,
+                "snap_beam_width": null,
+                "snap_hook_depth": null,
+                "hinge_pin_diameter": null,
+                "retention": null,
+                "retention_clearance": null,
+                "retention_width": null,
+                "cable_opening": null
+              },
+              "clear_cable_opening": false
+            },
+            {
+              "kind": "generate_enclosure"
+            }
+          ],
+          "questions": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "id": "lattice",
+      "title": "Reticolo Gyroid drenato",
+      "project_from": "cad",
+      "asset_from": "root",
+      "after": [],
+      "action": {
+        "kind": "lattice",
+        "options": {
+          "pattern": "gyroid",
+          "period_mm": 16.0,
+          "voxel_mm": 1.0,
+          "skin_mm": 3.0,
+          "threshold_low": 0.35,
+          "threshold_high": 0.35,
+          "gradient_axis": "z",
+          "keepouts": [],
+          "target_removed_fraction": null,
+          "target_tolerance": 0.01,
+          "final_target_removed_fraction": null,
+          "reinforcements": [],
+          "drains": [],
+          "drain_probe_diameter_mm": null,
+          "require_all_drained": true,
+          "auto_drain": {
+            "diameter_mm": 6.0,
+            "max_ports": 12,
+            "directions": [
+              "-z",
+              "+z",
+              "-x",
+              "+x",
+              "-y",
+              "+y"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "analysis",
+      "title": "Analisi non distruttiva",
+      "project_from": "cad",
+      "asset_from": "lattice",
+      "after": [],
+      "action": {
+        "kind": "manufacturing_analysis",
+        "options": {
+          "voxel_mm": 1.0,
+          "minimum_thickness_mm": 3.0,
+          "build_axis": "+z",
+          "overhang_deg": 45.0,
+          "section_axis": "z",
+          "section_mm": null
+        }
+      }
+    },
+    {
+      "id": "print",
+      "title": "Prepara 3MF orientato",
+      "project_from": "cad",
+      "asset_from": "lattice",
+      "after": [
+        "analysis"
+      ],
+      "action": {
+        "kind": "print_job",
+        "options": {
+          "build_axis": "-x",
+          "bed_mm": [
+            220.0,
+            220.0,
+            250.0
+          ],
+          "edge_margin_mm": 5.0,
+          "nozzle_mm": 0.4,
+          "layer_mm": 0.2,
+          "material": "PETG"
+        }
+      }
+    },
+    {
+      "id": "tube",
+      "title": "Tubo curvo indipendente",
+      "project_from": "cad",
+      "asset_from": null,
+      "after": [],
+      "action": {
+        "kind": "bent_tube",
+        "options": {
+          "points_mm": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              30.0,
+              0.0,
+              0.0
+            ],
+            [
+              30.0,
+              30.0,
+              0.0
+            ]
+          ],
+          "inner_diameter_mm": 4.0,
+          "wall_mm": 2.0,
+          "bend_radius_mm": 10.0,
+          "separation_mm": 2.0
+        }
+      }
+    }
+  ]
+}

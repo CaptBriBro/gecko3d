@@ -1,0 +1,177 @@
+{
+  "axis": [
+    70.74999701976776,
+    0.0,
+    -30.5
+  ],
+  "pilot_holes": [
+    {
+      "side": "fixed",
+      "center_mm": [
+        64.99999701976776,
+        0.0,
+        -41.5
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 5.0,
+      "removed_mm3": 22.583162816171452
+    },
+    {
+      "side": "moving",
+      "center_mm": [
+        64.99999701976776,
+        0.0,
+        -19.75
+      ],
+      "pilot_mm": 2.4,
+      "depth_mm": 5.0,
+      "removed_mm3": 22.58315858254134
+    }
+  ],
+  "bridge": {
+    "pilot_holes": [
+      {
+        "side": "lower",
+        "center_mm": [
+          64.99999701976776,
+          32.0,
+          -40.5
+        ],
+        "pilot_mm": 2.6,
+        "depth_mm": 5.0,
+        "removed_mm3": 26.50384223477009
+      },
+      {
+        "side": "upper",
+        "center_mm": [
+          64.99999701976776,
+          32.0,
+          -20.5
+        ],
+        "pilot_mm": 2.6,
+        "depth_mm": 5.0,
+        "removed_mm3": 26.503841922973947
+      }
+    ],
+    "plate_volume_mm3": 617.524783386753,
+    "through_holes_verified": true,
+    "remove_before_opening": true,
+    "retention_verified": false,
+    "note": "Ponte removibile con due viti nominali, da smontare prima della rotazione; nessuna verifica di ritenzione reale."
+  },
+  "poses": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0
+  ],
+  "trim_mm3": 536130.8440638855,
+  "checks": {
+    "organic-body.glb": {
+      "meshes": 6,
+      "faces": 4868
+    },
+    "organic-lid.stl": {
+      "closed": true,
+      "volume_mm3": 3028116.103358496,
+      "faces": 3808
+    },
+    "organic-body.stl": {
+      "closed": true,
+      "volume_mm3": 2354191.7310585044,
+      "faces": 4868
+    },
+    "organic-lid.glb": {
+      "meshes": 6,
+      "faces": 3808
+    },
+    "REFERENCE-only.glb": {
+      "meshes": 24,
+      "faces": 17068
+    },
+    "cartridge/cartridge-body.step": {
+      "valid": true,
+      "volume_mm3": 53436.673153975906
+    },
+    "cartridge/cartridge-panel.step": {
+      "valid": true,
+      "volume_mm3": 1507.999999999592
+    },
+    "cartridge/cartridge-body.stl": {
+      "closed": true,
+      "volume_mm3": 53431.5477543417,
+      "faces": 8460
+    },
+    "cartridge/cartridge-panel.stl": {
+      "closed": true,
+      "volume_mm3": 1507.9999936863096,
+      "faces": 12
+    },
+    "cartridge/cartridge-lid.stl": {
+      "closed": true,
+      "volume_mm3": 12968.33052082945,
+      "faces": 4320
+    },
+    "cartridge/cartridge-lid.step": {
+      "valid": true,
+      "volume_mm3": 12968.287118174932
+    },
+    "hinge/fixed.stl": {
+      "closed": true,
+      "volume_mm3": 1369.501422963726,
+      "faces": 2052
+    },
+    "hinge/closure-bridge.step": {
+      "valid": true,
+      "volume_mm3": 617.5247833867514
+    },
+    "hinge/adapter-fixed.step": {
+      "valid": true,
+      "volume_mm3": 178.20852025004658
+    },
+    "hinge/adapter-moving.stl": {
+      "closed": true,
+      "volume_mm3": 178.2264441601093,
+      "faces": 436
+    },
+    "hinge/moving.stl": {
+      "closed": true,
+      "volume_mm3": 812.2189857741305,
+      "faces": 1236
+    },
+    "hinge/adapter-moving.step": {
+      "valid": true,
+      "volume_mm3": 178.20852025004658
+    },
+    "hinge/moving.step": {
+      "valid": true,
+      "volume_mm3": 812.4383232589372
+    },
+    "hinge/pin.stl": {
+      "closed": true,
+      "volume_mm3": 482.142983839868,
+      "faces": 836
+    },
+    "hinge/closure-bridge.stl": {
+      "closed": true,
+      "volume_mm3": 617.5572882919854,
+      "faces": 860
+    },
+    "hinge/fixed.step": {
+      "valid": true,
+      "volume_mm3": 1369.7671379929102
+    },
+    "hinge/adapter-fixed.stl": {
+      "closed": true,
+      "volume_mm3": 178.2264493129028,
+      "faces": 436
+    },
+    "hinge/pin.step": {
+      "valid": true,
+      "volume_mm3": 482.4308218668868
+    }
+  }
+}

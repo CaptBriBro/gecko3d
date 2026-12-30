@@ -1,0 +1,50 @@
+{
+  "message": "Aperture sul guscio",
+  "steps": [
+    {
+      "id": "shell",
+      "title": "Svuota il modello",
+      "asset_from": "root",
+      "action": {
+        "kind": "shell",
+        "options": {
+          "wall_mm": 3,
+          "pitch_mm": 0.6
+        }
+      }
+    },
+    {
+      "id": "opening",
+      "title": "Scegli la parete e crea un’apertura",
+      "asset_from": "shell",
+      "surface_required": true,
+      "action": {
+        "kind": "surface_opening",
+        "options": {
+          "shape": "rectangle",
+          "width_mm": 12,
+          "height_mm": 8,
+          "front_mm": 3,
+          "depth_mm": 15,
+          "voxel_mm": 0.6,
+          "border_mm": 2,
+          "center_mm": [
+            20,
+            20,
+            40
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "x_dir": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

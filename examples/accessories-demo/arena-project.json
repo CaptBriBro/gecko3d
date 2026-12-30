@@ -1,0 +1,1194 @@
+{
+  "id": "3744e955-16ff-428c-a1e1-0788cfedb922",
+  "name": "Arena ventilata",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "corner_radius": 0.0,
+    "inner_corner_radius": -1.0,
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "75c93537-7248-5659-b001-df77f06c429f",
+      "name": "Arena · basamento e montanti",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "mixed",
+          "entities": [
+            {
+              "kind": "segment",
+              "id": "s0",
+              "start": [
+                -56.0,
+                -50.0
+              ],
+              "end": [
+                56.0,
+                -50.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a0",
+              "center": [
+                56.0,
+                -46.0
+              ],
+              "radius": 4.0,
+              "start_angle": -90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s1",
+              "start": [
+                60.0,
+                -46.0
+              ],
+              "end": [
+                60.0,
+                46.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a1",
+              "center": [
+                56.0,
+                46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 0.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s2",
+              "start": [
+                56.0,
+                50.0
+              ],
+              "end": [
+                -56.0,
+                50.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a2",
+              "center": [
+                -56.0,
+                46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s3",
+              "start": [
+                -60.0,
+                46.0
+              ],
+              "end": [
+                -60.0,
+                -46.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a3",
+              "center": [
+                -56.0,
+                -46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 180.0,
+              "sweep": 90.0
+            }
+          ],
+          "holes": [],
+          "constraints": []
+        },
+        "height": 24.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "77466f98-0394-5ce6-9e20-1f32ed1347dc",
+            "enabled": true,
+            "label": "Cavità basamento",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0,
+            "width": 100.0,
+            "length": 80.0,
+            "height": 21.02
+          },
+          {
+            "id": "abd5fa14-2ee0-57df-b261-672a80665173",
+            "enabled": true,
+            "label": "Guida pannello lungo",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": -45.0,
+            "z": 21.0,
+            "width": 100.0,
+            "length": 3.5,
+            "height": 3.02
+          },
+          {
+            "id": "759d3baa-478b-5701-9af1-aaa48cd89f97",
+            "enabled": true,
+            "label": "Guida pannello corto",
+            "kind": "box_cut",
+            "x": -55.0,
+            "y": 0.0,
+            "z": 21.0,
+            "width": 3.5,
+            "length": 80.0,
+            "height": 3.02
+          },
+          {
+            "id": "48e9bd80-b0bf-5276-9a3b-a7a048b73164",
+            "enabled": true,
+            "label": "Guida pannello lungo",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 45.0,
+            "z": 21.0,
+            "width": 100.0,
+            "length": 3.5,
+            "height": 3.02
+          },
+          {
+            "id": "6b95f6bb-7e18-5445-9411-c2cfd11ab15d",
+            "enabled": true,
+            "label": "Guida pannello corto",
+            "kind": "box_cut",
+            "x": 55.0,
+            "y": 0.0,
+            "z": 21.0,
+            "width": 3.5,
+            "length": 80.0,
+            "height": 3.02
+          },
+          {
+            "id": "d9571a1a-13e5-50d5-acd5-cf84c0a7b35b",
+            "enabled": true,
+            "label": "Montante angolare",
+            "kind": "box_add",
+            "x": -54.389213562373094,
+            "y": -44.389213562373094,
+            "z": 23.98,
+            "width": 8.77842712474619,
+            "length": 8.77842712474619,
+            "height": 56.02
+          },
+          {
+            "id": "014e33d5-e8a0-57da-9ab8-26160c33528f",
+            "enabled": true,
+            "label": "Pilota montante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -54.389213562373094,
+            "y": -44.389213562373094,
+            "z": 75.0,
+            "diameter": 2.2,
+            "height": 5.02
+          },
+          {
+            "id": "092e5b7b-ed78-54cd-abde-bbe892fd6644",
+            "enabled": true,
+            "label": "Montante angolare",
+            "kind": "box_add",
+            "x": -54.389213562373094,
+            "y": 44.389213562373094,
+            "z": 23.98,
+            "width": 8.77842712474619,
+            "length": 8.77842712474619,
+            "height": 56.02
+          },
+          {
+            "id": "2b7a401e-65d2-59b5-ab7d-d1075d6bca8e",
+            "enabled": true,
+            "label": "Pilota montante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -54.389213562373094,
+            "y": 44.389213562373094,
+            "z": 75.0,
+            "diameter": 2.2,
+            "height": 5.02
+          },
+          {
+            "id": "9d931c49-9669-52ec-85fc-2d14261f4e59",
+            "enabled": true,
+            "label": "Montante angolare",
+            "kind": "box_add",
+            "x": 54.389213562373094,
+            "y": -44.389213562373094,
+            "z": 23.98,
+            "width": 8.77842712474619,
+            "length": 8.77842712474619,
+            "height": 56.02
+          },
+          {
+            "id": "5833f74e-a829-5730-a345-6c2c44bca13c",
+            "enabled": true,
+            "label": "Pilota montante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 54.389213562373094,
+            "y": -44.389213562373094,
+            "z": 75.0,
+            "diameter": 2.2,
+            "height": 5.02
+          },
+          {
+            "id": "270033e2-7653-514b-99a4-60bf338a22f0",
+            "enabled": true,
+            "label": "Montante angolare",
+            "kind": "box_add",
+            "x": 54.389213562373094,
+            "y": 44.389213562373094,
+            "z": 23.98,
+            "width": 8.77842712474619,
+            "length": 8.77842712474619,
+            "height": 56.02
+          },
+          {
+            "id": "f63ea97e-d161-58f7-b3b5-705b605eab92",
+            "enabled": true,
+            "label": "Pilota montante",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 54.389213562373094,
+            "y": 44.389213562373094,
+            "z": 75.0,
+            "diameter": 2.2,
+            "height": 5.02
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "df932551-1faf-5236-81d5-0c8ff3f56cf6",
+      "name": "Arena · cornice avvitabile",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        80
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#456780",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "mixed",
+          "entities": [
+            {
+              "kind": "segment",
+              "id": "s0",
+              "start": [
+                -56.0,
+                -50.0
+              ],
+              "end": [
+                56.0,
+                -50.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a0",
+              "center": [
+                56.0,
+                -46.0
+              ],
+              "radius": 4.0,
+              "start_angle": -90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s1",
+              "start": [
+                60.0,
+                -46.0
+              ],
+              "end": [
+                60.0,
+                46.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a1",
+              "center": [
+                56.0,
+                46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 0.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s2",
+              "start": [
+                56.0,
+                50.0
+              ],
+              "end": [
+                -56.0,
+                50.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a2",
+              "center": [
+                -56.0,
+                46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 90.0,
+              "sweep": 90.0
+            },
+            {
+              "kind": "segment",
+              "id": "s3",
+              "start": [
+                -60.0,
+                46.0
+              ],
+              "end": [
+                -60.0,
+                -46.0
+              ]
+            },
+            {
+              "kind": "arc",
+              "id": "a3",
+              "center": [
+                -56.0,
+                -46.0
+              ],
+              "radius": 4.0,
+              "start_angle": 180.0,
+              "sweep": 90.0
+            }
+          ],
+          "holes": [],
+          "constraints": []
+        },
+        "height": 9.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "2cdcb0fc-b8b2-5c3c-b0ed-7ec23d16ecd4",
+            "enabled": true,
+            "label": "Apertura superiore",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 100.0,
+            "length": 80.0,
+            "height": 9.04
+          },
+          {
+            "id": "618bb4f0-604d-5f5f-bbed-6b0b518f248d",
+            "enabled": true,
+            "label": "Battuta sportello",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 6.5,
+            "width": 104.5,
+            "length": 84.5,
+            "height": 2.52
+          },
+          {
+            "id": "67ecfedd-5776-54ab-969f-48769205a34b",
+            "enabled": true,
+            "label": "Guida pannello lungo",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": -45.0,
+            "z": -0.02,
+            "width": 100.0,
+            "length": 3.5,
+            "height": 3.02
+          },
+          {
+            "id": "4562a38f-1877-5267-be84-7e3c4a275b18",
+            "enabled": true,
+            "label": "Guida pannello corto",
+            "kind": "box_cut",
+            "x": -55.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 3.5,
+            "length": 80.0,
+            "height": 3.02
+          },
+          {
+            "id": "f4c0d6f6-e135-58b3-b58a-4d210ac60fb5",
+            "enabled": true,
+            "label": "Guida pannello lungo",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 45.0,
+            "z": -0.02,
+            "width": 100.0,
+            "length": 3.5,
+            "height": 3.02
+          },
+          {
+            "id": "0942014b-2dee-56a3-9da6-0d5a1e1748a4",
+            "enabled": true,
+            "label": "Guida pannello corto",
+            "kind": "box_cut",
+            "x": 55.0,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 3.5,
+            "length": 80.0,
+            "height": 3.02
+          },
+          {
+            "id": "d19dcf51-0fe7-587a-a9cd-1269347e4cd2",
+            "enabled": true,
+            "label": "Foro vite cornice",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -54.389213562373094,
+            "y": -44.389213562373094,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 9.04
+          },
+          {
+            "id": "fee91ab0-771a-5994-b61d-db30652813bf",
+            "enabled": true,
+            "label": "Foro vite cornice",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -54.389213562373094,
+            "y": 44.389213562373094,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 9.04
+          },
+          {
+            "id": "633d6fb4-7fe5-5d71-82bd-42a852d50e40",
+            "enabled": true,
+            "label": "Foro vite cornice",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 54.389213562373094,
+            "y": -44.389213562373094,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 9.04
+          },
+          {
+            "id": "a53f5d2d-48f4-5664-b320-6dd3bc756919",
+            "enabled": true,
+            "label": "Foro vite cornice",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 54.389213562373094,
+            "y": 44.389213562373094,
+            "z": -0.02,
+            "diameter": 3.2,
+            "height": 9.04
+          }
+        ]
+      },
+      "mechanical_role": "roof_frame",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          80
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "ab25dbf0-9501-585d-ad45-0ef1b445b940",
+      "name": "Arena · sportello removibile",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        86.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 104.0,
+          "length": 84.0
+        },
+        "height": 2.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "3ec3b7f2-7821-5123-adbe-4f0bcf85c21d",
+            "enabled": true,
+            "label": "Presa sportello",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 32.0,
+            "z": 2.48,
+            "width": 12.0,
+            "length": 5.0,
+            "height": 5.02
+          },
+          {
+            "id": "af31ad04-2f05-5011-996b-84d369186baa",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": -10.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "b449c4f8-8de0-563c-8497-7c5fc5083ea8",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": -7.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "4175d94f-b810-5ed0-b5d2-d928c3e112d1",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": -4.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "d07a3b01-fe34-5ca4-b88e-975ac586f84a",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": -1.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "f9498fb8-9138-536a-84ea-1b2d6178b37a",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": 1.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "2867c9ba-04af-56d9-8e03-b9f7fe3ca950",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": 4.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "20bac715-a34c-57e0-a80a-d16957b72501",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": 7.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          },
+          {
+            "id": "eb564fc5-6db8-52b5-95a8-c77abd1f3cc4",
+            "enabled": true,
+            "label": "Feritoia ventilazione",
+            "kind": "box_cut",
+            "x": 10.5,
+            "y": 0.0,
+            "z": -0.02,
+            "width": 1.0,
+            "length": 15.0,
+            "height": 2.54
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          86.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "76096f2c-b2cc-5d3d-8b2a-24e37af8fa46",
+      "name": "Lastra front",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        -45.0,
+        21.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 99.5,
+          "length": 3.0
+        },
+        "height": 61.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "sheet_front",
+      "assembly_pose": {
+        "position": [
+          0,
+          -45.0,
+          21.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "96a7f89d-3032-531b-af5c-608706e8d221",
+      "name": "Lastra back",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        45.0,
+        21.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 99.5,
+          "length": 3.0
+        },
+        "height": 61.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "sheet_back",
+      "assembly_pose": {
+        "position": [
+          0,
+          45.0,
+          21.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "55b75cfd-32ac-5a21-8d40-d87d1fe598f8",
+      "name": "Lastra left",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        -55.0,
+        0,
+        21.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.0,
+          "length": 79.5
+        },
+        "height": 61.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "sheet_left",
+      "assembly_pose": {
+        "position": [
+          -55.0,
+          0,
+          21.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "6485b607-c837-5839-9dc7-728abdf196c2",
+      "name": "Lastra right",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        55.0,
+        0,
+        21.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#8ecbd9",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.0,
+          "length": 79.5
+        },
+        "height": 61.5,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": []
+      },
+      "mechanical_role": "sheet_right",
+      "assembly_pose": {
+        "position": [
+          55.0,
+          0,
+          21.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "37861d83-1c16-5c75-bca8-09d8a8b3e37e",
+      "mechanical_recipe": {
+        "kind": "modular_outworld",
+        "width": 120.0,
+        "length": 100.0,
+        "height": 80.0,
+        "base_height": 24.0,
+        "floor": 3.0,
+        "rim": 10.0,
+        "corner_radius": 4.0,
+        "panel_thickness": 3.0,
+        "clearance": 0.25,
+        "seat_depth": 3.0,
+        "roof_thickness": 9.0,
+        "hatch_thickness": 2.5,
+        "hatch_overlap": 2.0,
+        "hatch_grip": 5.0,
+        "screw_diameter": 3.2,
+        "pilot_diameter": 2.2,
+        "pilot_depth": 5.0,
+        "side_ports": [],
+        "side_rails": [],
+        "vertical_ports": [],
+        "vent_count": 8,
+        "vent_width": 1.0,
+        "vent_length": 15.0,
+        "vent_pitch": 3.0,
+        "vent_x": 0.0,
+        "vent_y": 0.0,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}

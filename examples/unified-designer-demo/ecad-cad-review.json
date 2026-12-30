@@ -1,0 +1,28 @@
+{
+  "review_hash": "ee87442df82c4c5e12e490d6c8f71e7ece23cf4ef92761be550ffa02c313fe05",
+  "kind": "project_patch",
+  "output": "project",
+  "report": {
+    "changes": [
+      "Sposta U2 · I²C: (12.0, 1.0, 0) → (22.0, 5.0, 90°)",
+      "Case · wall: 1.8 → 2.2",
+      "Rigenera corpo e coperchio parametrici"
+    ],
+    "result_hash": "f091d657814e1593464e3c0dafe732d2475438d6a31d3cfb1e2608c0786fc57d"
+  },
+  "warnings": [
+    "U1 · ESP32: specifiche da confermare.",
+    "U2 · I²C: specifiche da confermare.",
+    "6 incroci o vicinanze tra fili di reti diverse: separare manualmente i percorsi in altezza.",
+    "Coperchio a labbro: capovolgerlo per il montaggio. Incastro di centraggio, non a scatto; verificare la ritenzione.",
+    "Guide integrate sotto i PCB: verificare pin sporgenti e componenti sul lato inferiore.",
+    "U1 · ESP32 USB-C: misura porta da verificare.",
+    "Controllare antenna, cavi, tolleranze e accessibilità prima della stampa. La rigenerazione ripristina le lavorazioni automatiche e mantiene quelle aggiunte a mano.",
+    "Percorsi sopra gli ingombri, senza solver collisioni o raggi di curvatura; lunghezze indicative.",
+    "2 componenti rappresentati con ingombri semplificati.",
+    "U1 · ESP32: specifiche non confermate.",
+    "U2 · I²C: specifiche non confermate."
+  ],
+  "blockers": [],
+  "note": "Controlli nominali del motore selezionato, non certificazione. Nessuna modifica persistente durante la revisione."
+}

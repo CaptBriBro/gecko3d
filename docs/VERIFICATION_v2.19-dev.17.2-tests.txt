@@ -1,0 +1,17 @@
+............                                                             [100%]
+12 passed in 10.55s
+........................................                                 [100%]
+40 passed in 23.39s
+A-cartridge_frame verified
+A-cartridge_insert verified
+A-cartridge_pin verified
+B-cartridge_frame verified
+B-cartridge_insert verified
+B-cartridge_pin verified
+tsc exit: 0
+
+> forma-maker-studio@2.19.0-dev.17.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found
+npm exit: 127

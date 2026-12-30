@@ -1,0 +1,48 @@
+{
+  "before": {
+    "A": {
+      "instance_id": "64b63b46-7fe7-510d-a845-1b4493f99ec8",
+      "body_id": "c5a6a321-d38c-5bf7-b04c-981570b578c3",
+      "width_mm": 10,
+      "volume_mm3": 240.0,
+      "step_volume_mm3": 240.0
+    },
+    "B": {
+      "instance_id": "4822d3d4-a22b-53d7-9c82-5f42ba854069",
+      "body_id": "bd551c15-fab0-56a3-8670-212945966957",
+      "width_mm": 8,
+      "volume_mm3": 192.0,
+      "step_volume_mm3": 192.0
+    },
+    "C": {
+      "instance_id": "7beb2d15-28c0-5551-891f-ef9ae60d8222",
+      "body_id": "df3cdd36-7860-5197-b5dd-7be67c86f414",
+      "width_mm": 27,
+      "volume_mm3": 648.0,
+      "step_volume_mm3": 648.0
+    }
+  },
+  "after": {
+    "A": {
+      "instance_id": "64b63b46-7fe7-510d-a845-1b4493f99ec8",
+      "body_id": "c5a6a321-d38c-5bf7-b04c-981570b578c3",
+      "width_mm": 15,
+      "volume_mm3": 360.0,
+      "step_volume_mm3": 360.0
+    },
+    "B": {
+      "instance_id": "4822d3d4-a22b-53d7-9c82-5f42ba854069",
+      "body_id": "bd551c15-fab0-56a3-8670-212945966957",
+      "width_mm": 12,
+      "volume_mm3": 288.0,
+      "step_volume_mm3": 288.0
+    },
+    "C": {
+      "instance_id": "7beb2d15-28c0-5551-891f-ef9ae60d8222",
+      "body_id": "df3cdd36-7860-5197-b5dd-7be67c86f414",
+      "width_mm": 40,
+      "volume_mm3": 960.0,
+      "step_volume_mm3": 960.0
+    }
+  }
+}

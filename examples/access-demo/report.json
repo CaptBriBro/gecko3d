@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "hatch",
+    "parts": 3,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Corsa utile 30.25 mm, 9 pose campionate; apertura completamente libera a fine corsa.",
+      "Fermo anteriore removibile con due viti (fori 2,4 mm, pilota 1,8 mm) se selezionato. Hardware e magneti non inclusi; verificare polarità e viti reali.",
+      "Guide a doppio labbro; verificare orientamento di stampa e giochi reali. Nessun detent elastico o simulazione della forza."
+    ]
+  },
+  {
+    "kind": "portal",
+    "parts": 2,
+    "interference_mm3": 0.0,
+    "notes": [
+      "Passaggio nominale 24 × 15 mm; innesto effettivo 6.75 mm. 9 pose campionate lungo X.",
+      "Scatole aperte superiormente; collare femmina occupa volume interno. Verificare che non interferisca con PCB e cablaggi.",
+      "Vite di arresto opzionale, inserita dall’interno di B; ferramenta non inclusa. Nessuna garanzia di tenuta, resistenza o impermeabilità."
+    ]
+  }
+]

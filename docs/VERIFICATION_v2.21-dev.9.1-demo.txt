@@ -1,0 +1,59 @@
+{
+  "gyroid-target": {
+    "removed_fraction": 0.15065428963171965,
+    "removed_mm3": 5640.627000173757,
+    "material_volume_mm3": 31800.238533509306,
+    "conditional_clearance_lower_mm": 3.9136387241068356,
+    "closed_void_components": 2,
+    "bands": [
+      {
+        "eligible_voxels": 6031,
+        "removed_voxels": 3304,
+        "retained_fraction": 0.45216382026197977
+      },
+      {
+        "eligible_voxels": 18616,
+        "removed_voxels": 10279,
+        "retained_fraction": 0.44784056725397503
+      },
+      {
+        "eligible_voxels": 187,
+        "removed_voxels": 73,
+        "retained_fraction": 0.6096256684491979
+      }
+    ]
+  },
+  "schwarz-target": {
+    "removed_fraction": 0.09916058753407453,
+    "removed_mm3": 3712.658224104293,
+    "material_volume_mm3": 33728.20730957877,
+    "conditional_clearance_lower_mm": 3.9420470362407753,
+    "closed_void_components": 29,
+    "bands": [
+      {
+        "eligible_voxels": 6031,
+        "removed_voxels": 2165,
+        "retained_fraction": 0.6410213894876471
+      },
+      {
+        "eligible_voxels": 18616,
+        "removed_voxels": 6723,
+        "retained_fraction": 0.638859045981951
+      },
+      {
+        "eligible_voxels": 187,
+        "removed_voxels": 184,
+        "retained_fraction": 0.016042780748663055
+      }
+    ]
+  },
+  "gyroid-drained": {
+    "removed_fraction": 0.13531868604177347,
+    "removed_mm3": 5066.448728284715,
+    "material_volume_mm3": 32374.41680539834,
+    "conditional_clearance_lower_mm": null,
+    "closed_void_components": 0,
+    "bands": []
+  }
+}
+{'gyroid-target.stl': {'faces': 39526, 'volume_mm3': 31800.238614947582}, 'gyroid-target.3mf': {'faces': 39526, 'volume_mm3': 31800.238533507185}, 'gyroid-target-section.stl': {'faces': 23506, 'volume_mm3': 16279.111606277935}, 'gyroid-target.glb': {'meshes': 2, 'faces': 39526}, 'gyroid-target-section.glb': {'meshes': 3, 'faces': 23506}, 'schwarz-target.stl': {'faces': 27676, 'volume_mm3': 33728.20742620217}, 'schwarz-target.3mf': {'faces': 27676, 'volume_mm3': 33728.207309575475}, 'schwarz-target-section.stl': {'faces': 16460, 'volume_mm3': 17305.09473293237}, 'schwarz-target.glb': {'meshes': 2, 'faces': 27676}, 'schwarz-target-section.glb': {'meshes': 3, 'faces': 16460}, 'gyroid-drained.stl': {'faces': 31044, 'volume_mm3': 32374.416654172033}, 'gyroid-drained.3mf': {'faces': 31044, 'volume_mm3': 32374.416805403336}, 'gyroid-drained-section.stl': {'faces': 18306, 'volume_mm3': 16646.714295394002}, 'gyroid-drained.glb': {'meshes': 1, 'faces': 31044}, 'gyroid-drained-section.glb': {'meshes': 2, 'faces': 18306}}

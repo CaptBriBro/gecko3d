@@ -1,0 +1,14 @@
+pair-01-body verified
+pair-02-lid verified
+pair-03-panel verified
+pair-04-body verified
+pair-05-lid verified
+pair-06-adapter verified
+tower-01-body verified
+tower-02-lid verified
+tower-03-base verified
+tower-04-tube verified
+tower-05-core verified
+tower-06-lid verified
+tower-07-plug verified
+tower-08-adapter verified

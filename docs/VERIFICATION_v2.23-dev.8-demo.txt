@@ -1,0 +1,2 @@
+4 GLB solidi reimportati, 2 workflow ZIP verificati, originale immutato
+[('rectangle', 505.43999999999994), ('ellipse', 404.3519999999999)]

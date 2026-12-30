@@ -1,0 +1,10 @@
+..............................................................           [100%]
+62 passed in 134.72s (0:02:14)
+
+TypeScript modelli/client API: exit 0. Script NestPathEditor isolato: exit 0.
+SvelteKit check:
+
+> forma-maker-studio@2.19.0-dev.10 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+sh: 1: svelte-kit: not found

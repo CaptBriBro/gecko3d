@@ -1,0 +1,394 @@
+{
+  "id": "616361c4-9767-4c62-8ace-ba8932785159",
+  "name": "Flanged enclosure six",
+  "revision": 0,
+  "method": "jumper",
+  "package_mode": false,
+  "package_poses": {},
+  "spatial_cables": [],
+  "spatial_dependencies": null,
+  "components": [],
+  "instances": [],
+  "nets": [],
+  "enclosure": {
+    "clearance": 0.4,
+    "wall": 1.8,
+    "floor": 1.6,
+    "headroom": 3.0,
+    "support": 1.2,
+    "retention": false,
+    "retention_clearance": 0.25,
+    "retention_width": 1.2,
+    "lid": 1.8,
+    "lid_style": "lip",
+    "lip_height": 1.4,
+    "lid_clearance": 0.25,
+    "screw_diameter": 3.0,
+    "snap_beam_length": 12.0,
+    "snap_beam_thickness": 1.5,
+    "snap_beam_width": 10.0,
+    "snap_hook_depth": 0.8,
+    "hinge_pin_diameter": 3.0,
+    "cable_opening": null
+  },
+  "layout": {
+    "pcb_layers": 2,
+    "via_diameter": 0.8,
+    "via_drill": 0.4,
+    "board_margin": 3.0,
+    "board_thickness": 1.6,
+    "track_width": 0.4,
+    "clearance": 0.35,
+    "pad_diameter": 1.3,
+    "wire_diameter": 1.2,
+    "wire_slack": 0.15,
+    "perf_pitch": 2.54,
+    "perf_tolerance": 0.25
+  },
+  "cad_objects": [
+    {
+      "id": "6eb40f34-588e-5f60-b896-91d15039c288",
+      "name": "Scatola · corpo",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#399c8b",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 60.0,
+          "length": 44.0
+        },
+        "height": 24.0,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "cb2f928c-357b-5f89-a3af-1be19b308459",
+            "enabled": true,
+            "label": "Cavità",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.0,
+            "width": 55.2,
+            "length": 39.2,
+            "height": 22.05
+          },
+          {
+            "id": "7deb6315-5dad-586b-bd9f-cb6215cc854d",
+            "enabled": true,
+            "label": "Flangia perimetrale",
+            "kind": "box_add",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.0,
+            "width": 76.0,
+            "length": 60.0,
+            "height": 3.0
+          },
+          {
+            "id": "5cdd17fa-f9ee-5f96-bd00-327d9e0f553e",
+            "enabled": true,
+            "label": "Riapertura cavità flangia",
+            "kind": "box_cut",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 21.0,
+            "width": 55.2,
+            "length": 39.2,
+            "height": 3.05
+          },
+          {
+            "id": "79436306-420c-5e1e-a65f-4407a107d9f9",
+            "enabled": true,
+            "label": "Foro vite 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -30.0,
+            "y": -26.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          },
+          {
+            "id": "ea739375-b143-528e-a228-69eaf2c7106f",
+            "enabled": true,
+            "label": "Foro vite 2",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 30.0,
+            "y": -26.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          },
+          {
+            "id": "70fdb87d-8bab-500a-8e79-7722ed471dff",
+            "enabled": true,
+            "label": "Foro vite 3",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -30.0,
+            "y": 26.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          },
+          {
+            "id": "50a61a0f-d611-50b0-86f4-29d11336b527",
+            "enabled": true,
+            "label": "Foro vite 4",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 30.0,
+            "y": 26.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          },
+          {
+            "id": "f50edac1-16d2-5bbd-8f45-41af54e7dfc5",
+            "enabled": true,
+            "label": "Foro vite 5",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -34.0,
+            "y": 0.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          },
+          {
+            "id": "878ae906-8b75-51f5-83f7-cfa404990382",
+            "enabled": true,
+            "label": "Foro vite 6",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 34.0,
+            "y": 0.0,
+            "z": 20.95,
+            "diameter": 3.4,
+            "height": 3.1
+          }
+        ]
+      },
+      "mechanical_role": "body",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "d64f8c77-89ba-5e77-9abd-3660c6554fbc",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "flange",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "flange_x": 8.0,
+        "flange_y": 8.0,
+        "flange_thickness": 3.0,
+        "flange_hole_diameter": 3.4,
+        "flange_edge_distance": 4.0,
+        "flange_corner_distance": 8.0,
+        "flange_front_count": 2,
+        "flange_back_count": 2,
+        "flange_left_count": 1,
+        "flange_right_count": 1,
+        "flange_holes": null,
+        "layout": "assembly"
+      }
+    },
+    {
+      "id": "a9b7d8f6-aca3-5fd8-a08b-debc7dce64bd",
+      "name": "Scatola · coperchio",
+      "type": "parametric",
+      "params": {},
+      "position": [
+        0,
+        0,
+        24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#729ac3",
+      "visible": true,
+      "cuts": [],
+      "timeline": {
+        "profile": {
+          "kind": "rectangle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 76.0,
+          "length": 60.0
+        },
+        "height": 2.4,
+        "twist_degrees": 0.0,
+        "top_scale": 1.0,
+        "features": [
+          {
+            "id": "25f52c69-de55-526e-9b5d-db2a5e527e3a",
+            "enabled": true,
+            "label": "Foro vite 1",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -30.0,
+            "y": -26.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          },
+          {
+            "id": "35876786-4e7d-5e55-bf2a-d1404a53d9b1",
+            "enabled": true,
+            "label": "Foro vite 2",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 30.0,
+            "y": -26.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          },
+          {
+            "id": "c44c3d72-65aa-58e5-bce7-e4c578b4762f",
+            "enabled": true,
+            "label": "Foro vite 3",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -30.0,
+            "y": 26.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          },
+          {
+            "id": "73283a3b-2fc4-5f49-ba99-f54933e3eb8e",
+            "enabled": true,
+            "label": "Foro vite 4",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 30.0,
+            "y": 26.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          },
+          {
+            "id": "aa525166-4b43-584e-8b7b-ab638ea07384",
+            "enabled": true,
+            "label": "Foro vite 5",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": -34.0,
+            "y": 0.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          },
+          {
+            "id": "40f6b3f3-95b6-5c80-bd56-a30d6e303cf9",
+            "enabled": true,
+            "label": "Foro vite 6",
+            "kind": "cylinder_cut",
+            "axis": "z",
+            "x": 34.0,
+            "y": 0.0,
+            "z": -0.05,
+            "diameter": 3.4,
+            "height": 2.5
+          }
+        ]
+      },
+      "mechanical_role": "lid",
+      "assembly_pose": {
+        "position": [
+          0,
+          0,
+          24
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mechanical_group": "d64f8c77-89ba-5e77-9abd-3660c6554fbc",
+      "mechanical_recipe": {
+        "kind": "box_closure",
+        "style": "flange",
+        "width": 60.0,
+        "length": 44.0,
+        "height": 24.0,
+        "wall": 2.4,
+        "floor": 2.0,
+        "lid": 2.4,
+        "clearance": 0.25,
+        "beam_length": 12.0,
+        "beam_thickness": 1.5,
+        "beam_width": 10.0,
+        "hook_depth": 0.8,
+        "pin_diameter": 3.0,
+        "flange_x": 8.0,
+        "flange_y": 8.0,
+        "flange_thickness": 3.0,
+        "flange_hole_diameter": 3.4,
+        "flange_edge_distance": 4.0,
+        "flange_corner_distance": 8.0,
+        "flange_front_count": 2,
+        "flange_back_count": 2,
+        "flange_left_count": 1,
+        "flange_right_count": 1,
+        "flange_holes": null,
+        "layout": "assembly"
+      }
+    }
+  ],
+  "cad_templates": [],
+  "cad_assembly_templates": [],
+  "cad_assembly_instances": [],
+  "assistant_history": []
+}
