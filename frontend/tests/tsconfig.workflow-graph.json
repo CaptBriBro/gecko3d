@@ -50,10 +50,18 @@
     "../src/lib/editor/castleStyles.ts",
     "../src/lib/editor/trackHeights.ts",
     "../src/lib/models/fits.ts",
-    "../src/lib/editor/robotPlan.ts", "../src/lib/editor/robotMotion.ts", "../src/lib/editor/robotCommands.ts",
-    "../src/lib/editor/scenePlacing.ts", "../src/lib/editor/sceneRails.ts", "../src/lib/editor/scenarioLayout.ts", "../src/lib/editor/cutDrawing.ts",
-    "../src/lib/editor/terrariumPlan.ts", "../src/lib/editor/sceneryFields.ts",
+    "../src/lib/editor/robotPlan.ts",
+    "../src/lib/editor/robotMotion.ts",
+    "../src/lib/editor/robotCommands.ts",
+    "../src/lib/editor/scenePlacing.ts",
+    "../src/lib/editor/sceneRails.ts",
+    "../src/lib/editor/scenarioLayout.ts",
+    "../src/lib/editor/cutDrawing.ts",
+    "../src/lib/editor/terrariumPlan.ts",
+    "../src/lib/editor/sceneryFields.ts",
     "../src/lib/editor/surfaceSnap.ts",
-    "../src/lib/editor/firmwarePlan.ts"
+    "../src/lib/editor/firmwarePlan.ts",
+    "../src/lib/editor/schematicSymbols.ts",
+    "../src/lib/editor/schematicRoute.ts"
   ]
 }

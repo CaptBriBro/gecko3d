@@ -2,14 +2,24 @@
  *  program runs. Only visual: never part of the project's solids, of prints or of exports. */
 import * as THREE from 'three';
 import type { OverlayHost } from '../viewportOverlay';
-import type { DevicePose, DeviceState, DeviceStates, VisualKind } from '$lib/models/firmware';
+import type { DevicePose, DeviceState, DeviceStates, ParamValue, VisualKind } from '$lib/models/firmware';
 import type { Vec3 } from '$lib/models/project';
 import { LIT_KINDS, averageColor, displayDots, glow, seen, strongest } from '$lib/editor/firmwarePlan';
+import { box, put, rod, std } from './meshKit';
+import { buildBoard } from './boardModel';
+import { buildBattery, buildModule } from './moduleModel';
+import { buildPropMotor, buildServo, buildStepper, type Shape } from './motorModel';
 
 export interface LayerDevice {
   id: string;
   label: string;
   kind: VisualKind;
+  /** catalogue model, to draw a known board as it really looks */
+  model?: string;
+  /** values of the part (a battery's capacity…) */
+  params?: Record<string, ParamValue>;
+  /** measures of the real part that shape the model (servo ears, shaft offset…) */
+  shape?: Shape | null;
   color: string;
   size: Vec3;
   pose: DevicePose | null;
@@ -33,6 +43,12 @@ interface Model {
   mark?: THREE.Object3D;
   screen?: { texture: THREE.CanvasTexture; canvas: HTMLCanvasElement; bits: string };
   rpm: number;
+  /** colour of the pilot light when the part is powered (a board's power LED) */
+  power?: string;
+  /** a board's own LED, driven by its GPIO */
+  user?: { material: Lit; halo: THREE.Sprite; color: string };
+  /** LEDs of a module, each lit when the part reports its colour */
+  leds?: { material: Lit; halo: THREE.Sprite; color: string; power?: boolean }[];
 }
 interface Borrowed { mesh: THREE.Mesh; color: THREE.Color; intensity: number }
 
@@ -53,28 +69,17 @@ function haloTexture() {
   return haloMap;
 }
 
-const std = (color: string, more: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.55, metalness: 0.05, ...more });
-function put(parent: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) {
-  const o = new THREE.Mesh(g, m);
-  o.position.set(x, y, z);
-  parent.add(o);
-  return o;
-}
-const box = (w: number, l: number, h: number) => new THREE.BoxGeometry(w, l, h);
-/** cylinder standing on Z */
-function rod(r: number, h: number, r2 = r) {
-  const g = new THREE.CylinderGeometry(r2, r, h, 28);
-  g.rotateX(Math.PI / 2);
-  return g;
-}
-function halo(m: Model, parent: THREE.Object3D, size: number, z: number, x = 0) {
+function glowSprite(parent: THREE.Object3D, size: number, x: number, y: number, z: number) {
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTexture(), blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0 }));
   s.scale.set(size, size, 1);
-  s.position.set(x, 0, z);
+  s.position.set(x, y, z);
   s.visible = false;
   s.raycast = () => {};
   parent.add(s);
-  m.halos.push(s);
+  return s;
+}
+function halo(m: Model, parent: THREE.Object3D, size: number, z: number, x = 0) {
+  m.halos.push(glowSprite(parent, size, x, 0, z));
 }
 
 /** Model resting on z = 0 and looking up. */
@@ -128,29 +133,11 @@ function build(d: LayerDevice, pixels: number): Model {
     put(group, box(w * 0.98, l * 0.55, h * 0.6), shine(d.color || '#fff2b0', 1), 0, 0, h * 0.7);
     halo(m, group, Math.min(w * 0.6, 220), h);
   } else if (d.kind === 'stepper') {
-    put(group, box(w, l, h), std(d.color || '#2b2f36'), 0, 0, h / 2);
-    const shaft = new THREE.Group();
-    shaft.position.z = h;
-    put(shaft, rod(w * 0.08, h * 0.4), std('#e9edf0'), 0, 0, h * 0.2);
-    put(shaft, box(w * 0.3, w * 0.06, h * 0.06), std('#ffcf6b'), w * 0.1, 0, h * 0.38);
-    group.add(shaft);
-    m.turning = shaft;
+    m.turning = buildStepper(group, d.model, [w, l, h], d.shape);
   } else if (d.kind === 'propeller') {
-    put(group, rod(w * 0.45, h * 0.6), std(d.color || '#d04848'), 0, 0, h * 0.3);
-    const blades = new THREE.Group();
-    blades.position.z = h * 0.75;
-    for (const r of [0.35, Math.PI + 0.35]) { const b = put(blades, box(w * 1.6, w * 0.22, h * 0.05), std('#8fb7d8')); b.rotation.z = r; }
-    group.add(blades);
-    m.turning = blades;
+    m.turning = buildPropMotor(group, d.model, [w, l, h], d.color, d.shape);
   } else if (d.kind === 'servo') {
-    put(group, box(w, l, h * 0.75), std(d.color || '#2f6fb5'), 0, 0, h * 0.375);
-    put(group, box(w * 1.4, l * 0.98, h * 0.08), std(d.color || '#2f6fb5'), 0, 0, h * 0.55);
-    const shaft = new THREE.Group();
-    shaft.position.set(w * 0.25, 0, h * 0.75);
-    put(shaft, rod(l * 0.2, h * 0.18), std('#e9edf0'), 0, 0, h * 0.09);
-    put(shaft, box(w * 0.85, l * 0.26, h * 0.06), std('#ffffff'), w * 0.34, 0, h * 0.2);
-    group.add(shaft);
-    m.turning = shaft;
+    m.turning = buildServo(group, [w, l, h], d.color || '#2f6fb5', d.shape, (d.model ?? '').replace(/^servo_/, '').toUpperCase() || d.label);
   } else if (d.kind === 'fan') {
     const s = Math.min(w, l);
     const ring = new THREE.TorusGeometry(s * 0.46, s * 0.04, 10, 36);
@@ -190,15 +177,26 @@ function build(d: LayerDevice, pixels: number): Model {
     put(k, box(r * 0.95, r * 0.18, h * 0.08), std('#c0392b'), r * 0.45, 0, h * 0.32);
     group.add(k);
     m.turning = k;
+  } else if (d.kind === 'module') {
+    m.leds = buildModule(group, d.model, [w, l, h]).leds.map((b) => ({ material: b.material, halo: glowSprite(group, b.size * 6, b.at.x, b.at.y, b.at.z), color: b.color.toLowerCase(), power: b.power }));
+  } else if (d.kind === 'battery') {
+    buildBattery(group, d.model, [w, l, h], d.params);
+  } else if (d.kind === 'board') {
+    const b = buildBoard(group, d.model, [w, l, h]);
+    if (b.power) {
+      m.glass.push(b.power.material);
+      m.halos.push(glowSprite(group, b.power.size * 5, b.power.at.x, b.power.at.y, b.power.at.z));
+      m.power = b.power.color;
+    }
+    if (b.user) m.user = { material: b.user.material, halo: glowSprite(group, b.user.size * 6, b.user.at.x, b.user.at.y, b.user.at.z), color: b.user.color };
   } else {
-    // boards, relays, sensors, buzzers, pumps, heaters: body plus a pilot light when it says something
-    const flat = d.kind === 'board' || d.kind === 'sensor' || d.kind === 'relay';
+    // relays, sensors, buzzers, pumps, heaters: body plus a pilot light when it says something
+    const flat = d.kind === 'sensor' || d.kind === 'relay';
     if (d.kind === 'buzzer') put(group, rod(Math.min(w, l) / 2, h), std('#22272c'), 0, 0, h / 2);
     else if (flat) {
       put(group, box(w, l, Math.min(1.6, h * 0.4)), std(d.color || '#1f5f4a'), 0, 0, Math.min(1.6, h * 0.4) / 2);
       const base = Math.min(1.6, h * 0.4), top = Math.max(0.6, h - base);
-      put(group, box(w * 0.55, l * 0.45, top), std(d.kind === 'relay' ? '#2f6fb5' : d.kind === 'board' ? '#b9c2ca' : '#eceff1'), 0, l * 0.1, base + top / 2);
-      if (d.kind === 'board') put(group, box(w * 0.45, l * 0.16, Math.min(3.2, top)), std('#cfd6dc', { metalness: 0.6 }), 0, -l * 0.44, base + 1.4);
+      put(group, box(w * 0.55, l * 0.45, top), std(d.kind === 'relay' ? '#2f6fb5' : '#eceff1'), 0, l * 0.1, base + top / 2);
     } else put(group, box(w, l, h), std(d.color || '#7a8690'), 0, 0, h / 2);
     if (d.kind !== 'part') {
       const r = Math.max(0.6, Math.min(w, l) * 0.05), p = Math.min(1.6, h * 0.4);
@@ -260,7 +258,7 @@ export class FirmwareLayer {
     for (const d of devices) {
       seenIds.add(d.id);
       const pixels = states[d.id]?.pixels?.length ?? 8;
-      const key = JSON.stringify([d.kind, d.color, d.size, d.kind === 'pixel_strip' ? pixels : 0]);
+      const key = JSON.stringify([d.kind, d.model ?? '', d.color, d.size, d.kind === 'pixel_strip' ? pixels : 0, d.kind === 'battery' ? d.params ?? {} : 0]);
       const old = this.models.get(d.id);
       if (old && old.key !== key) this.drop(d.id);
       if (!this.models.has(d.id)) {
@@ -379,7 +377,7 @@ export class FirmwareLayer {
       const linked = d.pose?.object_id && this.byId.get(d.pose.object_id) ? d.pose.object_id : null;
       const lit = LIT_KINDS.has(d.kind);
       let level = glow(s), color = s?.color ?? d.color ?? '#ffffff';
-      if (!lit && s) { level = s.on && !s.damaged ? 1 : 0; color = d.kind === 'board' ? '#4fe08a' : '#ffb347'; }
+      if (!lit && s) { level = s.on && !s.damaged ? 1 : 0; color = d.kind === 'board' ? (m.power ?? '#4fe08a') : '#ffb347'; }
       if (s?.pixels?.length && !s.damaged) {
         const avg = averageColor(s.pixels);
         color = avg.color;
@@ -410,6 +408,23 @@ export class FirmwareLayer {
             hm.color.set(c);
           }
         });
+        if (m.user) {                          // the board's own LED follows its GPIO
+          const u = s && s.on && !s.damaged ? seen(Math.min(1, Math.max(0, s.brightness))) : 0;
+          const c = s?.color ?? m.user.color;
+          m.user.material.emissive.set(u > 0 ? c : '#000000');
+          m.user.material.emissiveIntensity = 2.2 * u;
+          m.user.halo.visible = u > 0.01;
+          m.user.halo.material.opacity = 0.75 * u;
+          m.user.halo.material.color.set(c);
+        }
+        for (const led of m.leds ?? []) {           // a module lights the LED of the colour it reports
+          const on = !!s && s.on && !s.damaged && (led.power || (s.color ?? '').toLowerCase() === led.color);
+          led.material.emissive.set(on ? led.color : '#000000');
+          led.material.emissiveIntensity = on ? 2.2 : 0;
+          led.halo.visible = on;
+          led.halo.material.opacity = on ? 0.75 : 0;
+          led.halo.material.color.set(led.color);
+        }
       }
       if (m.mark) m.mark.visible = !!s?.damaged && !linked;
       if (m.turning) {

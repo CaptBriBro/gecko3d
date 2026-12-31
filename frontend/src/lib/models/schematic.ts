@@ -1,5 +1,5 @@
 import type {Endpoint,Project} from './project';
-export interface SchematicCommand {action:'connect'|'disconnect'|'rename'|'delete'|'merge';first?:Endpoint;second?:Endpoint;net_id?:string;other_net_id?:string;name?:string}
+export interface SchematicCommand {action:'connect'|'disconnect'|'rename'|'delete'|'merge'|'place';first?:Endpoint;second?:Endpoint;net_id?:string;other_net_id?:string;name?:string;places?:Record<string,{x:number;y:number;rotation:0|90|180|270}>}
 export interface SchematicResult {project:Project;message:string}
 export const endpointKey=(e:Endpoint)=>JSON.stringify([e.instance_id,e.pin]);
 

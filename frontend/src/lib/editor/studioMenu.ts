@@ -283,7 +283,7 @@ export const TOOL_META: Record<StudioToolId, { title: string; subtitle: string }
   electronics: { title: 'Layout elettronico 2D', subtitle: 'Posizionamento moduli e collegamenti' },
   firmware: { title: 'Programma ESP32', subtitle: 'Scrivi il programma, provalo qui e poi caricalo sulla scheda vera' },
   'firmware-parts': { title: 'Aggiungi LED, sensori e motori', subtitle: 'Componenti che si accendono e si muovono nella simulazione' },
-  schematic: { title: 'Schema elettrico', subtitle: 'Simboli a blocchi e netlist condivisa' },
+  schematic: { title: 'Schema elettrico', subtitle: 'Simboli, fili e simulazione dal vivo' },
   layout: { title: 'Realizzazione PCB / Millefori', subtitle: 'Percorsi rame, jumper e Gerber' },
   smart: { title: 'Smart Assembly', subtitle: 'Disposizione guidata senza AI' },
   assembly: { title: 'Assemblaggio 3D', subtitle: 'Posa spaziale, STEP e cablaggi' },

@@ -6,7 +6,8 @@ from .sensors import GND, V33, I2c
 
 
 class Pca9685(I2c):
-    model, label, category, visual = 'pca9685', 'Scheda PCA9685, 16 servi', 'Motori', 'board'
+    model, label, category, visual = 'pca9685', 'Scheda PCA9685, 16 servi', 'Motori', 'module'
+    real = 'pca9685'
     hint = 'Comanda fino a 16 servi con due soli fili'
     size, color, sheets, vmin, idle_a = (62.2, 25.4, 12), '#1d4f8a', ('pca9685',), 2.3, .01
     note = 'I servi prendono corrente dal morsetto V+, mai dai 3,3 V. Nella simulazione i canali comandano servi ed ESC, non LED.'

@@ -13,6 +13,12 @@ E12 = (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82)
 COLORS = dict(gnd='#9da7bb', v33='#ed9c70', v5='#e06a5c', vx='#d9577a')
 WIRES = ('#65c5b2', '#e4c676', '#76a6df', '#c0a3de', '#8fd070', '#e59ac0')
 BY_MOSFET = ('fan_5v', 'motor_coreless', 'led_strip_12v', 'buzzer_active')
+POWER_NOTES = dict(
+    lipo_1s='non l’ho collegata: falla passare da un caricabatterie (TP4056, B+ e B−) e poi da un convertitore.',
+    cell_18650='non l’ho collegata: falla passare da un caricabatterie (TP4056, B+ e B−) e poi da un convertitore.',
+    mt3608='IN− e OUT− alla massa. Collega IN+ alla batteria e OUT+ a ciò che deve alimentare; regola il trimmer prima del carico.',
+    mp1584en='IN− e OUT− alla massa. Collega IN+ all’alimentatore e OUT+ al carico (per la scheda: al pin 5V, togliendo la USB).',
+    tp4056='OUT− alla massa. B+ e B− vanno alla batteria, IN+ e IN− ai 5 V USB, OUT+ al convertitore o al circuito.')
 
 
 def resistor_for(vf, amps=.008):
@@ -205,6 +211,12 @@ class Wiring:
             return i, {'G': g}
         if model in ('stepper_nema17', 'esc_brushless'):
             self._own_supply(i, cls, 12. if model == 'stepper_nema17' else 16., 2. if model == 'stepper_nema17' else 30.)
+        if model in POWER_NOTES:
+            for q in cls.pins:
+                if q.role == 'gnd':
+                    self.rail('gnd', (i, q.number))
+            self.notes.append(f'{i.label}: {POWER_NOTES[model]}')
+            return i, {}
         if model == 'power_supply':
             self.rail('gnd', (i, '-'))
             self.notes.append('Alimentatore con la massa in comune con la scheda.')

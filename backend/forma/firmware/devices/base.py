@@ -126,6 +126,7 @@ class Device:
     sheets: tuple = ()             # ids in datasheets.json
     note = ''
     size_known = True
+    real = ''                      # id in cad/robot/parts.py whose measures shape the 3D model
     params: tuple[Param, ...] = ()
     pins: tuple[PinSpec, ...] = ()
 

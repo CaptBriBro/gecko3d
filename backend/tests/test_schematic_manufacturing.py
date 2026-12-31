@@ -48,3 +48,18 @@ def test_unresolved_not_counted_as_wire():
 
 def test_empty_circuit_not_ready():
     c=CircuitService();r=ManufacturingService(LayoutService(c),c).report(fixture());assert not r.ready_for_review
+
+
+def test_symbol_positions_are_saved_checked_and_left_out_of_empty_fingerprints():
+    from forma.domain.models import SymbolPlace
+    from forma.services.history import ProjectFingerprint
+    p = fixture()
+    before = ProjectFingerprint.snapshot(p)
+    assert 'schematic' not in before
+    r = SchematicService().edit(p, SchematicCommand(action='place', places={'a': SymbolPlace(x=120, y=-40, rotation=90)}))
+    assert r.project.schematic['a'].rotation == 90 and p.schematic == {}
+    assert ProjectFingerprint.snapshot(r.project)['schematic'] == {'a': {'x': 120.0, 'y': -40.0, 'rotation': 90}}
+    with pytest.raises(ValueError, match='inesistente'):
+        SchematicService().edit(p, SchematicCommand(action='place', places={'nope': SymbolPlace()}))
+    with pytest.raises(ValueError):
+        SymbolPlace(rotation=45)

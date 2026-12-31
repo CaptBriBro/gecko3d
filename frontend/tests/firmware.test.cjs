@@ -108,3 +108,12 @@ test('colouring never changes or injects text',()=>{
   const m=F.lineMarks([{file:'a.ino',line:3,column:1,severity:'warning',message:'w'},{file:'a.ino',line:3,column:2,severity:'error',message:'e'},{file:'b.h',line:1,column:1,severity:'error',message:'x'}],'a.ino');
   assert.deepEqual([...m].map(([l,d])=>[l,d.message]),[[3,'e']]);
 });
+
+test('a battery with thickness, width and length is drawn at its own size',()=>{
+  const p=(id,d)=>({id,label:id,unit:'mm',kind:'number',default:d,min:1,max:200,step:1,options:null,live:false});
+  const lipo={...def('lipo_1s','battery'),params:[p('thickness',5),p('width',34),p('length',50)],visual:{kind:'battery',color:'#ccc',size:[34,50,5]}};
+  assert.deepEqual(F.partSize(lipo,{}),[34,50,5]);
+  assert.deepEqual(F.partSize(lipo,{thickness:8,width:30,length:60}),[30,60,8]);
+  assert.deepEqual(F.partSize(lipo,{width:-3}),[34,50,5]);
+  assert.deepEqual(F.partSize(def('led','led'),{width:99}),[5,5,8]);
+});

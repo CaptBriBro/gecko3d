@@ -4,7 +4,7 @@
   import { onOverlayFrame, watchOverlayHost } from '../viewportOverlay';
   import { FirmwareLayer, type LayerDevice } from './firmwareLayer';
   import { firmwareRun as run } from '$lib/editor/firmwareRun.svelte';
-  import { clockText, firmwareOf, projectDevices } from '$lib/editor/firmwarePlan';
+  import { clockText, firmwareOf, partSize, projectDevices } from '$lib/editor/firmwarePlan';
   import { RobotLayer } from './robotLayer';
   import RobotPad from './RobotPad.svelte';
   import { commandedRobot, readsCommands } from '$lib/editor/robotCommands';
@@ -36,7 +36,7 @@
     !wanted ? [] : projectDevices(run.library, project).flatMap((d) => {
       if (!d.def || d.binding?.drives) return [];              // a motor of a robot is already drawn in it
       const inst = project.instances.find((i) => i.id === d.id)!;
-      return [{ id: d.id, label: d.label, kind: d.def.visual.kind, color: d.def.visual.color, size: d.def.visual.size, pose: d.binding?.pose ?? null, bench: [inst.x, inst.y, inst.elevation ?? 0] as Vec3 }];
+      return [{ id: d.id, label: d.label, kind: d.def.visual.kind, model: d.def.model, params: d.binding?.params ?? {}, shape: d.def.visual.shape ?? null, color: d.def.visual.color, size: partSize(d.def, d.binding?.params), pose: d.binding?.pose ?? null, bench: [inst.x, inst.y, inst.elevation ?? 0] as Vec3 }];
     })
   );
   // rebuild models only when what they show has changed, not at each edit of the program

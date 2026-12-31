@@ -207,11 +207,11 @@
  $effect(()=>{const req=cameraPreset;if(ready&&req)applyPreset(req.view)});
  onMount(()=>{
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(2,window.devicePixelRatio));renderer.setClearColor(0x171e28);host.append(renderer.domElement);
+   renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(2,window.devicePixelRatio));renderer.setClearColor(0x07141d);host.append(renderer.domElement);
    scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(42,1,.05,5000);camera.up.set(0,0,1);camera.position.set(45,-60,45);
    orbit=new OrbitControls(camera,renderer.domElement);orbit.enableDamping=true;
    scene.add(new THREE.HemisphereLight(0xe4f0ff,0x596275,2.4));const light=new THREE.DirectionalLight(0xffffff,2.5);light.position.set(20,-25,45);scene.add(light);
-   grid=new THREE.GridHelper(200,40,0x526479,0x303b4a);grid.rotation.x=Math.PI/2;grid.visible=showGrid;scene.add(grid,new THREE.AxesHelper(12));
+   grid=new THREE.GridHelper(200,40,0x385865,0x1b3441);grid.rotation.x=Math.PI/2;grid.visible=showGrid;scene.add(grid,new THREE.AxesHelper(12));
    group=new THREE.Group();selectedGroup=new THREE.Group();resizeGroup=new THREE.Group();faceMarkerGroup=new THREE.Group();featureOverlayGroup=new THREE.Group();snapGuideGroup=new THREE.Group();scene.add(group,resizeGroup,faceMarkerGroup,featureOverlayGroup,snapGuideGroup);
    tc=new TransformControls(camera,renderer.domElement);tc.setSize(.8);scene.add(tc.getHelper());
    tc.addEventListener('objectChange',()=>{
@@ -451,15 +451,15 @@
  {#if error}<p class="error">WebGL non disponibile: {error}</p>{/if}
 </div>
 <style>
- .viewport{position:relative;min-height:320px;height:100%;overflow:hidden;background:#171e28;border-radius:8px}
+ .viewport{position:relative;min-height:320px;height:100%;overflow:hidden;background:#07141d;border-radius:12px}
  .viewport :global(canvas){display:block;width:100%;height:100%}
  .viewport.face-pick :global(canvas){cursor:crosshair}
  .view-label{position:absolute;top:10px;left:10px;right:10px;z-index:1;font-size:10px;letter-spacing:1px;color:#93a6bc;display:flex;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:none}
  .view-buttons,.gizmo-buttons{display:flex;gap:4px;pointer-events:auto}
  .gizmo-buttons{margin-left:auto}
- .view-buttons button,.gizmo-buttons button{padding:3px 7px;font-size:10px;letter-spacing:.3px;background:#1e2937cc;border-color:#445569}
+ .view-buttons button,.gizmo-buttons button{padding:6px 9px;font-size:11px;letter-spacing:0;background:#142735ee;border-color:#294b5d;border-radius:8px}
  .view-buttons button:hover,.gizmo-buttons button:hover{background:#2d3e52}
- .gizmo-buttons button.active{background:#2c665c;border-color:#69c7b2;color:#f1fbf8}
+ .gizmo-buttons button.active{background:#00b879;border-color:#17e0a0;color:#fff}
  .face-badge{background:#7c5b22e6;color:#ffe6b0;border:1px solid #d9a441;border-radius:4px;padding:3px 8px;font-weight:700;letter-spacing:.6px}
  .resize-mode-bar{position:absolute;top:40px;right:10px;z-index:2;display:flex;align-items:center;gap:4px;background:#16222ee6;border:1px solid #3c546c;border-radius:6px;padding:3px 6px;font-size:10px;color:#b8cfe4}
  .resize-mode-bar button{padding:2px 6px;font-size:10px;background:#1e2f40;border:1px solid #445c73;color:#d6e6f5;border-radius:4px;cursor:pointer}

@@ -38,7 +38,7 @@ export interface FirmwareProject {
 
 export type VisualKind =
   | 'led' | 'rgb' | 'pixel_strip' | 'lamp' | 'strip' | 'sensor' | 'servo' | 'relay' | 'buzzer'
-  | 'fan' | 'display' | 'button' | 'knob' | 'board' | 'heater' | 'pump' | 'part' | 'stepper' | 'propeller';
+  | 'fan' | 'display' | 'button' | 'knob' | 'board' | 'heater' | 'pump' | 'part' | 'stepper' | 'propeller' | 'module' | 'battery';
 
 export interface DeviceParam {
   id: string;
@@ -62,7 +62,8 @@ export interface DeviceDef {
   component: Component;
   params: DeviceParam[];
   pins: DevicePinDef[];
-  visual: { kind: VisualKind; color: string; size: Vec3 };
+  /** ``shape``: measures of the real part (servo ears, shaft offset…) that the 3D model follows */
+  visual: { kind: VisualKind; color: string; size: Vec3; shape?: Record<string, number> | null };
   sources: { title: string; url: string }[];
   notes: string;
 }

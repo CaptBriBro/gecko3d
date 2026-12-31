@@ -31,6 +31,7 @@ class ProjectFingerprint:
         if not data.get('package_mode'):data.pop('package_mode',None)
         if not data.get('package_poses'):data.pop('package_poses',None)
         if not data.get('spatial_cables'):data.pop('spatial_cables',None)
+        if not data.get('schematic'):data.pop('schematic',None)
         if not data.get('spatial_dependencies'):data.pop('spatial_dependencies',None)
         from ..domain.spatial_dependencies import omit_default_radii
         omit_default_radii(data['enclosure'])

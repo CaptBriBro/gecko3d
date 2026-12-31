@@ -343,7 +343,7 @@ PCB: dalla v0.9 router ortogonale sperimentale su uno o due strati, ricerca limi
 
 ## v0.5 — schema elettrico e montaggio
 
-- Apri **Schema elettrico**: clicca due pin dei blocchi per creare una rete o aggiungere un pin a una rete già esistente. Per unire due reti diverse, seleziona la rete e usa il comando esplicito **Unisci reti**. Puoi rinominare, scollegare pin ed eliminare reti. La netlist è il medesimo `Project.nets` usato da layout, assemblaggio e CAD. Il diagramma a blocchi è generato automaticamente; non è ancora un editor schematico IEC/KiCad a simboli liberamente posizionabili.
+- Apri **Schema elettrico**: clicca due pin dei blocchi per creare una rete o aggiungere un pin a una rete già esistente. Per unire due reti diverse, seleziona la rete e usa il comando esplicito **Unisci reti**. Puoi rinominare, scollegare pin ed eliminare reti. La netlist è il medesimo `Project.nets` usato da layout, assemblaggio e CAD. Dal 31/12/2026 lo schema usa simboli elettrici trascinabili e fili tirati da pin a pin, con la simulazione dal vivo; la vista a blocchi resta come «Elenco pin». Vedi [Schema elettrico](docs/SCHEMATIC_EDITOR.md).
 - Apri **Produzione** e premi **Genera report**. Ottieni BOM aggregata per componente effettivamente istanziato, materiali aggiuntivi, elenco collegamenti pianificati/non risolti, lunghezze indicative di taglio e checklist. Esporta CSV, JSON o TXT. Rigenera se il progetto cambia.
 - `POST /api/schematic/edit` applica comandi atomici al progetto ricevuto; `POST /api/manufacturing/report` genera un report senza modificare il progetto. Il salvataggio continua a usare il repository esistente.
 - Nessun provider LLM viene imposto. Il flusso PDF e i moduli CAD, fisici e di assemblaggio della v0.4 restano disponibili.

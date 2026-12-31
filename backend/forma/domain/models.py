@@ -88,6 +88,12 @@ class Instance(Model):
     placement_locked: bool = False
     elevation: float = Field(default=0,ge=0,le=500)  # Offset of the whole physical unit in Z (mm).
 
+class SymbolPlace(Model):
+    """Where a component's symbol sits on the schematic sheet (sheet units, 10 = one grid step). Drawing only."""
+    x: float = Field(default=0, ge=-20000, le=20000)
+    y: float = Field(default=0, ge=-20000, le=20000)
+    rotation: Literal[0,90,180,270] = 0
+
 class Endpoint(Model):
     instance_id: str
     pin: str
@@ -196,6 +202,7 @@ class Project(Model):
     organic_placements: list[OrganicPlacement] = Field(default_factory=list,max_length=32)
     fits: Fits | None = None   # project default printing fits (tracks, castle…); commands may override
     firmware: FirmwareProject | None = None   # ESP32 sketch, simulated parts and environment
+    schematic: dict[str,SymbolPlace] = Field(default_factory=dict,max_length=100)   # symbol positions by instance id; wires come from nets
     @model_validator(mode='after')
     def references(self):
         if len({p.id for p in self.organic_placements})!=len(self.organic_placements):raise ValueError('Modelli 3D in scena con ID duplicati')

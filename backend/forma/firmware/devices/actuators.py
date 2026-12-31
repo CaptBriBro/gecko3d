@@ -7,9 +7,11 @@ from .lights import Load
 
 class Servo(Device):
     model, label, category, visual = 'servo_sg90', 'Servo SG90', 'Motori', 'servo'
+    real = 'sg90'
     hint = 'Ruota da 0 a 180 gradi: sportelli, leve, bandiere'
     part, run = 'servo_sg90', None                            # datasheet id, current while it moves
-    size, color, sheets = (12.2, 23.1, 29), '#2d6fd2', ('servo_sg90',)
+    # outline with the mounting ears and the horn (cad/robot/parts.py), as a case or a layout needs it
+    size, color, sheets = (11.8, 32.2, 31), '#2d6fd2', ('servo_sg90',)
     note = 'Corsa 500–2400 µs come i modelli più comuni. Le correnti sono dati di rivenditori. La forza non è simulata.'
     params = (Param('min_us', 'Impulso a 0°', 500, 'µs', min=300, max=1500), Param('max_us', 'Impulso a 180°', 2400, 'µs', min=1500, max=3000),
               Param('start', 'Angolo all’accensione', 90, '°', min=0, max=180))
@@ -61,22 +63,25 @@ class Servo(Device):
 
 class Mg90s(Servo):
     model, label, part, run = 'servo_mg90s', 'Servo MG90S', 'servo_mg90s', 'i_run'
+    real = 'mg90s'
     hint = 'Micro servo con ingranaggi in metallo: zampe e pinze'
-    size, color, sheets = (12, 22.5, 35.5), '#7a4fc0', ('servo_mg90s',)
+    size, color, sheets = (12, 32.5, 35.5), '#7a4fc0', ('servo_mg90s',)
     note = 'Velocità e correnti dal datasheet, senza carico: il peso del robot non rallenta il servo simulato.'
 
 
 class Mg996r(Servo):
     model, label, part, run = 'servo_mg996r', 'Servo MG996R', 'servo_mg996r', 'i_run'
+    real = 'mg996r'
     hint = 'Servo standard robusto: bracci e basi'
-    size, color, sheets = (20, 40.7, 47.6), '#2b2f36', ('servo_mg996r',)
+    size, color, sheets = (20, 53.6, 47.6), '#2b2f36', ('servo_mg996r',)
     note = Mg90s.note
 
 
 class Ds3235(Servo):
     model, label, part, run = 'servo_ds3235', 'Servo DS3235 (35 kg)', 'servo_ds3235', 'i_run'
+    real = 'ds3235'
     hint = 'Servo molto forte: spalla dei bracci grandi'
-    size, color, sheets = (20, 40, 48.5), '#1f86c8', ('servo_ds3235',)
+    size, color, sheets = (20, 54.5, 48.5), '#1f86c8', ('servo_ds3235',)
     note = Mg90s.note + ' Si vende anche da 270°: in quel caso cambia gli impulsi a 0° e a 180°.'
 
 
@@ -99,6 +104,7 @@ class Stepper(Device):
 
 class Byj48(Stepper):
     model, label = 'stepper_28byj48', 'Passo-passo 28BYJ-48 con ULN2003'
+    real = '28byj48'
     hint = 'Lento e preciso, gira senza fine: basi rotanti leggere'
     size, color, sheets = (28, 31, 19), '#c9ced4', ('stepper_28byj48',)
     note = 'Conta i passi dalle quattro bobine: con la libreria Stepper i pin vanno scritti nell’ordine IN1, IN3, IN2, IN4. Oltre circa 19 giri al minuto perde i passi (limite scelto dal modello).'
@@ -155,6 +161,7 @@ class Byj48(Stepper):
 
 class Nema17(Stepper):
     model, label = 'stepper_nema17', 'NEMA 17 con driver A4988'
+    real = 'nema17'
     hint = 'Forte e preciso: due soli fili, STEP e DIR'
     size, color, sheets = (42.3, 42.3, 40), '#2b2f36', ('a4988',)
     note = 'Ogni impulso su STEP è un micropasso. Il condensatore da 100 µF su VMOT e la regolazione della corrente servono sul driver vero: qui non sono simulati. Oltre 600 giri al minuto perde i passi (limite scelto dal modello).'
@@ -197,6 +204,7 @@ class Nema17(Stepper):
 
 class Brushless(Device):
     model, label, category, visual = 'esc_brushless', 'Motore brushless con ESC', 'Motori', 'propeller'
+    real = 'm2207'
     hint = 'Per droni: si comanda come un servo, da 1000 a 2000 µs'
     size, color, sheets = (29, 29, 33), '#d04848', ('esc_blheli',)
     note = 'Parte solo dopo un secondo di segnale al minimo, come gli ESC veri. Giri e corrente con l’elica sono una stima dal KV. Spinta e volo non sono simulati.'
@@ -335,6 +343,7 @@ class Fan(Load):
 
 class Coreless(Fan):
     model, label, visual = 'motor_coreless', 'Motorino 8520 a spazzole', 'propeller'
+    real = 'm8520'
     hint = 'Per droni minuscoli: si regola con un transistor e analogWrite()'
     size, color, sheets, size_known = (8.5, 8.5, 20), '#c9ced4', (), False
     note = 'Tensione, potenza e giri li scegli tu: leggili sul motore vero. Spinta e volo non sono simulati.'

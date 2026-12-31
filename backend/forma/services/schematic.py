@@ -54,5 +54,11 @@ class SchematicService:
             a,b=get_net(command.net_id),get_net(command.other_net_id)
             if a.id==b.id:raise ValueError('Seleziona due reti distinte.')
             a.endpoints.extend(b.endpoints);p.nets=[x for x in p.nets if x.id!=b.id];message=f'Reti unite in {a.name}. Verifica la compatibilità elettrica.'
+        elif action=='place':
+            ids={i.id for i in p.instances}
+            if not command.places:raise ValueError('Nessun simbolo da spostare.')
+            if set(command.places)-ids:raise ValueError('Componente inesistente nello schema.')
+            p.schematic={k:v for k,v in {**p.schematic,**command.places}.items() if k in ids}
+            message='Schema aggiornato.'
         # Revalidate all canonical limits and references; original remains untouched on failure.
         return SchematicResult(project=Project.model_validate(p.model_dump()),message=message)

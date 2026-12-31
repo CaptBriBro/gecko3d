@@ -15,6 +15,20 @@ Il progetto può contenere il programma di un ESP32. Lo stesso sketch gira nella
 - **Componenti.** Sono in `firmware/devices/`, un comportamento per modello. I valori dei datasheet stanno in `firmware/datasheets.json` con fonte e condizioni. Quello che manca nel datasheet è scritto nelle note del componente.
 - **Ambiente.** Un solo volume d'aria con temperatura, umidità e luce. Tappetini e lampade scaldano, ventole e pareti disperdono, i sensori misurano il risultato.
 
+## Schede
+ESP32-C3 SuperMini, ESP32 DevKit V1 (30 pin), **ESP32 DevKit 38 pin** (WROOM-32, file a 25,4 mm) ed **ESP32-CAM** (AI-Thinker). Sull’ESP32-CAM la fotocamera non è simulata, molti GPIO servono a microSD, PSRAM e avvio (vengono evitati da soli) e per caricare il programma serve un adattatore USB-seriale. Le schede con USB dichiarano la porta (`Board.ports`): il **Contenitore per circuito** apre da solo il foro, «da verificare».
+
+## Alimentazione e batterie
+- **Batteria LiPo 1S** con capacità, carica iniziale, scarica massima (C) e **misure** (spessore, larghezza, lunghezza: 503450 = 5 × 34 × 50 mm). Le misure cambiano il modello 3D, non l’ingombro del componente nel layout.
+- **Batteria 18650**: valori predefiniti di una cella da 2500 mAh (INR18650-25R), modificabili.
+- **Step-up MT3608** e **step-down MP1584EN**: tensione d’uscita (trimmer) e rendimento stimato. Sotto la tensione minima d’ingresso il modulo resta spento; oltre la massima avvisa che si rompe.
+- **Caricabatterie TP4056** con protezione: corrente di carica scelta con RPROG, carica a corrente costante fino a 4,2 V, fine carica a un decimo, LED rosso/blu, protezione da scarica profonda e cortocircuito.
+
+Le batterie non vengono collegate da sole: passano dal TP4056 (B+ e B−) e da un convertitore. Il circuito risolto conosce solo resistenze, generatori, diodi e interruttori: un convertitore è un generatore regolato in uscita e, in ingresso, la resistenza che assorbe la stessa potenza divisa per il rendimento, aggiornati a ogni passo. La tensione a riposo della cella segue una curva tipica, non quella di un datasheet. La resistenza interna è una stima modificabile.
+
+## Aspetto 3D
+Schede, moduli, batterie, servo, passo-passo e motori hanno un modello realistico disegnato solo per la scena (`frontend/src/lib/components/firmware/boardModel.ts`, `moduleModel.ts`, `motorModel.ts`): circuito serigrafato con piste e fori, connettori, chip con le scritte, LED che si accendono con la simulazione. Servo, passo-passo, motori e PCA9685 usano le quote vere del catalogo robot (`cad/robot/parts.py`, inviate come `visual.shape`); l’ingombro dei servo comprende alette e squadretta. Non entrano in solidi, stampe o export e non sono modelli meccanici verificati.
+
 ## Dove stanno i dati
 `Project.firmware` contiene file del programma, valori e posizione 3D dei componenti, ambiente e tipo di scheda. I collegamenti restano solo in `Project.instances` e `Project.nets`.
 
@@ -44,6 +58,7 @@ Il programma gira in un processo separato. Sul Mac `sandbox-exec` gli nega rete,
 - Il Wi-Fi si collega sempre, ma nulla esce dal computer. La pagina web dello sketch si apre dal pannello, che può anche inviare un'intestazione, per esempio una chiave. Le richieste in uscita (`HTTPClient`, `WiFiClient`) falliscono sempre.
 - DHT22, DS18B20 e WS2812B rispondono alle loro librerie: il segnale sul filo non è riprodotto impulso per impulso.
 - L'ADC è lineare da 0 a 3,3 V; quello vero lo è solo in parte. I pulsanti non rimbalzano.
+- Batterie e convertitori sono modelli in continua: niente ripple, avviamento morbido o temperatura dei chip. Le soglie di protezione del TP4056 dipendono dal modulo e sono da verificare.
 - Un circuito che funziona qui non è certificato. Non usare la simulazione per lavorare con la rete a 230 V.
 
 ## Aggiungere un componente

@@ -17,6 +17,7 @@ class Board(Device):
     avoid: dict = {}               # gpio -> why it is better left free
     dac: tuple = ()
     led_low = False                # on-board LED lit by a low level
+    ports: tuple = ()              # (name, side, offset, width, height, bottom) mm, for case openings; side as domain Port
 
     def __init__(self, *a):
         super().__init__(*a)
@@ -117,6 +118,7 @@ class SuperMini(Board):
     sheets = ('esp32c3_supermini', 'esp32c3')
     note = 'Scheda di produttori diversi: controlla le scritte sulla tua. Altezza indicativa.'
     fqbn = 'esp32:esp32:esp32c3:CDCOnBoot=cdc'
+    ports = (('USB-C', 'back', 0., 11.5, 5.2, 0.),)          # plug opening, connector at the +y edge
     led, sda, scl, led_low = 8, 8, 9, True
     gpios = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 21)
     adc = (0, 1, 2, 3, 4, 5)
@@ -133,6 +135,7 @@ class DevKit(Board):
     sheets = ('esp32_devkit_v1', 'esp32')
     note = 'Controlla le scritte sulla tua scheda: ne esistono versioni diverse. Altezza indicativa.'
     fqbn = 'esp32:esp32:esp32'
+    ports = (('micro-USB', 'front', 0., 10.5, 5.6, .3),)
     led, sda, scl = 2, 21, 22
     gpios = (36, 39, 34, 35, 32, 33, 25, 26, 27, 14, 12, 13, 23, 22, 1, 3, 21, 19, 18, 5, 17, 16, 4, 2, 15)
     adc = (36, 39, 34, 35, 32, 33, 25, 26, 27, 14, 12, 13, 4, 2, 15)
@@ -142,3 +145,39 @@ class DevKit(Board):
     avoid = {0: 'decide l’avvio', 2: 'è il LED della scheda e decide l’avvio', 12: 'decide l’avvio', 15: 'decide l’avvio', 5: 'decide l’avvio', 1: 'porta seriale', 3: 'porta seriale'}
     pins = (_p('EN', 'input'),) + tuple(_p(f'GPIO{g}', 'input' if g in (34, 35, 36, 39) else 'bidirectional') for g in (36, 39, 34, 35, 32, 33, 25, 26, 27, 14, 12, 13)) + (
         _p('GND', 'ground', 0.), _p('VIN', 'power_out', 5.)) + tuple(_p(f'GPIO{g}') for g in (23, 22, 1, 3, 21, 19, 18, 5, 17, 16, 4, 2, 15)) + (_p('GND2', 'ground', 0.), _p('3V3', 'power_out', 3.3))
+
+
+class DevKit38(DevKit):
+    model, label = 'esp32_devkit_38', 'ESP32 DevKit 38 pin (WROOM-32)'
+    hint = 'Versione lunga con tutti i pin e USB-C: file a 25,4 mm, non entra in una breadboard sola'
+    size = (27.9, 54.4, 5)
+    sheets = ('esp32_devkit_38', 'esp32')
+    note = 'Modello diffuso in molte copie (NodeMCU-32S, DevKitC): controlla le scritte e il LED sulla tua. Dimensioni indicative.'
+    size_known = False
+    ports = (('USB-C', 'front', 0., 11.5, 5.2, .2),)
+    pins = (_p('3V3', 'power_out', 3.3), _p('EN', 'input')) + tuple(_p(f'GPIO{g}', 'input' if g in (34, 35, 36, 39) else 'bidirectional') for g in (36, 39, 34, 35, 32, 33, 25, 26, 27, 14, 12)) + (
+        _p('GND', 'ground', 0.), _p('GPIO13'), _p('SD2', 'passive', None), _p('SD3', 'passive', None), _p('CMD', 'passive', None), _p('5V', 'power_out', 5.),
+        _p('GND2', 'ground', 0.)) + tuple(_p(f'GPIO{g}') for g in (23, 22, 1, 3, 21)) + (_p('GND3', 'ground', 0.),) + tuple(_p(f'GPIO{g}') for g in (19, 18, 5, 17, 16, 4, 0, 2, 15)) + (
+        _p('SD1', 'passive', None), _p('SD0', 'passive', None), _p('CLK', 'passive', None))
+    avoid = {**DevKit.avoid, 0: 'è il pulsante BOOT e decide l’avvio'}
+
+
+class Cam(DevKit):
+    model, label = 'esp32_cam', 'ESP32-CAM (AI-Thinker)'
+    hint = 'ESP32 con fotocamera OV2640, scheda microSD e LED flash; si programma con un adattatore USB-seriale'
+    size = (27, 40.5, 9)                # with the camera on the shield
+    sheets = ('esp32_cam', 'esp32')
+    note = 'Non ha la USB: serve l’adattatore ESP32-CAM-MB o un convertitore USB-seriale (GPIO0 a GND per caricare). La fotocamera non è simulata. Dimensioni indicative.'
+    size_known = False
+    fqbn = 'esp32:esp32:esp32cam'
+    ports = ()
+    led, sda, scl, led_low = 33, 14, 15, True
+    gpios = (0, 1, 2, 3, 4, 12, 13, 14, 15, 16, 33)
+    adc = (2, 4, 12, 13, 14, 15)
+    adc_wifi = (2, 4, 12, 13, 14, 15)
+    input_only = ()
+    dac = ()
+    avoid = {0: 'decide l’avvio (a GND per programmare)', 1: 'porta seriale', 3: 'porta seriale', 2: 'decide l’avvio e serve alla microSD',
+             4: 'accende il LED flash e serve alla microSD', 12: 'decide la tensione della memoria all’avvio', 16: 'usato dalla PSRAM', 33: 'è il LED rosso della scheda'}
+    pins = (_p('5V', 'power_out', 5.), _p('GND', 'ground', 0.)) + tuple(_p(f'GPIO{g}') for g in (12, 13, 15, 14, 2, 4)) + (
+        _p('3V3', 'power_out', 3.3), _p('GPIO16'), _p('GPIO0'), _p('GND2', 'ground', 0.), _p('VCC', 'power_out', 3.3), _p('GPIO3'), _p('GPIO1'), _p('GND3', 'ground', 0.))

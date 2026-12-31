@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import GeckoBrand from './GeckoBrand.svelte';
   import {
     menuSections,
     searchMenus,
@@ -158,10 +159,7 @@
 
 <header class="studio-header" bind:this={barEl}>
   <div class="studio-header-top">
-    <div class="brand">
-      <div class="mark">F</div>
-      <div><b>forma<span>maker</span></b><small>EDITOR 3D · V2.23</small></div>
-    </div>
+    <GeckoBrand />
 
     {#if project}
       <input

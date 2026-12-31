@@ -11,8 +11,19 @@ export const MAX_SERIAL_CHARS = 60_000;
 export const SPEEDS = [1, 2, 10, 60] as const;
 export const BOARD_CHOICES = [
   { fqbn: 'esp32:esp32:esp32c3:CDCOnBoot=cdc', label: 'ESP32-C3 SuperMini' },
-  { fqbn: 'esp32:esp32:esp32', label: 'ESP32 DevKit (30 o 38 contatti)' }
+  { fqbn: 'esp32:esp32:esp32', label: 'ESP32 DevKit (30 o 38 contatti)' },
+  { fqbn: 'esp32:esp32:esp32cam', label: 'ESP32-CAM (AI-Thinker)' }
 ] as const;
+/** Outline drawn in 3D: a part with thickness, width and length values (a LiPo cell) follows them. */
+export function partSize(def: DeviceDef, params?: Record<string, ParamValue>): Vec3 {
+  if (!def.params.some((p) => p.id === 'thickness')) return def.visual.size;
+  const [w, l, h] = def.visual.size;
+  const n = (id: string, d: number) => {
+    const v = params?.[id] ?? def.params.find((p) => p.id === id)?.default;
+    return typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : d;
+  };
+  return [n('width', w), n('length', l), n('thickness', h)];
+}
 export const DEFAULT_ENVIRONMENT: FirmwareEnvironment = {
   ambient_c: 20, temperature_c: 20, humidity: 50, light_lux: 200, volume_l: 60, loss_w_per_k: 1.5, react: true
 };

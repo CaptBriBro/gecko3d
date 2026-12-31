@@ -3,7 +3,10 @@
   import { projectStore } from '$lib/stores/project';
   import type { Project } from '$lib/models/project';
   import Studio3D from '$lib/workbenches/Studio3D.svelte';
+  import GeckoBrand from '$lib/components/GeckoBrand.svelte';
+  import favicon from '$lib/assets/gecko-favicon.png';
   import './studio.css';
+  import './gecko-theme.css';
 
   const data = projectStore.data;
   const status = projectStore.status;
@@ -80,7 +83,8 @@
 </script>
 
 <svelte:head>
-  <title>Forma Maker Studio</title>
+  <title>Gecko3D</title>
+  <link rel="icon" type="image/png" href={favicon} />
   <meta name="description" content="Editor 3D CAD e ECAD locale unificato" />
 </svelte:head>
 
@@ -109,10 +113,7 @@
   />
 {:else}
   <div class="studio-loading">
-    <div class="brand">
-      <div class="mark">F</div>
-      <div><b>forma<span>maker</span></b><small>EDITOR 3D · V2.23</small></div>
-    </div>
+    <GeckoBrand />
     <p class="muted">{$status || 'Connessione al backend locale…'}</p>
   </div>
 {/if}
